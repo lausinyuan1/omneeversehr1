@@ -1,0 +1,4 @@
+._employeeRow_w73gv_1 { padding: 4px var(--mantine-spacing-xs); border-radius: var(--mantine-radius-sm); }
+._employeeRow_w73gv_1:hover:not(:disabled), ._employeeRow_w73gv_1[data-selected] { background: var(--cv-selection-surface); }
+._employeeRow_w73gv_1:focus-visible { outline: 2px solid var(--cv-selection-accent); outline-offset: -2px; }
+._balanceLabel_w73gv_16 { flex: 1 1 auto; min-width: 0px; }

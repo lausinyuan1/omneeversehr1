@@ -1,0 +1,12 @@
+._icon_1yepi_1[data-tone="danger"] { border-color: var(--cv-zone-danger-border); color: var(--cv-zone-danger-text); }
+._icon_1yepi_1[data-tone="submit"] { border-color: var(--cv-zone-submit-border); color: var(--cv-zone-submit-text); }
+._icon_1yepi_1[data-tone="accent"] { border-color: var(--cv-zone-accent-border); color: var(--cv-zone-accent-text); }
+._icon_1yepi_1[data-tone="primary"] { border-color: var(--cv-zone-primary-border); color: var(--cv-zone-primary-text); }
+._icon_1yepi_1[data-tone="warning"] { border-color: var(--cv-zone-warning-border); color: var(--cv-zone-warning-text); }
+._icon_1yepi_1[data-tone="neutral"] { border-color: var(--cv-zone-neutral-border); color: var(--cv-text-secondary); }
+._title_1yepi_31[data-tone="danger"] { color: var(--cv-zone-danger-text); }
+._title_1yepi_31[data-tone="submit"] { color: var(--cv-zone-submit-text); }
+._title_1yepi_31[data-tone="accent"] { color: var(--cv-zone-accent-text); }
+._title_1yepi_31[data-tone="primary"] { color: var(--cv-zone-primary-text); }
+._title_1yepi_31[data-tone="warning"] { color: var(--cv-zone-warning-text); }
+._title_1yepi_31[data-tone="neutral"] { color: var(--cv-text-secondary); }

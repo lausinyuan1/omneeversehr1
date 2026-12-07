@@ -1,0 +1,222 @@
+/* Match the personal schedule layout for team calendar and request views. */
+#team-leave-schedule .mg-panel-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  padding-bottom: 12px;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+#team-leave-schedule .mg-panel-heading > #result-count {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+#team-leave-schedule .mg-view-tabs {
+  display: flex;
+  align-items: stretch;
+  gap: 22px;
+  padding: 0 24px;
+  border-bottom: 1px solid #d7e7ef;
+}
+
+#team-leave-schedule .mg-view-tabs button {
+  position: relative;
+  flex: 0 0 auto;
+  padding: 8px 0 14px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #526c80;
+  font: 600 14px 'Segoe UI', Arial, sans-serif;
+}
+
+#team-leave-schedule .mg-view-tabs button[aria-pressed=true] {
+  color: #00858d;
+}
+
+#team-leave-schedule .mg-view-tabs button[aria-pressed=true]::before {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+  background: #00b8ad;
+}
+
+#team-leave-schedule .mg-view-tabs #list-view.needs-action::after {
+  content: '';
+  position: absolute;
+  top: 8px;
+  right: -8px;
+  width: 8px;
+  height: 8px;
+  border: 2px solid #f7fbff;
+  border-radius: 50%;
+  background: #e65a51;
+}
+
+body .mg-page #team-leave-schedule .mg-filters {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: nowrap;
+  gap: 12px;
+  width: 100%;
+  padding-top: 18px;
+  padding-left: 24px;
+  padding-right: 24px;
+  box-sizing: border-box;
+}
+
+body .mg-page #team-leave-schedule .mg-filters .mg-search {
+  flex: 1 1 300px;
+  width: auto;
+  min-width: 220px;
+}
+
+#team-leave-schedule .mg-search input {
+  flex: 1 1 auto;
+  width: 100%;
+  min-width: 0;
+}
+
+body .mg-page #team-leave-schedule .mg-filters .listing-status {
+  flex: 0 0 210px;
+  width: 210px;
+}
+
+#team-leave-schedule .listing-status .ap-filter-label {
+  display: none;
+}
+
+body .mg-page #team-leave-schedule .mg-filters .mg-team-date-control {
+  flex: 0 0 160px;
+  width: 160px;
+}
+
+body .mg-page #team-leave-schedule .mg-filters .mg-team-type-control {
+  flex: 0 0 185px;
+  width: 185px;
+}
+
+#team-leave-schedule .mg-team-filter .ws-select-trigger {
+  width: 100%;
+}
+
+#team-leave-schedule .mg-calendar-tools,
+#team-leave-schedule .mg-footer {
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+#team-leave-schedule #leave-calendar {
+  margin-left: 24px;
+  margin-right: 24px;
+  margin-bottom: 0;
+}
+
+body .mg-page #team-leave-schedule .mg-filters [hidden] {
+  display: none !important;
+}
+
+@media (max-width: 1050px) {
+  body .mg-page #team-leave-schedule .mg-filters {
+    flex-wrap: wrap;
+  }
+
+  body .mg-page #team-leave-schedule .mg-filters .mg-search {
+    flex: 1 0 100%;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  #team-leave-schedule .mg-panel-heading {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  #team-leave-schedule .mg-view-tabs {
+    padding: 0 16px;
+    gap: 18px;
+  }
+
+  body .mg-page #team-leave-schedule .mg-filters {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  #team-leave-schedule .mg-calendar-tools,
+  #team-leave-schedule .mg-footer {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  #team-leave-schedule #leave-calendar {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+  #team-leave-schedule .mg-table-wrap th:first-child,
+  #team-leave-schedule .mg-table-wrap td:first-child {
+    padding-left: 16px;
+  }
+
+  body .mg-page #team-leave-schedule .mg-filters .listing-status,
+  body .mg-page #team-leave-schedule .mg-filters .mg-team-date-control,
+  body .mg-page #team-leave-schedule .mg-filters .mg-team-type-control {
+    flex: 1 1 150px;
+    width: auto;
+  }
+}
+
+#team-leave-schedule .mg-team-tabs {
+  display: flex;
+  align-items: stretch;
+  gap: 24px;
+  padding: 0 24px;
+  border-bottom: 1px solid #d7e7ef;
+  overflow-x: auto;
+}
+
+#team-leave-schedule .mg-team-tabs button {
+  position: relative;
+  flex: 0 0 auto;
+  padding: 16px 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #526c80;
+  font: 600 13px 'Segoe UI', Arial, sans-serif;
+  white-space: nowrap;
+}
+
+#team-leave-schedule .mg-team-tabs button[aria-pressed=true] {
+  color: #00858d;
+}
+
+#team-leave-schedule .mg-team-tabs button[aria-pressed=true]::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+  background: #00b8ad;
+}
+
+@media (max-width: 760px) {
+  #team-leave-schedule .mg-team-tabs {
+    gap: 12px;
+    padding: 0 16px;
+  }
+
+  #team-leave-schedule .mg-team-tabs button {
+    padding: 14px 0;
+    font-size: 12px;
+  }
+}

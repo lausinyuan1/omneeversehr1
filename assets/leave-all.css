@@ -1,0 +1,69 @@
+body main.leave-all-page{max-width:none}
+.leave-all-page .lb-panel{margin-top:32px}
+.leave-all-counts{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap}
+.leave-all-new-count{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid #a9ded8;border-radius:999px;background:#dff5f0;color:#006b68;font-size:12px;font-weight:700;white-space:nowrap}
+.leave-all-new-count::before{content:'';width:7px;height:7px;border-radius:50%;background:#008f88}
+.leave-all-new-count[hidden]{display:none!important}
+.leave-all-new-row{display:inline-block;margin-top:8px;padding:4px 8px;border-radius:6px;background:#dff5f0;color:#006b68;font-size:11px;font-weight:700}
+.leave-all-filters{padding:0 28px 26px}
+.leave-all-filters label{display:block;margin-bottom:9px;font-size:12px;color:#35546a}
+.leave-all-page .leave-all-filter-row{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:12px}
+.leave-all-filter-row input,.leave-all-filter-row select{box-sizing:border-box;height:46px;border:1px solid #bed3df;border-radius:9px;background:#fff;color:#284459;padding:0 14px;font:13px 'Segoe UI',sans-serif}
+.leave-all-page .leave-all-filter-row input{display:block;width:100%;min-width:0}
+.leave-all-page .leave-all-filter-row select{width:100%}
+.leave-all-filter-row :focus-visible{outline:2px solid #008b89;outline-offset:2px}
+body main .leave-all-row{grid-template-columns:minmax(0,1fr) 220px auto;min-height:92px}
+.leave-all-period{text-align:right}
+.leave-all-period small{display:block;color:#60788b;font-size:11px;margin-bottom:5px}
+.leave-all-period strong{display:block;font-size:15px;font-weight:600;color:#213c52;white-space:nowrap}
+.leave-all-status{display:inline-block;margin-top:8px;padding:4px 9px;border-radius:7px;background:#fff0d5;color:#805514;font-size:11px}
+.leave-all-status.is-draft{background:#e9eff4;color:#53667a}
+.leave-all-status.is-accepted{background:#d9f1e6;color:#185f46}
+.leave-all-status.is-rejected{background:#fae8e8;color:#9a3441}
+.leave-all-page .mc-report-link{justify-self:end}
+#leave-all-empty{padding:25px 28px;border-top:1px solid #deebf1;color:#526c80;font-size:13px}
+@media(max-width:700px){.leave-all-filters{padding:0 16px 20px}.leave-all-page .leave-all-filter-row{grid-template-columns:minmax(0,1fr)}body main .leave-all-row{grid-template-columns:minmax(0,1fr) auto}.leave-all-period strong{font-size:13px}.leave-all-page .mc-report-link{grid-column:1/-1;justify-self:start}}
+
+/* Team requests use the same tabbed directory structure as other review lists. */
+.leave-team-table-page .leave-request-tabs{display:flex;align-items:stretch;gap:26px;padding:0 24px;border-bottom:1px solid #d7e7ef;overflow-x:auto}
+.leave-team-table-page .leave-request-tabs button{position:relative;flex:0 0 auto;padding:8px 0 14px;border:0;background:transparent;color:#526c80;font:600 14px 'Segoe UI',Arial,sans-serif;cursor:pointer;white-space:nowrap}
+.leave-team-table-page .leave-request-tabs button[aria-pressed=true]{color:#00858d}
+.leave-team-table-page .leave-request-tabs button[aria-pressed=true]::after{content:'';position:absolute;left:0;right:0;bottom:0;height:3px;border-radius:3px 3px 0 0;background:#00b8ad}
+.leave-team-table-page .lb-panel-heading{padding-bottom:12px}
+.leave-team-table-page .leave-all-filters{padding:22px 24px 26px}
+.leave-team-table-page .leave-all-filter-row{grid-template-columns:minmax(0,1fr) 170px 190px;gap:12px}
+.leave-team-search{display:flex;align-items:center;gap:10px;min-width:0;height:46px;padding:0 14px;border:1px solid #bed3df;border-radius:9px;background:#fff;box-sizing:border-box}
+.leave-team-search svg{flex:0 0 19px;width:19px;height:19px;color:#637f91}
+.leave-team-table-page .leave-team-search input{height:100%;padding:0;border:0;outline:0;background:transparent;min-width:0}
+.leave-team-search:focus-within{outline:2px solid #008b89;outline-offset:2px}
+.leave-team-table-page #leave-all-status[hidden]{display:none!important}
+.leave-team-table-page #leave-all-rows{overflow-x:auto;border-top:1px solid #deebf1}
+.leave-team-table-page .leave-team-table{width:100%;min-width:960px;border-collapse:collapse;text-align:left;font-family:'Segoe UI',Arial,sans-serif}
+.leave-team-table th{padding:16px 26px;background:#e8f1f7;color:#35546a;font-size:12px;font-weight:600;white-space:nowrap}
+.leave-team-table td{padding:20px 26px;border-bottom:1px solid #deebf1;color:#213c52;font-size:13px;vertical-align:middle}
+.leave-team-table tbody tr:nth-child(even){background:#f0f6fa}
+.leave-team-table tbody tr:hover{background:#eaf6f5}
+.leave-team-table td:nth-child(1){min-width:160px}.leave-team-table td:nth-child(2){min-width:250px}.leave-team-table td:nth-child(3){min-width:140px}
+.leave-team-table td:nth-child(6),.leave-team-table th:nth-child(6){text-align:right}
+.leave-team-table td strong{font-weight:600}.leave-team-table td small{display:block;margin-top:5px;color:#60788b;font-size:11px;line-height:1.4}
+.leave-team-person,.leave-team-type{display:flex;align-items:center;gap:12px}
+.leave-team-avatar,.leave-team-type-icon{display:grid;place-items:center;flex:0 0 42px;width:42px;height:42px;border-radius:13px;background:#d9f0ed;color:#006f75;font-size:11px;font-weight:700}
+.leave-team-type-icon.is-medical-leave{background:#e1ecff;color:#345aa2}.leave-team-type-icon.is-business-outing{background:#e5f1fb;color:#326b91}.leave-team-type-icon.is-annual-leave{border-radius:50%;background:#d8f3ec;color:#006f62}
+.leave-team-type-icon.is-marriage-leave{background:#efe9ff;color:#7150a5;border-radius:12px 12px 4px 12px}
+.leave-team-type small{max-width:340px;overflow-wrap:anywhere}
+.leave-team-duration{display:inline-block;padding:7px 12px;border-radius:9px;background:#e3f2f7;color:#086777;white-space:nowrap}
+.leave-team-status{display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border-radius:999px;background:#fff0d5;color:#805514;font-size:12px;white-space:nowrap}
+.leave-team-status::before{content:'';width:7px;height:7px;border-radius:50%;background:currentColor}
+.leave-team-status.is-accepted{background:#d9f1e6;color:#185f46}.leave-team-status.is-rejected{background:#fae8e8;color:#9a3441}
+.leave-team-status.is-draft{background:#e9eff4;color:#53667a}
+.leave-personal-table-page .leave-team-table td:nth-child(1){min-width:250px}
+.leave-team-table-page .leave-team-table th:first-child,.leave-team-table-page .leave-team-table td:first-child{padding-left:24px}
+.leave-personal-table-page .leave-team-table td:nth-child(2){min-width:140px}
+.leave-personal-table-page .leave-team-table td:nth-child(3){min-width:130px}
+.leave-personal-table-page .leave-team-table td:nth-child(5),.leave-personal-table-page .leave-team-table th:nth-child(5){text-align:right}
+.leave-team-link{display:inline-flex;align-items:center;justify-content:center;padding:10px 14px;border:1px solid #bfe2dc;border-radius:9px;background:#fff;color:#006a72;font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap}
+.leave-team-link:hover{background:#eaf7f4}.leave-team-link:focus-visible,.leave-request-tabs button:focus-visible{outline:2px solid #008b89;outline-offset:2px}
+.leave-team-footer{padding:19px 28px;color:#526c80;font-size:12px}
+@media(max-width:800px){.leave-team-table-page .leave-request-tabs{gap:12px;padding:0 16px}.leave-team-table-page .leave-all-filters{padding:18px 16px}.leave-team-table-page .leave-all-filter-row{grid-template-columns:minmax(0,1fr) minmax(140px,1fr)}.leave-team-search{grid-column:1/-1}.leave-team-footer{padding:17px 16px}}
+@media(max-width:520px){.leave-team-table-page .leave-all-filter-row{grid-template-columns:minmax(0,1fr)}.leave-team-search{grid-column:1}.leave-team-table-page .leave-request-tabs button{font-size:12px;padding:15px 0}}
+@media(max-width:800px){.leave-team-table-page .leave-team-table th:first-child,.leave-team-table-page .leave-team-table td:first-child{padding-left:16px}}

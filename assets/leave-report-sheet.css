@@ -1,0 +1,22 @@
+body main .leave-report-sheet{border:1px solid white;border-radius:20px;background:#f6fbff;overflow:hidden}
+body main .leave-report-sheet .leave-application-hero{border:0;border-radius:0;box-shadow:none;margin:0;padding:26px 28px;border-bottom:1px solid #d7e5ee}
+body main .leave-report-sheet .leave-detail-layout{display:flex;flex-direction:column;gap:0;margin:0;border:0;border-radius:0;box-shadow:none}
+body main .leave-report-sheet .leave-detail-layout>*{padding:20px 28px!important;border-radius:0!important;border-left:0!important;border-top:1px solid #d7e5ee!important}
+body main .leave-report-sheet .leave-detail-request{border-top:0!important}
+body main .leave-report-sheet .leave-detail-request>.mantine-Stack-root{gap:16px}
+body main .leave-report-sheet .leave-sheet-comments{order:2}
+body main .leave-report-sheet .leave-detail-progress{order:3}
+body main .leave-report-sheet .leave-detail-history{order:4}
+body main .leave-report-sheet .leave-detail-layout h2{font-size:18px!important;margin:0 0 12px}
+body main .leave-report-sheet .cr-progress{display:flex;flex-direction:row;gap:0;padding:0}
+body main .leave-report-sheet .leave-detail-history summary{cursor:pointer;font-size:14px;font-weight:600;color:#284a60}
+body main .leave-report-sheet .leave-detail-history details[open]>div{margin-top:16px}
+.leave-comment-list p{white-space:pre-wrap;padding:10px 0;border-bottom:1px solid #d7e5ee}
+@media(max-width:700px){body main .leave-report-sheet .leave-application-hero,body main .leave-report-sheet .leave-detail-layout>*{padding:18px 20px!important}}
+.leave-overview-person{display:flex;align-items:center;gap:14px;margin:0 0 20px}.leave-overview-avatar{display:flex;align-items:center;justify-content:center;width:50px;height:50px;border-radius:50%;background:#dff3f5;color:#00858d;font-size:18px;font-weight:600}.leave-overview-person strong{font-size:16px;color:#213c52}.leave-overview-person p{margin-top:4px!important;color:#526c80}
+body main .leave-overview-fields{display:grid;grid-template-columns:1fr 1fr;gap:24px 40px;margin:0}body main .leave-overview-fields dt{font-size:13px;color:#526c80;margin-bottom:7px}body main .leave-overview-fields dd{margin:0;font-size:16px;font-weight:600;color:#213c52}body main .leave-overview-fields small{display:block;margin-top:6px;font-size:13px;color:#526c80}body main .leave-overview-duration dd{color:#00858d;font-size:21px}body main .leave-overview-reason{grid-column:1/-1;padding-top:16px;border-top:1px solid #d7e5ee}@media(max-width:550px){body main .leave-overview-fields{grid-template-columns:1fr;gap:18px}}
+body main .leave-report-sheet .leave-review-actions{order:5;padding:20px 28px!important;border-top:1px solid #d7e5ee!important;background:#f6fbff}
+body main .leave-report-sheet .leave-sheet-cancel{order:6;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 28px!important;border-top:1px solid #d7e5ee!important;background:#f6fbff}
+.leave-sheet-cancel span{font-size:13px;color:#526c80}.leave-sheet-cancel button{margin-left:auto;padding:10px 16px;border:1px solid #bed2df;border-radius:8px;background:#fff;color:#36576c;font:600 13px 'Segoe UI',sans-serif;cursor:pointer}
+@media(max-width:700px){body main .leave-report-sheet .leave-sheet-cancel{padding:18px 20px!important}}
+.leave-sheet-cancel-link{display:inline-block;margin-left:auto;padding:10px 18px;border:1px solid #bed2df;border-radius:8px;background:#fff;color:#36576c;text-decoration:none;font:600 13px 'Segoe UI',sans-serif}.leave-sheet-cancel-link:hover{background:#eef7fa}

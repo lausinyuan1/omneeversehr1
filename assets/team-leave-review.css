@@ -1,0 +1,40 @@
+.leave-review-actions{grid-column:1/-1;order:5;padding:20px 24px!important;border-top:1px solid #d7e5ee!important;background:#f5faff!important}
+.leave-review-actions label{display:block;font-size:13px;font-weight:600;margin-bottom:8px}
+.leave-review-actions textarea{box-sizing:border-box;width:100%;padding:10px 12px;border:1px solid #bed2df;border-radius:8px;font:14px/1.5 'Segoe UI',sans-serif;background:white;color:#284a60}
+.leave-review-actions p{font-size:12px!important;color:#526c80;margin:8px 0!important}
+.leave-review-actions>div{display:flex;justify-content:flex-end;gap:10px}
+.leave-review-actions button,.leave-review-dialog>button{padding:10px 20px;border-radius:8px;border:1px solid #bed2df;background:white;cursor:pointer;font:600 13px 'Segoe UI',sans-serif}
+.leave-review-actions .leave-accept{background:#00858d;color:white;border-color:#00858d}.leave-review-actions .leave-reject{color:#a83441;border-color:#e2bdc2}.leave-review-actions button:disabled{opacity:.5;cursor:default}
+.leave-review-dialog{width:min(520px,90vw);border:1px solid #d7e5ee;border-radius:16px;padding:20px;color:#284a60}.leave-review-dialog::backdrop{background:#173b5166}.leave-review-dialog h2{font-size:20px}.leave-review-dialog .leave-review-actions{padding:16px 0!important}
+.mg-review-actions{display:flex;gap:6px;margin-top:8px}.mg-review-actions button{border:1px solid #bed2df;border-radius:6px;padding:6px 10px;background:white;color:#006e78;cursor:pointer}
+
+.leave-undo-dialog{box-sizing:border-box;width:min(480px,calc(100vw - 32px));max-width:none;padding:0;overflow:hidden;border:1px solid #cde3e9;border-radius:18px;background:#f8fcff;box-shadow:0 24px 70px #173b5140}
+.leave-undo-dialog::backdrop{background:#173b5173;backdrop-filter:blur(3px)}
+.leave-undo-header{display:flex;align-items:center;gap:16px;padding:26px 28px 22px;background:linear-gradient(115deg,#f2fcfd,#dff8f7 60%,#c5eff0);border-bottom:1px solid #d7e9ed}
+.leave-undo-icon{display:grid;place-items:center;flex:0 0 46px;height:46px;border-radius:13px;background:linear-gradient(140deg,#23cbc0,#009799);color:#fff;font-size:30px;line-height:1;box-shadow:0 6px 14px #009b9926}
+.leave-undo-header h2{margin:0 0 5px;font-size:19px;color:#172f43}
+.leave-undo-header p{margin:0;font-size:13px;line-height:1.45;color:#526c80}
+.leave-undo-body{padding:22px 28px 24px}
+.leave-undo-transition{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px;color:#617b8c}
+.leave-undo-transition span:first-child,.leave-undo-transition strong{padding:7px 11px;border-radius:8px;font-size:12px;font-weight:600}
+.leave-undo-transition span:first-child{background:#e8eff4;color:#36576c}
+.leave-undo-transition strong{background:#fff0d5;color:#805514}
+.leave-undo-body p{margin:16px 0 0;font-size:13px;line-height:1.55;color:#526c80}
+.leave-undo-actions{display:flex;justify-content:flex-end;gap:10px;padding:17px 28px 22px;border-top:1px solid #d7e5ee;background:#f6fbff}
+.leave-undo-actions button{min-width:104px;padding:10px 16px;border:1px solid #bed2df;border-radius:8px;background:#fff;color:#36576c;font:600 13px 'Segoe UI',sans-serif;cursor:pointer}
+.leave-undo-actions .leave-undo-confirm{background:#00858d;border-color:#00858d;color:#fff}
+.leave-undo-actions .leave-undo-confirm:hover{background:#006f78}
+.leave-undo-actions .leave-undo-cancel:hover{background:#eef7fa}
+.leave-undo-actions button:focus-visible{outline:2px solid #00858d;outline-offset:2px}
+@media(max-width:520px){.leave-undo-header{padding:22px 20px 18px}.leave-undo-body{padding:20px}.leave-undo-actions{padding:16px 20px 20px}}
+
+body dialog.leave-decision-dialog{box-sizing:border-box;width:min(480px,calc(100vw - 32px));max-width:none;padding:0;overflow:hidden;border-color:#cde3e9;border-radius:18px;background:#f8fcff;box-shadow:0 24px 70px #173b5140}
+body dialog.leave-decision-dialog>.leave-review-actions{padding:22px 28px 24px!important;border:0!important;background:#f8fcff!important}
+body dialog.leave-decision-dialog .leave-review-actions label{font-size:13px;color:#35546a}
+body dialog.leave-decision-dialog .leave-review-actions textarea{min-height:92px;resize:vertical}
+body dialog.leave-decision-dialog .leave-review-actions>div{gap:10px;margin-top:20px;padding-top:18px;border-top:1px solid #d7e5ee}
+body dialog.leave-decision-dialog .leave-review-actions>div button{min-width:98px;min-height:40px}
+body dialog.leave-decision-dialog .leave-review-actions .leave-reject{border-color:#dbaeb4;background:#a83441;color:#fff}
+body dialog.leave-decision-dialog .leave-review-actions .leave-reject:hover{background:#8f2a36}
+body dialog.leave-decision-dialog .leave-review-actions .leave-undo-cancel:hover{background:#eef7fa}
+@media(max-width:520px){body dialog.leave-decision-dialog>.leave-review-actions{padding:20px!important}}

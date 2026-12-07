@@ -1,0 +1,88 @@
+body[data-review-scope="claim-management"] main .ap-workspace{display:block;border-radius:20px;overflow:hidden;background:#f4faff;border:1px solid #fff}
+body[data-review-scope="claim-management"] .approvals-page>.lr-back{display:inline-block;margin:0 0 28px;color:#006f7d;font-size:14px;font-weight:600;text-decoration:none}
+body[data-review-scope="claim-management"] .claim-review-hero{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;gap:24px;min-height:156px;box-sizing:border-box;margin:0 0 40px;padding:28px 36px;border:1px solid #fff;border-radius:24px;background:linear-gradient(115deg,#f2fcfd,#dff8f7 55%,#c5eff0);box-shadow:0 10px 25px #235f7510}
+body[data-review-scope="claim-management"] .claim-review-hero::after{content:"";position:absolute;z-index:-1;right:-10%;bottom:-140%;width:65%;height:180%;border-radius:50%;background:#85dedb55;transform:rotate(-14deg)}
+.claim-review-hero-icon{display:grid;place-items:center;flex:0 0 64px;width:64px;height:64px;border-radius:17px;color:#fff;background:linear-gradient(140deg,#23cbc0,#009799);box-shadow:0 6px 14px #009b9926}
+.claim-review-hero-icon svg{width:30px;height:30px}
+.claim-review-hero-copy{flex:1;min-width:0}
+body[data-review-scope="claim-management"] .claim-review-hero h1{margin:0;color:#102f4b;font-size:36px!important;line-height:1.2;letter-spacing:-.5px}
+body[data-review-scope="claim-management"] .claim-review-hero p{margin:12px 0 0;color:#48687d;font-size:16px;line-height:1.5}
+.claim-review-hero-action{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:52px;box-sizing:border-box;padding:12px 20px;border-radius:10px;background:linear-gradient(110deg,#00898b,#006d79);color:#fff;font-size:14px;font-weight:600;text-decoration:none}
+.claim-review-hero-action:hover{background:#006d79}
+body[data-review-scope="claim-management"] main .ap-workspace .ap-inbox{display:block;width:100%;background:transparent;border:0!important}
+body[data-review-scope="claim-management"] main .ap-workspace .ap-detail{display:none;width:100%;background:transparent}
+body[data-review-scope="claim-management"] main .ap-workspace.show-detail .ap-inbox{display:none}
+body[data-review-scope="claim-management"] main .ap-workspace.show-detail .ap-detail{display:block}
+body[data-review-scope="claim-management"] .ap-back{display:inline-flex;border:0;background:transparent;color:#007d89;font-size:14px;padding:0 0 18px;cursor:pointer}
+body[data-review-scope="claim-management"] .ap-inbox-heading{display:flex;align-items:flex-start;justify-content:space-between;padding:24px 24px 12px;gap:16px}
+body[data-review-scope="claim-management"] .ap-inbox-heading h2{font-size:23px;margin:0 0 8px;color:#102f4b}
+body[data-review-scope="claim-management"] .ap-inbox-heading p{font-size:15px;margin:0;color:#486b83}
+body[data-review-scope="claim-management"] #inbox-count{border-radius:18px;padding:8px 12px;background:#e6f2f7;color:#34617b;font-size:12px;white-space:nowrap}
+body[data-review-scope="claim-management"] .claim-review-tabs{display:flex;gap:26px;overflow:auto;padding:0 24px;border-bottom:1px solid #d8e7ef}
+body[data-review-scope="claim-management"] .claim-review-tabs button{position:relative;border:0;background:transparent;color:#476782;padding:8px 0 14px;font-family:inherit;font-size:14px;font-weight:600;white-space:nowrap;cursor:pointer}
+body[data-review-scope="claim-management"] .claim-review-tabs button[aria-selected="true"]{color:#008c98}
+body[data-review-scope="claim-management"] .claim-review-tabs button[aria-selected="true"]::after{content:"";position:absolute;height:3px;background:#0bbdb9;border-radius:3px 3px 0 0;bottom:0;left:0;right:0}
+body[data-review-scope="claim-management"] main .ap-filters{display:flex;align-items:center;gap:14px;padding:22px 24px 26px;border-bottom:1px solid #d8e7ef;background:transparent}
+body[data-review-scope="claim-management"] .ap-search{flex:1;min-width:220px;background:#fff}
+body[data-review-scope="claim-management"] .ap-filter-row{display:flex;gap:12px;flex:0 0 auto}
+body[data-review-scope="claim-management"] .ap-filter-row{margin-top:0}
+body[data-review-scope="claim-management"] .ap-filter-label{display:none}
+body[data-review-scope="claim-management"] .ap-filter-control{flex:0 0 172px}
+body[data-review-scope="claim-management"] .ap-filter-trigger{min-height:48px;font-size:13px;padding:10px 12px}
+body[data-review-scope="claim-management"] .ap-filter-row select{min-width:165px;background-color:#fff}
+body[data-review-scope="claim-management"] main .ap-list{max-height:none;overflow:visible}
+.claim-review-table-wrap{width:100%;overflow-x:auto}
+.claim-review-table{border-collapse:collapse;width:100%;min-width:850px;text-align:left;color:#133452}
+.claim-review-table th{background:#e7f2f8;padding:20px 24px;font-size:13px;font-weight:600;white-space:nowrap}
+.claim-review-table td{padding:22px 24px;border-top:1px solid #d9e8ef;font-size:14px;vertical-align:middle}
+.claim-review-table tbody tr:nth-child(even){background:#f0f8fc}
+.claim-review-table td:nth-child(2){max-width:340px}
+.claim-review-table td:nth-child(2) strong{font-weight:600}
+.claim-review-person{display:flex;align-items:center;gap:12px;white-space:nowrap}
+.claim-review-avatar{display:grid;place-items:center;flex:none;width:44px;height:44px;background:#d8f2ef;color:#007e86;border-radius:13px;font-weight:700;font-size:12px}
+.claim-review-status{display:inline-flex;align-items:center;gap:7px;border-radius:20px;background:#fff0d5;color:#94600b;padding:9px 12px;white-space:nowrap;font-size:12px}
+.claim-review-status::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.claim-review-status.approved{background:#dff5eb;color:#128056}.claim-review-status.rejected{background:#fce7e7;color:#ad4545}
+.claim-review-open{border:1px solid #bde2e2;border-radius:9px;background:#fff;color:#007b86;font-family:inherit;font-size:13px;font-weight:600;padding:11px 14px;white-space:nowrap;cursor:pointer}
+.claim-review-open:hover,.claim-review-open:focus-visible{background:#e6f6f5}
+.claim-review-empty{text-align:center;color:#66839a;padding:46px!important}
+body[data-review-scope="claim-management"] main .ap-inbox-footer{display:flex;align-items:center;justify-content:space-between;text-align:left;padding:18px 24px;color:#55758c;font-size:12px;background:transparent}
+.claim-review-pages{display:flex;align-items:center;gap:10px}.claim-review-pages button{border:1px solid #c9dfe9;background:white;border-radius:8px;width:32px;height:32px;color:#31617b;cursor:pointer}.claim-review-pages button:disabled{opacity:.4;cursor:default}
+body[data-review-scope="claim-management"] .ap-review-header{padding:28px 30px}
+@media(max-width:800px){body[data-review-scope="claim-management"] .ap-inbox-heading{padding:22px 18px 12px}body[data-review-scope="claim-management"] .claim-review-tabs{padding:0 18px;gap:20px}body[data-review-scope="claim-management"] main .ap-filters{padding:16px 18px;flex-wrap:wrap}body[data-review-scope="claim-management"] .ap-search{flex-basis:100%}body[data-review-scope="claim-management"] .ap-filter-row{width:100%}body[data-review-scope="claim-management"] .ap-filter-control{flex:1 1 0}body[data-review-scope="claim-management"] main .ap-inbox-footer{padding:16px 18px}}
+/* Match the full-width claim report detail when a request is open. */
+body.claim-detail-open .approvals-page>.lr-back,body.claim-detail-open .claim-review-hero{display:none}
+body.claim-detail-open main .ap-workspace{overflow:visible;border:0;background:transparent;border-radius:0}
+body.claim-detail-open main .ap-workspace .ap-detail{position:relative;overflow:visible;margin-top:54px;border:1px solid #fff!important;border-radius:20px!important;background:#f5fbff;box-shadow:0 10px 32px #24678012!important}
+body.claim-detail-open .ap-review-header{position:relative;isolation:isolate;display:flex;align-items:center;gap:24px;min-height:178px;box-sizing:border-box;padding:26px 32px!important;overflow:visible;border-bottom:1px solid #cce5e8;border-radius:20px 20px 0 0;background:linear-gradient(115deg,#f2fcfd,#dff8f7 55%,#c5eff0)}
+body.claim-detail-open .ap-review-header::after{content:"";position:absolute;z-index:-1;right:-4%;bottom:0;width:48%;height:62%;border-radius:100% 0 0 0;background:#85dedb44}
+body.claim-detail-open .ap-review-header .ap-back{position:absolute;top:-48px;left:0;padding:0;color:#006f7d;font-size:14px;font-weight:600}
+.ap-claim-banner-icon{display:grid;place-items:center;flex:0 0 64px;width:64px;height:64px;border-radius:17px;color:white;background:linear-gradient(140deg,#23cbc0,#009799);box-shadow:0 6px 15px #009b9926}
+.ap-claim-banner-icon svg{width:30px;height:30px}
+body.claim-detail-open .ap-review-heading{flex:1;min-width:0;align-items:center}
+body.claim-detail-open .ap-review-category{font-size:14px;margin-bottom:10px;color:#32717c}
+body.claim-detail-open .ap-review-heading h2{font-size:32px;line-height:1.25;margin:0 0 12px;color:#102f4b}
+body.claim-detail-open .ap-review-heading p{font-size:15px;color:#48687d}
+body.claim-detail-open .ap-review-heading p span{color:#48687d}
+body.claim-detail-open main .ap-detail-content{padding:0;background:#f5fbff}
+body.claim-detail-open .ap-claim-section{padding:28px 32px;border-bottom:1px solid #d7e5ee}
+body.claim-detail-open .ap-claim-section:last-child{border-bottom:0}
+body.claim-detail-open .ap-claim-items{padding:0}
+body.claim-detail-open .ap-claim-items .ap-section-heading{padding:28px 32px 22px;margin:0}
+body.claim-detail-open .ap-claim-section h3,body.claim-detail-open .ap-claim-items .ap-section-heading h3{font-size:20px;font-weight:600;color:#213c52;margin:0}
+body.claim-detail-open .ap-claim-section p{font-size:14px;color:#60788b}
+body.claim-detail-open .ap-claim-receipt{margin-top:0;border-top:0}
+body.claim-detail-open .ap-claim-items .cr-table-wrap{margin:0;overflow-x:auto}
+body.claim-detail-open .ap-claim-items .cr-items{min-width:800px}
+body.claim-detail-open .ap-claim-items .cr-items th{padding:14px 20px;font-size:13px;background:#e8f1f7}
+body.claim-detail-open .ap-claim-items .cr-items td{padding:17px 20px;font-size:15px;border-bottom:1px solid #dce8ef}
+body.claim-detail-open .ap-claim-items .cr-items th:first-child,body.claim-detail-open .ap-claim-items .cr-items td:first-child{padding-left:32px}
+body.claim-detail-open .ap-claim-items .cr-items th:last-child,body.claim-detail-open .ap-claim-items .cr-items td:last-child{padding-right:32px}
+body.claim-detail-open .ap-claim-items .cr-items tbody tr:nth-child(even){background:#eff7fb}
+body.claim-detail-open .ap-claim-items .cr-items tfoot th,body.claim-detail-open .ap-claim-items .cr-items tfoot td{background:#e8f4f4;font-size:15px;font-weight:600;border-top:1px solid #cbdfe6}
+body.claim-detail-open .ap-claim-items .cr-items tfoot th{text-align:right}
+body.claim-detail-open .ap-claim-decision{border-top:0;padding-top:28px}
+body.claim-detail-open .ap-claim-decision label{margin-top:18px}
+body.claim-detail-open .cr-approval-title{margin-top:28px!important}
+@media(max-width:700px){body.claim-detail-open .ap-review-header{gap:14px;flex-wrap:wrap;padding:20px!important}body.claim-detail-open .ap-review-heading{flex-basis:calc(100% - 80px)}body.claim-detail-open .ap-review-heading h2{font-size:24px}body.claim-detail-open .ap-review-heading p{font-size:13px}body.claim-detail-open .ap-review-total{align-items:flex-start}body.claim-detail-open .ap-claim-section{padding:20px}body.claim-detail-open .ap-claim-items{padding:0}body.claim-detail-open .ap-claim-items .ap-section-heading{padding:20px}body.claim-detail-open .ap-claim-items .cr-items th:first-child,body.claim-detail-open .ap-claim-items .cr-items td:first-child{padding-left:20px}}
+@media(max-width:700px){body[data-review-scope="claim-management"] .claim-review-hero{flex-wrap:wrap;gap:16px;min-height:0;margin-bottom:28px;padding:22px}body[data-review-scope="claim-management"] .claim-review-hero h1{font-size:26px!important}body[data-review-scope="claim-management"] .claim-review-hero p{font-size:14px}.claim-review-hero-copy{flex-basis:calc(100% - 82px)}.claim-review-hero-action{margin-left:80px}}

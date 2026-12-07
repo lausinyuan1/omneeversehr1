@@ -1,0 +1,20 @@
+._root_3cyvl_1 { scrollbar-width: none; width: 100%; min-width: 0px; scroll-padding-inline: var(--mantine-spacing-xxl); overflow: auto hidden; }
+._root_3cyvl_1::-webkit-scrollbar { display: none; }
+._root_3cyvl_1[data-variant="default"] { --tabs-list-border-width: 0px; --tab-border-width: 0px; }
+._list_3cyvl_19 { width: 100%; min-width: max-content; box-shadow: inset 0 -1px 0 var(--cv-border-default); background: 0px 0px; border: 0px; flex-wrap: nowrap; gap: 2px; display: flex; }
+._list_3cyvl_19::before, ._tab_3cyvl_31::before { display: none; }
+._positioner_3cyvl_35 { min-width: 0px; position: relative; }
+._arrow_3cyvl_40 { color: var(--cv-text-secondary); cursor: pointer; border: 0px; align-items: center; display: flex; position: absolute; top: 0px; bottom: 1px; }
+._arrow_3cyvl_40:hover { color: var(--cv-ink); }
+._arrow_3cyvl_40:focus-visible { outline: 2px solid var(--cv-focus); outline-offset: -2px; }
+._arrowStart_3cyvl_60 { background: linear-gradient(to right, var(--cv-surface-page) 65%, transparent); padding-inline-start: var(--mantine-spacing-xs); padding-inline-end: var(--mantine-spacing-md); inset-inline-start: 0px; }
+._arrowEnd_3cyvl_67 { background: linear-gradient(to left, var(--cv-surface-page) 65%, transparent); padding-inline-start: var(--mantine-spacing-md); padding-inline-end: var(--mantine-spacing-xs); inset-inline-end: 0px; }
+._tab_3cyvl_31 { min-height: 42px; color: var(--cv-text-secondary); font-weight: 600; font-size: var(--mantine-font-size-sm); white-space: nowrap; background: 0px 0px; border: 0px; border-radius: 10px 10px 0px 0px; flex: 1 1 auto; justify-content: center; align-self: stretch; align-items: center; padding: 0px 13px; text-decoration: none; transition: color 0.1s, background-color 0.1s; display: inline-flex; position: relative; }
+._tab_3cyvl_31:hover:not(:disabled):not([data-disabled]):not([data-active]) { background: color-mix(in srgb, var(--cv-tab-active-surface) 55%, transparent); color: var(--cv-tab-active-text); }
+._tab_3cyvl_31[data-active] { background: var(--cv-tab-active-surface); color: var(--cv-tab-active-text); }
+._tab_3cyvl_31[data-active]::after { content: ""; inset-inline: 0px; background: var(--cv-brand-primary); border-radius: 3px 3px 0px 0px; height: 3px; position: absolute; bottom: 0px; }
+._tab_3cyvl_31:focus-visible { outline: 2px solid var(--cv-focus); outline-offset: -2px; }
+@media (width <= 48em) {
+  ._tab_3cyvl_31 { padding-inline: 10px; }
+}
+._tab_3cyvl_31 [data-position="left"] { margin-inline-end: var(--mantine-spacing-sm); }

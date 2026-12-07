@@ -1,0 +1,37 @@
+/* One continuous panel, matching the employee-directory surface. */
+body main .leave-detail-layout{display:grid;grid-template-columns:1fr 1fr;gap:0;overflow:hidden;border:1px solid #fff;border-radius:16px;background:#f6fbff;box-shadow:0 8px 24px #277a9f0a}
+body main .leave-detail-layout>*{min-width:0;padding:22px 24px!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;grid-row:auto}
+body main .leave-detail-layout .mantine-Stack-root{gap:12px}
+body main .leave-detail-request{grid-column:1/-1;order:0}
+body main .leave-detail-request>.mantine-Stack-root{padding:0!important;gap:20px}
+body main .leave-detail-documents{grid-column:1/-1;order:1;border-top:1px solid #d7e5ee!important;background:#edf5fa!important}
+body main .leave-detail-progress{grid-column:1;order:2;border-top:1px solid #d7e5ee!important}
+body main .leave-detail-history{grid-column:2;order:3;border-top:1px solid #d7e5ee!important;border-left:1px solid #d7e5ee!important}
+body main .leave-detail-danger{grid-column:1/-1;order:4;border-top:1px solid #d7e5ee!important}
+body main .leave-detail-layout h2{font-size:18px!important;line-height:1.4;margin:0 0 8px;color:#172b40}
+body main .leave-detail-layout p{line-height:1.5;margin:0;font-size:14px}
+body main .leave-detail-request dl.leave-detail-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 24px;margin:0;padding:0}
+body main .leave-detail-fields>div{gap:4px!important}
+body main .leave-detail-fields .leave-detail-reason{grid-column:1/-1;padding-top:14px;border-top:1px solid #d7e5ee}
+body main .leave-detail-fields dt{font-size:12px;color:#526c80;margin:0 0 4px}
+body main .leave-detail-fields dd{font-size:14px;line-height:1.5;margin:0;color:#172b40;overflow-wrap:anywhere}
+body main .leave-detail-documents p{color:#526c80}
+body main .leave-detail-layout ol{margin:0;padding:0;list-style:none}
+body main .leave-detail-layout li p{font-size:13px}
+body main .leave-detail-danger button{background:#b83b44!important;color:white!important;border-color:#b83b44!important}
+@media(max-width:760px){body main .leave-detail-layout{grid-template-columns:1fr}body main .leave-detail-layout>*{grid-column:1;padding:18px!important}body main .leave-detail-history{border-left:0!important}body main .leave-detail-request dl.leave-detail-fields{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){body main .leave-detail-request dl.leave-detail-fields{grid-template-columns:1fr}}
+/* Consistent label/value rhythm for leave details. */
+body main .leave-detail-request dl.leave-detail-fields{grid-template-columns:repeat(6,minmax(0,1fr));gap:20px 28px}
+body main .leave-detail-fields>div:nth-child(1),body main .leave-detail-fields>div:nth-child(2){grid-column:span 3}
+body main .leave-detail-fields>div:nth-child(3),body main .leave-detail-fields>div:nth-child(4),body main .leave-detail-fields>div:nth-child(5){grid-column:span 2}
+body main .leave-detail-fields dt{font-size:12px;line-height:1.5;font-weight:400;color:#587084;margin-bottom:5px}
+body main .leave-detail-fields dd{font-size:14px;line-height:1.5;font-weight:500;color:#213c52}
+body main .leave-detail-fields dd a{color:#006e7b}
+body main .leave-detail-request>.mantine-Stack-root>.mantine-Group-root{align-items:center}
+body main .leave-detail-request>.mantine-Stack-root>.mantine-Group-root p{font-size:18px;font-weight:600;color:#172b40}
+body main .leave-detail-layout h2{font-size:16px!important;font-weight:600;letter-spacing:0!important}
+body main .leave-detail-layout li p{line-height:1.5}
+body main .leave-detail-layout li .mantine-Stack-root{gap:4px}
+@media(max-width:760px){body main .leave-detail-request dl.leave-detail-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}body main .leave-detail-fields>div:nth-child(n){grid-column:span 1}body main .leave-detail-fields>div.leave-detail-reason{grid-column:1/-1}}
+@media(max-width:420px){body main .leave-detail-request dl.leave-detail-fields{grid-template-columns:1fr}}

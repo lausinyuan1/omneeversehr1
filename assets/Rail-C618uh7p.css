@@ -1,0 +1,8 @@
+._root_zud39_2._root_zud39_2 { margin: 0px; padding: 0px; list-style: none; }
+._item_zud39_8._item_zud39_8 { list-style: none; }
+._marker_zud39_12._marker_zud39_12 { flex-shrink: 0; }
+._icon_zud39_16._icon_zud39_16[data-tone="info"] { background-color: var(--cv-status-info-accent); color: var(--cv-status-info-text); }
+._icon_zud39_16._icon_zud39_16[data-tone="neutral"] { border-color: var(--cv-border-default); color: var(--cv-text-secondary); }
+._connector_zud39_26._connector_zud39_26 { background-color: var(--cv-border-default); flex: 1 1 0%; width: 2px; min-height: 24px; }
+._connector_zud39_26._connector_zud39_26[data-line-tone="success"] { background-color: var(--cv-status-success-accent); }
+._content_zud39_37._content_zud39_37 { min-width: 0px; }

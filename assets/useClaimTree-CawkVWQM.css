@@ -1,0 +1,16 @@
+._listing_1h9dn_1 { border: 1px solid var(--cv-border-default); border-radius: var(--mantine-radius-md); background: var(--cv-surface-raised); overflow: hidden; }
+._table_1h9dn_8 { --table-border-color: var(--cv-border-default); --table-striped-color: var(--cv-surface-page); --table-highlight-on-hover-color: var(--cv-surface-sunken); }
+._table_1h9dn_8 .mantine-Table-th { background: var(--cv-surface-sunken); color: var(--cv-text-secondary); font-size: var(--mantine-font-size-xs); white-space: nowrap; font-weight: 500; }
+._table_1h9dn_8 .mantine-Table-td { border-bottom-color: var(--cv-border-default); }
+._table_1h9dn_8 .mantine-Badge-root { min-width: max-content; }
+._listing_1h9dn_1 :is(a, button):focus-visible { outline-offset: -2px; }
+._groupRow_1h9dn_34 { background: var(--cv-surface-raised); }
+._groupRow_1h9dn_34[data-depth="0"] .mantine-Table-td { box-shadow: inset 3px 0 0 color-mix(in srgb, var(--cv-text-secondary) 45%, transparent); }
+._groupRow_1h9dn_34[data-depth="1"] { background: var(--cv-surface-page); }
+._groupRow_1h9dn_34[data-depth="2"] { background: var(--cv-surface-sunken); }
+._groupContent_1h9dn_50 { min-height: 28px; }
+._summary_1h9dn_54 { font-variant-numeric: tabular-nums; white-space: nowrap; }
+._capRow_1h9dn_59 { background: var(--cv-surface-raised); }
+._capContent_1h9dn_63 { min-height: 28px; }
+._scroller_elj8q_1 { overflow-x: auto; }
+._scroller_elj8q_1:focus-visible { outline: 2px solid var(--mantine-primary-color-filled); outline-offset: 2px; }

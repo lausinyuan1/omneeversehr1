@@ -1,0 +1,35 @@
+._employeeHeader_rv7y4_1 { box-sizing: border-box; border-right: 0px; border-bottom: 0px; border-left: 0px; border-image: none; border-top: 4px solid var(--mantine-color-action-teal-5); color: var(--mantine-color-text); background: rgb(255, 255, 255); border-radius: 14px; grid-template-columns: 170px minmax(0px, 1fr); align-items: start; gap: 24px; padding: 20px 24px; display: grid; box-shadow: rgba(42, 48, 53, 0.1) 0px 1px 3px; }
+._employeeHeader_rv7y4_1 *, ._employeeHeader_rv7y4_1 ::before, ._employeeHeader_rv7y4_1 ::after { box-sizing: border-box; }
+._photo_rv7y4_22 { text-align: center; min-width: 0px; }
+._avatar_rv7y4_27 { box-shadow: 0 0 0 2px var(--mantine-color-action-teal-5); border: 3px solid rgb(255, 255, 255); border-radius: 50%; margin: 0px auto; }
+._avatarPlaceholder_rv7y4_34 { background: linear-gradient(135deg, #019d73, var(--mantine-color-action-teal-5)); color: rgb(255, 255, 255); font-size: 32px; font-weight: 600; }
+._avatarImage_rv7y4_41 { object-fit: cover; }
+._caption_rv7y4_45 { color: rgb(92, 101, 108); margin: 8px 0px; font-size: 13px; line-height: 1.5; }
+._photoButtons_rv7y4_52 { flex-wrap: wrap; justify-content: center; gap: 8px; display: flex; }
+._photoButton_rv7y4_52 { color: var(--mantine-color-text); font-style: inherit; font-variant: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; cursor: pointer; background: rgb(255, 255, 255); border: 1px solid rgb(154, 164, 169); border-radius: 8px; padding: 5px 14px; font-size: 14px; font-weight: 600; }
+._photoButton_rv7y4_52:focus-visible { outline-offset: 2px; outline: rgb(31, 111, 104) solid 2px; }
+._photoButton_rv7y4_52:disabled { cursor: not-allowed; }
+._removeButton_rv7y4_80 { color: rgb(163, 40, 60); background: rgb(253, 240, 242); border-color: rgb(231, 164, 174); }
+._uploadButton_rv7y4_86 { color: rgb(31, 111, 104); border-color: rgb(31, 111, 104); }
+._body_rv7y4_91 { min-width: 0px; }
+._head_rv7y4_95 { flex-wrap: wrap; align-items: center; gap: 6px 10px; display: flex; }
+._name_rv7y4_102 { min-width: 0px; color: var(--mantine-color-text); overflow-wrap: break-word; flex: 0 1 auto; margin: 0px; font-size: 22px; font-weight: 600; line-height: 1.3; }
+._pill_rv7y4_113 { color: rgb(30, 107, 79); white-space: nowrap; background: rgb(227, 244, 238); border: 0px; border-radius: 999px; flex: 0 0 auto; align-items: center; padding: 2px 10px; font-size: 13px; font-weight: 600; line-height: 1.5; display: inline-flex; }
+._bluePill_rv7y4_128 { color: rgb(31, 78, 154); background: rgb(230, 238, 251); }
+._role_rv7y4_133 { color: rgb(62, 71, 77); overflow-wrap: break-word; margin-top: 4px; font-size: 15px; line-height: 1.5; }
+._role_rv7y4_133 .mantine-Text-root, ._role_rv7y4_133 .mantine-Anchor-root { font-size: inherit; font-weight: inherit; line-height: inherit; }
+._role_rv7y4_133 .mantine-Text-root { color: inherit; }
+._pendingDepartment_rv7y4_152 { color: rgb(92, 101, 108); overflow-wrap: break-word; margin-top: 2px; font-size: 13px; line-height: 1.5; }
+._divider_rv7y4_160 { border-color: rgb(227, 231, 233); margin: 14px 0px; }
+._details_rv7y4_165 { grid-template-columns: minmax(0px, 1fr) minmax(0px, 1fr); gap: 14px 28px; min-width: 0px; margin: 0px; display: grid; }
+._detail_rv7y4_165 { min-width: 0px; }
+._label_rv7y4_177 { color: rgb(92, 101, 108); margin: 0px 0px 2px; font-size: 13px; font-weight: 500; line-height: 1.5; }
+._value_rv7y4_185 { min-width: 0px; color: var(--mantine-color-text); overflow-wrap: break-word; margin: 0px; font-size: 15px; font-weight: 600; line-height: 1.5; }
+._value_rv7y4_185 .mantine-Text-root, ._value_rv7y4_185 .mantine-Anchor-root { font-size: inherit; font-weight: inherit; line-height: inherit; }
+._value_rv7y4_185 .mantine-Text-root { color: inherit; }
+._value_rv7y4_185 .mantine-Anchor-root { color: rgb(31, 111, 104); }
+._email_rv7y4_210 { color: rgb(31, 111, 104); font-weight: inherit; overflow-wrap: break-word; }
+._sub_rv7y4_216 { color: rgb(92, 101, 108); font-size: 13px; font-weight: 400; display: block; }
+@media (width <= 640px) {
+  ._employeeHeader_rv7y4_1, ._details_rv7y4_165 { grid-template-columns: minmax(0px, 1fr); }
+}

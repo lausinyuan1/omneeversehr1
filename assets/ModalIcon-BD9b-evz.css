@@ -1,0 +1,6 @@
+._icon_1xofc_1._icon_1xofc_1 { border-radius: 50%; }
+._icon_1xofc_1._icon_1xofc_1[data-role="default"] { background-color: var(--cv-surface-sunken); color: var(--cv-text-secondary); }
+._icon_1xofc_1._icon_1xofc_1[data-role="success"] { background-color: var(--cv-status-success-surface); color: var(--cv-status-success-text); }
+._icon_1xofc_1._icon_1xofc_1[data-role="info"] { background-color: var(--cv-status-info-surface); color: var(--cv-status-info-text); }
+._icon_1xofc_1._icon_1xofc_1[data-role="warning"] { background-color: var(--cv-status-warning-surface); color: var(--cv-status-warning-text); }
+._icon_1xofc_1._icon_1xofc_1[data-role="error"] { background-color: var(--cv-status-error-surface); color: var(--cv-status-error-text); }

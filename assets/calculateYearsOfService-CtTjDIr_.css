@@ -1,0 +1,20 @@
+._avatar_lzngr_1._avatar_lzngr_1[data-empty="true"] { border: 1px dashed var(--cv-border-strong); }
+._centeredStack_lzngr_5._centeredStack_lzngr_5 { text-align: center; }
+._cropRoot_lzngr_9._cropRoot_lzngr_9 { width: 100%; }
+._cropStage_lzngr_13 { background: rgb(33, 37, 41); height: 220px; position: relative; }
+._zoomSlider_lzngr_19._zoomSlider_lzngr_19 { flex: 1 1 0%; }
+._sideLayout_lzngr_23 { flex-wrap: wrap; align-items: center; gap: 18px; width: 100%; display: flex; }
+._sideAvatar_lzngr_31._sideAvatar_lzngr_31 { flex: 0 0 120px; }
+._sideAvatar_lzngr_31._sideAvatar_lzngr_31 .mantine-Avatar-placeholder { color: rgb(255, 255, 255); font-size: 18px; font-weight: 700; }
+._sideControls_lzngr_41._sideControls_lzngr_41 { min-width: 0px; }
+._sideActionButton_lzngr_45._sideActionButton_lzngr_45 .mantine-Button-label { font-size: 12px; font-weight: 600; }
+._sideActionButton_lzngr_45._sideActionButton_lzngr_45 .mantine-Button-section { margin-inline-end: 8px; }
+._sideRemoveButton_lzngr_54._sideRemoveButton_lzngr_54 { opacity: 1; color: var(--mantine-color-action-teal-8); background-color: rgba(0, 0, 0, 0); }
+._sideRemoveButton_lzngr_54._sideRemoveButton_lzngr_54 .mantine-Button-label { font-size: 12px; font-weight: 600; }
+._sideRemoveButton_lzngr_54._sideRemoveButton_lzngr_54 .mantine-Button-section { margin-inline-end: 8px; }
+._sideRemoveButton_lzngr_54._sideRemoveButton_lzngr_54[data-available="false"] { opacity: 0.45; }
+._helperText_lzngr_73._helperText_lzngr_73 { font-size: 10.5px; }
+._dropzone_lzngr_77._dropzone_lzngr_77 { background: 0px 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding: 0px; }
+._dropzoneContent_lzngr_83._dropzoneContent_lzngr_83 { text-align: center; pointer-events: none; }
+._addPhotoControl_lzngr_88 { position: relative; }
+._addPhotoBadge_lzngr_92 { background: var(--mantine-color-action-teal-6); border: 2px solid var(--cv-surface-raised); border-radius: 50%; justify-content: center; align-items: center; width: 26px; height: 26px; display: flex; position: absolute; bottom: -2px; right: -2px; }

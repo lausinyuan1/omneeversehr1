@@ -1,0 +1,8 @@
+._paper_mb550_2._paper_mb550_2 { min-width: 0px; overflow: hidden; }
+._previewButton_mb550_7._previewButton_mb550_7 { width: 100%; display: block; }
+._media_mb550_12._media_mb550_12 { background: var(--cv-surface-sunken); border-bottom: 1px solid var(--cv-border-default); place-items: center; height: clamp(5.25rem, 13.5vw, 6.75rem); display: grid; overflow: hidden; }
+._media_mb550_12._media_mb550_12[data-state="failed"] { background: repeating-linear-gradient(135deg, var(--cv-surface-sunken), var(--cv-surface-sunken) .75rem, var(--cv-surface-page) .75rem, var(--cv-surface-page) 1.5rem); }
+._image_mb550_31 { object-fit: cover; width: 100%; height: 100%; }
+._content_mb550_37._content_mb550_37 { text-align: left; min-width: 0px; }
+._footer_mb550_42._footer_mb550_42 { min-width: 0px; }
+._grid_1rffr_2._grid_1rffr_2 { gap: var(--mantine-spacing-sm); grid-template-columns: repeat(auto-fill, minmax(min(100%, 12rem), 14rem)); display: grid; }

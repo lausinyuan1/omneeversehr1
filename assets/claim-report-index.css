@@ -1,0 +1,25 @@
+/* Full report browse page shares the tabbed table rhythm with leave applications. */
+.record-index-panel .lb-panel-heading{padding-bottom:12px}
+.record-index-panel .record-index-tabs{display:flex;align-items:stretch;gap:26px;padding:0 28px;border-bottom:1px solid #d7e7ef;overflow-x:auto}
+.record-index-tabs button{position:relative;flex:0 0 auto;padding:8px 8px 14px;border:0;background:transparent;color:#526c80;font:600 14px 'Segoe UI',Arial,sans-serif;cursor:pointer;white-space:nowrap}
+.record-index-tabs button[aria-pressed=true]{color:#00858d}
+.record-index-tabs button[aria-pressed=true]::after{content:'';position:absolute;left:0;right:0;bottom:0;height:3px;border-radius:3px 3px 0 0;background:#00b8ad}
+.record-index-tabs button:focus-visible{outline:2px solid #008b89;outline-offset:2px}
+.record-index-panel .mc-search{padding:22px 28px 26px}
+.record-index-panel .mc-search input{height:46px}
+.record-index-panel #mc-reports{overflow-x:auto;border-top:1px solid #deebf1}
+.record-index-panel .record-index-table{width:100%;min-width:800px;border-collapse:collapse;text-align:left;font-family:'Segoe UI',Arial,sans-serif}
+.record-index-table th{padding:16px 26px;background:#e8f1f7;color:#35546a;font-size:12px;font-weight:600;white-space:nowrap}
+.record-index-table td{padding:20px 26px;border-bottom:1px solid #deebf1;color:#213c52;font-size:13px;vertical-align:middle}
+.record-index-table tbody tr:nth-child(even){background:#f0f6fa}
+.record-index-table tbody tr:hover{background:#eaf6f5}
+.record-index-table th:last-child,.record-index-table td:last-child{text-align:right}
+.record-index-name{display:flex;align-items:center;gap:12px}
+.record-index-name strong{font-size:14px;font-weight:600}
+.record-index-icon{display:grid;place-items:center;flex:0 0 42px;width:42px;height:42px;border-radius:13px;background:#d9f0ed;color:#006f75;font-size:19px}
+.record-index-count{display:inline-block;padding:7px 12px;border-radius:9px;background:#e3f2f7;color:#086777;white-space:nowrap}
+.record-index-amount{font-size:15px!important;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.record-index-link{display:inline-flex;align-items:center;justify-content:center;padding:10px 14px;border:1px solid #bfe2dc;border-radius:9px;background:#fff;color:#006a72;font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap}
+.record-index-link:hover{background:#eaf7f4}.record-index-link:focus-visible{outline:2px solid #008b89;outline-offset:2px}
+.record-index-footer{padding:19px 28px;color:#526c80;font-size:12px}
+@media(max-width:700px){.record-index-panel .record-index-tabs{gap:12px;padding:0 16px}.record-index-tabs button{font-size:12px;padding:8px 6px 14px}.record-index-panel .mc-search{padding:18px 16px}.record-index-footer{padding:17px 16px}}

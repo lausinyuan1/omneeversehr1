@@ -1,0 +1,54 @@
+@import url('dialog-system.css');
+@import url('typography-consistency.css');
+@import url('spacing-consistency.css');
+/* Shared control states for every page and subpage. Loaded after page styles. */
+body :is(input:not([type=checkbox]):not([type=radio]),textarea,select,[role=combobox],.ap-filter-trigger,.ws-select-trigger):is(:focus,:focus-visible),
+body :is(.listing-search,.mg-search,.emp-search,.sub-search):focus-within,
+body .ap-filter-trigger[aria-expanded=true]{outline:none!important;box-shadow:none!important;border-color:#8faabc!important}
+body .ap-filter-trigger:is(:hover,:focus,[aria-expanded=true]){background:#fff!important;border-color:#8faabc!important;box-shadow:none!important}
+body .ap-filter-option:focus-visible{outline:1px solid #8faabc;outline-offset:-2px}
+body .ws-native-select{position:absolute!important;width:1px!important;height:1px!important;min-height:0!important;padding:0!important;margin:0!important;clip-path:inset(50%)!important;overflow:hidden!important;opacity:0!important;pointer-events:none!important}
+body .ws-select-trigger{box-sizing:border-box;display:flex!important;flex-direction:row!important;align-items:center;justify-content:space-between;gap:12px;width:100%;min-width:0;height:43px;min-height:43px;margin:0;padding:0 14px!important;border:1px solid #bed3df;border-radius:9px;background:#fff;color:#284459;font:400 13px/20px 'Segoe UI',Arial,sans-serif;text-align:left;cursor:pointer;box-shadow:none}
+body .ws-select-trigger>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body .ws-select-trigger>svg{display:block;width:16px!important;height:16px!important;flex:0 0 16px;color:#526c80;transition:transform .15s}
+body .ws-select-trigger[aria-expanded=true]{border-color:#8faabc}
+body .ws-select-trigger[aria-expanded=true]>svg{transform:rotate(180deg)}
+body .ws-select-trigger:disabled{background:#edf4f8;color:#708394;cursor:not-allowed}
+body .ws-select-menu{position:fixed;z-index:10000;box-sizing:border-box;margin:0;padding:6px;border:1px solid #d6e4eb;border-radius:11px;background:#fff;box-shadow:0 10px 28px #183d5820;overflow:auto;overscroll-behavior:contain}
+body .ws-select-menu[hidden]{display:none!important}
+body .ws-select-option{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:38px;padding:9px 12px;border:0;border-radius:6px;background:#fff;color:#284459;font:400 13px/20px 'Segoe UI',Arial,sans-serif;text-align:left;cursor:pointer;white-space:normal}
+body .ws-select-option:is(:hover,:focus){background:#edf4f8;outline:none;box-shadow:none}
+body .ws-select-option[aria-selected=true]{background:#e8f3f4;color:#235566;font-weight:600}
+body .ws-select-option:disabled{opacity:.5;cursor:not-allowed}
+body .ws-select-option>span:last-child{width:16px;flex:0 0 16px}
+body .mantine-Input-section[data-position=right]{right:12px}
+body input[role=combobox]{padding-right:42px!important}
+body .mantine-ComboboxChevron-chevron{width:16px;height:16px;color:#526c80}
+
+body .ws-control-error{display:block;color:#a43848;font:12px/18px "Segoe UI",sans-serif;margin-top:5px}body .ws-control-error[hidden]{display:none!important}
+
+/* Calendar controls share the dropdown palette and spacing. */
+body .ws-date-field{position:relative;display:flex;align-items:center;width:100%;min-width:0}
+body .ws-date-field>input.ws-date-text{width:100%;box-sizing:border-box;height:43px;min-height:43px;padding:0 46px 0 14px!important;border:1px solid #bed3df;border-radius:9px;background:#fff;color:#284459;font:13px/20px 'Segoe UI',Arial,sans-serif}
+body .ws-date-field>button.ws-date-toggle{position:absolute;right:7px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:30px;height:30px;min-height:0;padding:0;border:0;border-radius:6px;background:transparent;color:#526c80;cursor:pointer}
+body .ws-date-toggle svg{width:17px;height:17px}
+body .ws-calendar{position:fixed;z-index:10000;box-sizing:border-box;width:300px;max-width:calc(100vw - 24px);padding:14px;border:1px solid #d6e4eb;border-radius:12px;background:#fff;box-shadow:0 10px 28px #183d5820;color:#284459;font:13px/20px 'Segoe UI',Arial,sans-serif;overflow:auto}
+body .ws-calendar[hidden]{display:none!important}
+body .ws-calendar button{font:500 13px/20px 'Segoe UI',Arial,sans-serif;min-width:0;min-height:0;margin:0;box-sizing:border-box;border:0;border-radius:7px;background:transparent;color:#284459;cursor:pointer;box-shadow:none;padding:0}
+body .ws-calendar button:hover,body .ws-calendar button:focus-visible{background:#edf4f8;outline:1px solid #8faabc;outline-offset:-1px;box-shadow:none}
+body .ws-calendar button:disabled{opacity:.35;cursor:not-allowed}
+body .ws-calendar-header{display:flex;align-items:center;gap:6px;margin-bottom:12px}
+body .ws-calendar-header .ws-calendar-title{flex:1;text-align:left;height:32px;padding:0 7px;font-weight:600}
+body .ws-calendar-header .ws-calendar-arrow{display:grid;place-items:center;width:30px;height:30px;border:1px solid #d6e4eb}
+body .ws-calendar-arrow svg{width:16px;height:16px;display:block}
+body .ws-calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+body .ws-calendar-weekday{text-align:center;padding:3px 0 7px;font-size:11px;color:#708394}
+body .ws-calendar-grid button{height:33px;font-variant-numeric:tabular-nums}
+body .ws-calendar-grid button[data-other=true]{color:#9aaab6}
+body .ws-calendar-grid button[aria-current=date]{box-shadow:inset 0 0 0 1px #b6ced9}
+body .ws-calendar-grid button[aria-pressed=true]{background:#007e86;color:#fff}
+body .ws-calendar-footer{display:flex;justify-content:space-between;border-top:1px solid #e1ebf0;margin-top:12px;padding-top:10px}
+body .ws-calendar-footer button{padding:5px 8px;color:#356277}
+body .ws-calendar-months{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+body .ws-calendar-months button{height:36px;border:1px solid #e1ebf0}
+body .ws-calendar input.ws-calendar-year{width:90px;height:32px;min-height:32px;margin:0 auto 12px;display:block;padding:4px 8px;border:1px solid #bed3df;border-radius:7px;background:#fff;color:#284459;font:600 14px/20px 'Segoe UI',sans-serif}

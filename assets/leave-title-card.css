@@ -1,0 +1,50 @@
+/* Match the soft dashboard cards while keeping a compact detail-page header. */
+body main .leave-application-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 20px;
+  padding: 26px 28px;
+  border: 1px solid #fff;
+  border-radius: 20px;
+  background: linear-gradient(115deg, #f2fcfd 0%, #dff8f7 55%, #c5eff0 100%);
+  box-shadow: 0 10px 25px #235f7510;
+}
+body main .leave-application-hero::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  width: 65%;
+  height: 180%;
+  right: -10%;
+  bottom: -140%;
+  transform: rotate(-14deg);
+  background: #85dedb55;
+  border-radius: 50%;
+}
+body main .leave-hero-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 54px;
+  height: 54px;
+  border-radius: 16px;
+  color: white;
+  background: linear-gradient(140deg, #23cbc0, #009799);
+  border: 1px solid #68dfd4;
+  box-shadow: 0 6px 14px #009b9926, inset 0 1px 2px #ffffff66;
+}
+body main .leave-hero-icon svg { width: 28px; height: 28px; }
+body main .leave-application-hero ._identity_ave2s_5 { flex: 1; min-width: 0; gap: 6px; }
+body main .leave-application-hero h1.ws-page-title { font-size: 28px!important; line-height: 1.25!important; margin: 0; color: #172f43; }
+body main .leave-application-hero ._identity_ave2s_5 > p { margin: 0; font-size: 14px; line-height: 1.5; color: #48687d!important; }
+body main .leave-application-hero .mantine-Badge-root { height: auto; padding: 7px 13px; border-radius: 20px; font-size: 12px!important; background: #f6fcff; color: #17617d; border: 1px solid #c3e0e9; }
+@media(max-width:600px) {
+  body main .leave-application-hero { padding: 20px; gap: 14px; flex-wrap: wrap; }
+  body main .leave-application-hero h1.ws-page-title { font-size: 24px!important; }
+  body main .leave-application-hero ._identity_ave2s_5 { flex-basis: calc(100% - 70px); }
+  body main .leave-application-hero ._actions_ave2s_16 { margin-left: 68px; }
+}

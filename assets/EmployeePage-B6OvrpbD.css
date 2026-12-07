@@ -1,0 +1,5 @@
+._action_vtbcj_1 { justify-content: space-between; align-items: center; gap: var(--cv-nav-row-gap); padding: var(--cv-nav-row-padding-y) var(--cv-nav-row-padding-x); border: 1px solid var(--cv-border-default); border-radius: var(--mantine-radius-md); background-color: var(--cv-surface-raised); color: var(--mantine-color-text); text-decoration: none; display: flex; }
+._action_vtbcj_1:hover { border-color: var(--cv-border-strong); background-color: var(--cv-surface-sunken); }
+._action_vtbcj_1:focus-visible { outline: 2px solid var(--cv-focus); outline-offset: -2px; }
+._icon_vtbcj_24 { color: var(--cv-text-secondary); flex: 0 0 auto; }
+._chevron_vtbcj_29 { color: var(--cv-text-sub); flex: 0 0 auto; }

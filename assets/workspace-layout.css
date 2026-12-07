@@ -1,0 +1,27 @@
+/* One content grid for the complete workspace, including every captured subpage. */
+:root{--workspace-sidebar:238px;--workspace-space-x:36px;--workspace-space-y:32px;--workspace-section-gap:24px}
+body main.ws-page{box-sizing:border-box!important;margin:0 0 0 var(--workspace-sidebar)!important;padding:var(--workspace-space-y) var(--workspace-space-x)!important;width:auto!important;max-width:none!important;min-width:0!important;font-family:'Segoe UI',Arial,sans-serif!important;font-size:14px;line-height:1.5}
+body main.ws-page .ws-content-width,body main.ws-page .ws-form{width:100%!important;max-width:none!important;margin-inline:0!important;min-width:0!important}
+body main.ws-page>.mantine-Container-root{max-width:none!important;width:100%!important;padding:0!important}
+body main.ws-page .ws-page-title{font-family:'Segoe UI',Arial,sans-serif!important;font-size:32px!important;line-height:1.3!important;font-weight:650!important;letter-spacing:-.8px!important;color:#172b40!important;margin:0!important}
+body main.ws-page .ws-title-group>p{font-size:14px!important;line-height:21px!important;margin:8px 0 0!important;color:#40596f!important}
+body main.ws-page .ws-title-group>:is(.emp-eyebrow,.mg-eyebrow,.ap-eyebrow,.picker-eyebrow,.eyebrow){font-size:10px!important;line-height:15px!important;font-weight:600!important;letter-spacing:1.5px!important;color:#086777!important;margin:0 0 9px!important}
+body main.ws-page .sub-context{margin:0 0 24px!important;padding:0!important;min-height:18px;font-size:12px;line-height:18px}
+body main.ws-page .sub-form-toolbar{margin:0 0 24px!important;padding:0;gap:8px}
+body main.ws-page .mantine-Accordion-root{width:100%!important;max-width:none!important;gap:24px!important}
+body main.ws-page .mantine-Accordion-item{width:100%!important;max-width:none!important;border-radius:14px!important}
+body main.ws-page .mantine-Accordion-control{padding:18px 24px!important;min-height:60px;font-size:14px!important;line-height:21px!important}
+body main.ws-page .mantine-Accordion-content{padding:24px!important}
+body main.ws-page .sub-field-grid{gap:24px!important;grid-template-columns:repeat(2,minmax(0,1fr))}
+body main.ws-page .mantine-InputWrapper-label{font-size:12px!important;line-height:18px!important;text-transform:none!important;letter-spacing:normal!important;margin-bottom:8px!important;color:#35546a!important}
+body main.ws-page :is(.mantine-Input-input,.sub-select){font-family:'Segoe UI',Arial,sans-serif!important;font-size:13px!important;line-height:20px!important;min-height:43px;border-radius:8px!important}
+body main.ws-page .mantine-Accordion-itemTitle{margin:0!important}
+body main.ws-page .ws-title-group{min-width:0}
+body main.ws-page>div>.mantine-Stack-root{padding-block:0!important;--stack-gap:24px!important}
+body main.ws-page [class*="_root_ave2s_"]{gap:0!important;padding:0!important;margin:0!important}
+body main.ws-page [class*="_root_ave2s_"] .mantine-Breadcrumbs-root{display:none!important}
+body main.ws-page [class*="_root_ave2s_"] .ws-title-group{margin:0!important;padding:0!important}
+@media(max-width:1200px) and (min-width:761px){:root{--workspace-sidebar:210px;--workspace-space-x:24px;--workspace-space-y:28px}}
+@media(max-width:760px){:root{--workspace-sidebar:0px;--workspace-space-x:16px;--workspace-space-y:24px}body main.ws-page .ws-page-title{font-size:29px!important}body main.ws-page .sub-field-grid{grid-template-columns:minmax(0,1fr)!important;gap:18px!important}body main.ws-page .mantine-Accordion-content{padding:18px 16px!important}body main.ws-page .mantine-Accordion-control{padding:16px!important}body main.ws-page .ws-title-group>p{font-size:13px!important}}
+body main.ws-page ._container_rb23n_1[data-variant="page"]{width:100%!important;max-width:none!important;margin-inline:0!important;--attachment-preview-shell-max-width:100%!important}
+body main.ws-page ._layout_rb23n_12{gap:24px!important}

@@ -1,0 +1,7 @@
+._drawerContent_vc5m9_1._drawerContent_vc5m9_1 { flex-direction: column; display: flex; }
+._drawerBody_vc5m9_6._drawerBody_vc5m9_6 { flex-direction: column; flex: 1 1 0%; min-height: 0px; padding: 0px; display: flex; }
+._editorForm_vc5m9_14._editorForm_vc5m9_14 { flex-direction: column; min-height: 0px; display: flex; }
+._editorForm_vc5m9_14._editorForm_vc5m9_14[data-footer="pinned"] { flex: 1 1 0%; }
+._editorContent_vc5m9_24._editorContent_vc5m9_24 { min-height: 0px; overflow-y: auto; }
+._editorContent_vc5m9_24._editorContent_vc5m9_24[data-footer="pinned"] { flex: 1 1 0%; }
+._drawerFooter_vc5m9_33._drawerFooter_vc5m9_33 { border-top: 1px solid var(--mantine-color-default-border); }

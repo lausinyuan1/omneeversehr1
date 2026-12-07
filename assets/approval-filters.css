@@ -1,0 +1,22 @@
+.approvals-view .ap-filter-row{gap:10px;margin-top:12px}
+.ap-filter-control{flex:1;min-width:0}
+.ap-filter-label{display:block;font-size:10px;font-weight:600;letter-spacing:.5px;color:#4b6074;margin:0 0 5px 2px;text-transform:uppercase}
+.ap-filter-trigger{width:100%;min-height:42px;display:flex;align-items:center;justify-content:space-between;gap:5px;padding:9px 10px;background:#fff;border:1px solid #bed3df;border-radius:9px;color:#263e54;font-size:11px;font-weight:500;text-align:left;box-shadow:0 1px 2px #173e5405}
+.ap-filter-trigger>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ap-filter-trigger svg{width:14px;height:14px;color:#668296;transition:transform .15s}
+.ap-filter-trigger:hover{background:#f0faf9;border-color:#7abfb9}
+.ap-filter-trigger[aria-expanded=true]{background:#effaf8;border-color:#00958f;box-shadow:0 0 0 3px #00958f15}
+.ap-filter-trigger[aria-expanded=true] svg{transform:rotate(180deg)}
+.ap-filter-trigger:focus-visible,.ap-filter-option:focus-visible{outline:2px solid #008b89;outline-offset:2px}
+.ap-filter-menu{position:fixed;z-index:600;margin:0;padding:7px;background:#fff;border:1px solid #d6e4eb;border-radius:13px;box-shadow:0 14px 40px #183d5824,0 3px 8px #183d580a;max-height:calc(100dvh - 24px);overflow:auto}
+.ap-filter-option{border:0;background:#fff;width:100%;display:flex;align-items:center;gap:11px;padding:12px 11px;border-radius:8px;text-align:left;min-height:57px;color:#273e51;cursor:pointer}
+.ap-filter-option+.ap-filter-option{margin-top:3px}
+.ap-filter-option:hover,.ap-filter-option:focus{background:#f0f6fa}
+.ap-filter-option[aria-selected=true]{background:#e5f7f2;color:#065e60}
+.ap-filter-option-main{display:block;flex:1;min-width:0}
+.ap-filter-option strong{font-size:13px;font-weight:600;display:block;line-height:1.4}
+.ap-filter-option small{font-size:11px;color:#50697a;display:block;line-height:1.5;margin-top:3px;font-weight:400}
+.ap-filter-check{display:grid;place-items:center;width:21px;height:21px;flex-shrink:0;border-radius:50%;background:#008c84;color:#fff;font-size:13px;visibility:hidden}
+.ap-filter-option[aria-selected=true] .ap-filter-check{visibility:visible}
+@media(max-width:760px){.ap-filter-trigger{min-height:44px;font-size:12px}.ap-filter-label{font-size:11px}.ap-filter-option{min-height:61px}}
+@media(prefers-reduced-motion:reduce){.ap-filter-trigger svg{transition:none}}

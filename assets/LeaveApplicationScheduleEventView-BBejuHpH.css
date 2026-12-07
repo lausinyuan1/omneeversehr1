@@ -1,0 +1,6 @@
+._root_1jvx1_1 [role="tablist"] { background: 0px 0px; border: 0px; gap: 6px; }
+._root_1jvx1_1 [role="tab"] { min-height: 44px; color: var(--cv-text-secondary); background: 0px 0px; border: 0px; border-radius: 999px; padding-inline: 14px; }
+._root_1jvx1_1 [role="tablist"]::before, ._root_1jvx1_1 [role="tab"]::before { display: none; }
+._root_1jvx1_1 [role="tab"]:hover { background: var(--cv-surface-sunken); }
+._root_1jvx1_1 [role="tab"][aria-selected="true"] { background: var(--cv-nav-selection-surface); color: var(--cv-nav-selection-text); font-weight: 600; }
+._root_1jvx1_1 [role="tab"]:focus-visible { outline: 2px solid var(--cv-focus); outline-offset: -2px; }

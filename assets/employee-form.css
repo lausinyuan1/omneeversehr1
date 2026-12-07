@@ -1,0 +1,12 @@
+/* Compact employee entry form, retaining shared controls and section behaviour. */
+body.compact-employee-form main.ws-page .mantine-Accordion-root{gap:12px!important}
+body.compact-employee-form main.ws-page .mantine-Accordion-control{min-height:44px;padding:10px 20px!important}
+body.compact-employee-form main.ws-page .mantine-Accordion-label{font-size:14px;line-height:22px}
+body.compact-employee-form main.ws-page .mantine-Accordion-content{padding:16px 20px!important}
+body.compact-employee-form main.ws-page .sub-field-grid{gap:16px 20px!important;align-items:start!important}
+body.compact-employee-form main.ws-page .mantine-InputWrapper-label{margin-bottom:5px!important}
+body.compact-employee-form main.ws-page .mantine-InputWrapper-description{font-size:11px!important;line-height:1.4!important;margin:5px 0 0!important}
+body.compact-employee-form main.ws-page .sub-form-toolbar{margin-bottom:14px!important}
+body.compact-employee-form main.ws-page form .mantine-Stack-root{--stack-gap:16px!important}
+@media(min-width:1200px){body.compact-employee-form main.ws-page .mantine-Accordion-item:not(:first-child) .sub-field-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:760px){body.compact-employee-form main.ws-page .mantine-Accordion-content{padding:14px 16px!important}body.compact-employee-form main.ws-page .mantine-Accordion-control{padding:10px 16px!important}body.compact-employee-form main.ws-page .sub-field-grid{grid-template-columns:1fr!important;gap:14px!important}}

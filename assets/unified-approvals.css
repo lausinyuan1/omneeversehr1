@@ -1,0 +1,17 @@
+/* All approvals URLs share this shell; no legacy layout stylesheet is loaded. */
+.approvals-page{max-width:none}
+.ap-workspace{grid-template-columns:315px minmax(0,1fr)}
+.ap-heading h1{font-size:30px}.ap-inbox,.ap-detail{border-radius:12px}
+.ap-caption-link{border:0;padding:0;background:none;color:#007782;cursor:pointer;font:inherit;font-size:10px;margin-left:auto}
+.ap-snapshot{color:#566477;font-size:12px;line-height:1.7;overflow-wrap:anywhere}
+.ap-snapshot .snapshot-block{margin:16px 0;padding:16px;border:1px solid #e8edf3;border-radius:9px;background:#fff}
+.ap-snapshot p{margin:6px 0}.ap-snapshot h1,.ap-snapshot h2,.ap-snapshot h3{font-size:15px;font-weight:600;color:#344356;margin:14px 0 8px}
+.ap-snapshot dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding:0;margin:0}
+.ap-snapshot dt{font-size:11px;color:#8491a2}.ap-snapshot dd{margin:4px 0 0;font-size:13px;color:#435367}
+.ap-snapshot table{border-collapse:collapse;width:100%;font-size:11px}.ap-snapshot th{background:#f6f9fc;font-weight:500;text-align:left;color:#8391a3}.ap-snapshot td,.ap-snapshot th{padding:10px 8px;border-bottom:1px solid #edf1f5;vertical-align:top}
+.ap-snapshot img{max-width:100%;height:auto}.ap-snapshot svg{width:17px;height:17px;vertical-align:middle}.ap-snapshot button,.ap-snapshot input,.ap-snapshot textarea{font:inherit;max-width:100%}.ap-snapshot button{border:1px solid #dce7ed;border-radius:6px;background:#f5fafb;color:#007782;padding:5px 9px;margin:3px}
+.ap-snapshot a{color:#007782}.ap-snapshot label{font-size:11px;color:#8592a1}.ap-snapshot textarea{width:100%;min-height:60px;border:1px solid #dde6ee;border-radius:7px;padding:8px}
+.ap-detail-content:has(.ap-snapshot){overflow:auto}.ap-snapshot-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}.ap-snapshot-toolbar h3{margin:0;font-size:13px}
+@media(max-width:1200px){.ap-workspace{grid-template-columns:280px minmax(0,1fr)}}
+@media(max-width:1000px){.ap-workspace{grid-template-columns:245px minmax(0,1fr)}}
+@media(max-width:760px){.ap-workspace{grid-template-columns:minmax(0,1fr)}.ap-heading h1{font-size:27px}.ap-snapshot dl{grid-template-columns:minmax(0,1fr)}}

@@ -1,0 +1,19 @@
+._root_ave2s_1 { min-width: 0px; }
+._identity_ave2s_5 { overflow-wrap: anywhere; flex: 1 1 18rem; min-width: 0px; }
+._title_ave2s_11 { color: var(--page-header-ink,var(--cv-nav-selection-text)); overflow-wrap: anywhere; }
+._actions_ave2s_16 { flex-shrink: 0; max-width: 100%; margin-inline-start: auto; }
+._hero_ave2s_21 { --page-header-ink: var(--cv-text-inverse); --showcase-ink: var(--cv-nav-selection-text); --showcase-tint: var(--cv-nav-selection-surface); isolation: isolate; background: var(--showcase-ink); border-radius: 24px; padding: 24px 28px 28px; position: relative; overflow: hidden; }
+._hero_ave2s_21::after { content: ""; z-index: -1; inset-inline-end: -72px; border-top-color: ; border-top-style: ; border-top-width: ; border-right-color: ; border-right-style: ; border-right-width: ; border-bottom-style: ; border-bottom-width: ; border-left-color: ; border-left-style: ; border-left-width: ; border-image-source: ; border-image-slice: ; border-image-width: ; border-image-outset: ; border-image-repeat: ; border-bottom-color: color-mix(in srgb, var(--mantine-color-lime-4) 35%, transparent); pointer-events: none; border-radius: 50%; width: 280px; height: 280px; position: absolute; top: -130px; }
+._hero_ave2s_21 .mantine-Title-root { letter-spacing: -0.8px; font-size: clamp(26px, 3vw, 34px); line-height: 1.2; }
+._hero_ave2s_21 .mantine-Breadcrumbs-root, ._hero_ave2s_21 .mantine-Breadcrumbs-root a, ._hero_ave2s_21 .mantine-Breadcrumbs-separator, ._hero_ave2s_21 .mantine-Anchor-root { color: var(--showcase-tint); }
+._hero_ave2s_21 .mantine-Breadcrumbs-root { --mantine-color-dimmed: var(--showcase-tint); --cv-text-secondary: var(--showcase-tint); --cv-text-sub: var(--showcase-tint); overflow-wrap: anywhere; min-width: 0px; }
+._hero_ave2s_21 .mantine-Breadcrumbs-root > * { min-width: 0px; }
+._hero_ave2s_21 .mantine-Breadcrumbs-breadcrumb, ._hero_ave2s_21 .mantine-Breadcrumbs-breadcrumb * { overflow-wrap: anywhere; white-space: normal; min-width: 0px; }
+._hero_ave2s_21 .mantine-Breadcrumbs-root a { overflow-wrap: anywhere; white-space: normal; }
+._hero_ave2s_21 .mantine-Text-root[data-size="sm"] { --mantine-color-dimmed: var(--showcase-tint); --cv-text-secondary: var(--showcase-tint); --cv-text-sub: var(--showcase-tint); }
+._hero_ave2s_21 .mantine-Breadcrumbs-root a:hover, ._hero_ave2s_21 .mantine-Anchor-root:hover { color: var(--cv-text-inverse); }
+._hero_ave2s_21 ._actions_ave2s_16 .mantine-Button-root:not([data-variant]), ._hero_ave2s_21 ._actions_ave2s_16 .mantine-Button-root[data-variant="filled"] { --button-bg: var(--cv-surface-raised) !important; --button-hover: color-mix(in srgb, var(--cv-surface-raised) 88%, var(--showcase-ink)) !important; --button-color: var(--showcase-ink) !important; }
+@media (width <= 48em) {
+  ._hero_ave2s_21 { border-radius: 18px; padding: 20px; }
+  ._hero_ave2s_21::after { opacity: 0.4; }
+}

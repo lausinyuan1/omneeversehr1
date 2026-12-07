@@ -1,0 +1,24 @@
+.claim-types-page .claims-reports-banner{margin-bottom:24px}
+.claim-types-page .claim-types-panel{margin-top:0}
+.claim-types-page .claim-types-panel .lb-panel-heading{padding-bottom:20px}
+.claim-types-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:0 24px 26px}
+.claim-type-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;min-width:0;min-height:250px;box-sizing:border-box;padding:22px 24px;border:1px solid #dce8ee;border-radius:14px;background:#fff}
+.claim-type-card h3{max-width:calc(100% - 58px);min-height:40px;margin:0;color:#526c80;font-size:15px;font-weight:600;line-height:1.4;overflow-wrap:anywhere}
+.claim-type-icon{position:absolute;top:20px;right:22px;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--leave-track);color:var(--leave-accent)}
+.claim-type-icon svg{width:23px;height:23px}
+.claim-type-card .leave-type-year{margin:5px 0 18px}
+.claim-type-card .claim-type-value{margin-top:auto}
+.claim-type-card .claim-type-description{margin:14px 0 0}
+.claim-type-card .claim-type-meter{margin:18px 0}
+.claim-type-card .claim-type-status{margin-top:0;background:var(--leave-track);color:#365e71}
+.claim-type-card:nth-child(9n + 1){--leave-accent:#16a6a2;--leave-track:#d9f1ef}
+.claim-type-card:nth-child(9n + 2){--leave-accent:#5297d1;--leave-track:#dfecf7}
+.claim-type-card:nth-child(9n + 3){--leave-accent:#9b7fd4;--leave-track:#eee8f8}
+.claim-type-card:nth-child(9n + 4){--leave-accent:#da7caa;--leave-track:#f9e8f0}
+.claim-type-card:nth-child(9n + 5){--leave-accent:#c69337;--leave-track:#f8efd9}
+.claim-type-card:nth-child(9n + 6){--leave-accent:#598fca;--leave-track:#e4effa}
+.claim-type-card:nth-child(9n + 7){--leave-accent:#5389b6;--leave-track:#e2eef6}
+.claim-type-card:nth-child(9n + 8){--leave-accent:#6980c8;--leave-track:#e7eafa}
+.claim-type-card:nth-child(9n + 9){--leave-accent:#8c81aa;--leave-track:#eeeaf5}
+@media(max-width:900px){.claim-types-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.claim-types-grid{grid-template-columns:minmax(0,1fr);padding:0 16px 20px}}

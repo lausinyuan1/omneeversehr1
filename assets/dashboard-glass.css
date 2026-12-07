@@ -1,0 +1,93 @@
+/* Reference-inspired blue/teal glass treatment. Dashboard-only, no layout changes. */
+body:is(.dashboard-view,.approvals-view,.employees-view){
+ background-color:#cce8f7!important;
+ background-image:url('dashboard-waves.svg'),radial-gradient(ellipse at 96% 8%,#78e0d4 0,transparent 43%),radial-gradient(ellipse at 62% 19%,#a3cdf8 0,transparent 53%),linear-gradient(125deg,#edf7ff 0%,#c9eaf7 42%,#b8dcf7 72%,#a7e5e7 100%)!important;
+ background-size:100% 100vh,100% 100vh,100% 100vh,100% 100vh;
+ background-position:center top;background-repeat:no-repeat;background-attachment:fixed;
+ color:#18344f;
+}
+:is(.dashboard-view,.approvals-view,.employees-view) .clean-sidebar{background:linear-gradient(145deg,#f5fbfff2,#e9f4ffcf);border-right:1px solid #ffffff80;box-shadow:4px 0 30px #266d9b08;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+:is(.dashboard-view,.approvals-view,.employees-view) .clean-topbar{background:linear-gradient(105deg,#f4fbff9c,#e5f4ff68,#d5fff459);border-bottom:1px solid #ffffff87;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+:is(.dashboard-view,.approvals-view,.employees-view) .clean-nav-link{color:#3e566e}
+:is(.dashboard-view,.approvals-view,.employees-view) .clean-nav-link svg{color:#708da4}
+:is(.dashboard-view,.approvals-view,.employees-view) .clean-nav-link.is-active{background:linear-gradient(100deg,#baf6f0,#89e3da);color:#075e66;box-shadow:inset 0 1px 0 #ffffff80}
+:is(.dashboard-view,.approvals-view,.employees-view) .clean-nav-link.is-active svg{color:#008f90}
+:is(.dashboard-view,.approvals-view,.employees-view) .clean-nav-link:hover{background:#d5f7f2}
+:is(.dashboard-view,.approvals-view,.employees-view) .nav-count{background:#adede8;color:#006d75;box-shadow:0 2px 7px #069b9d12}
+:is(.dashboard-view,.approvals-view,.employees-view) .nav-bottom{border-top-color:#b8d8e866}
+:is(.dashboard-view,.approvals-view,.employees-view) .workspace-label{color:#5d748d}:is(.dashboard-view,.approvals-view,.employees-view) .company-name{color:#253e58}:is(.dashboard-view,.approvals-view,.employees-view) .company-name>span{color:#6b8096}
+:is(.dashboard-view,.approvals-view,.employees-view) .sidebar-profile{background:#ecf7ff90;border:1px solid #ffffff60;border-radius:18px;margin-bottom:18px;padding:14px 8px}
+:is(.dashboard-view,.approvals-view,.employees-view) .sidebar-profile small{color:#607d94}
+:is(.dashboard-view,.approvals-view,.employees-view) .top-avatar,:is(.dashboard-view,.approvals-view,.employees-view) .sidebar-profile .avatar{background:linear-gradient(135deg,#bcf8ed,#c5ebff);color:#076673;box-shadow:0 3px 9px #267c9b16;border:1px solid #ffffff6b}
+:is(.dashboard-view,.approvals-view,.employees-view) .global-search{background:#effbffd4;border:1px solid #ffffffb3;box-shadow:inset 0 1px 0 #fff7}
+:is(.dashboard-view,.approvals-view,.employees-view) .global-search input{color:#335571}:is(.dashboard-view,.approvals-view,.employees-view) .global-search input::placeholder{color:#5e7c94}
+:is(.dashboard-view,.approvals-view,.employees-view) .topbar-left{color:#58728a}:is(.dashboard-view,.approvals-view,.employees-view) .topbar-left b{color:#294760}
+:is(.dashboard-view,.approvals-view,.employees-view) .clean-dashboard{background:none}
+:is(.dashboard-view,.approvals-view,.employees-view) .eyebrow{color:#147db0;font-weight:500}
+:is(.dashboard-view,.approvals-view,.employees-view) .dashboard-heading h1,:is(.dashboard-view,.approvals-view,.employees-view) .metric-card>strong{color:#102f4b}
+:is(.dashboard-view,.approvals-view,.employees-view) .heading-description{color:#45637d}
+:is(.dashboard-view,.approvals-view,.employees-view) .date-chip{background:linear-gradient(125deg,#f5fcffed,#e1faf6bf);border:1px solid #ffffffc7;color:#30546b;box-shadow:0 5px 16px #1c779e0a}
+:is(.dashboard-view,.approvals-view,.employees-view) .date-chip svg{color:#3b7d92}
+:is(.dashboard-view,.approvals-view,.employees-view) .metric-card{isolation:isolate;overflow:hidden;background:linear-gradient(125deg,#f5fdfff2,#d8fcf4d9);border:1px solid #ffffffc9;box-shadow:0 10px 24px #277a9f15,inset 0 1px 0 #fff9}
+:is(.dashboard-view,.approvals-view,.employees-view) .metric-card::after{content:'';position:absolute;z-index:-1;width:120%;height:100%;right:-38%;bottom:-64%;border-radius:50% 0 0 0;transform:rotate(-13deg);background:linear-gradient(130deg,#2bc7c333,#7de9d733);pointer-events:none}
+:is(.dashboard-view,.approvals-view,.employees-view) .metric-card:nth-child(2){background:linear-gradient(125deg,#eefafff2,#bfe4ffd9)}
+:is(.dashboard-view,.approvals-view,.employees-view) .metric-card:nth-child(2)::after{background:linear-gradient(135deg,#55baff30,#b1e6ff70)}
+:is(.dashboard-view,.approvals-view,.employees-view) .metric-card:nth-child(3){background:linear-gradient(125deg,#f2f0fff2,#d2ddffd9)}
+:is(.dashboard-view,.approvals-view,.employees-view) .metric-card:nth-child(3)::after{background:linear-gradient(135deg,#938cff30,#c4d6ff70)}
+:is(.dashboard-view,.approvals-view,.employees-view) .metric-card:nth-child(4){background:linear-gradient(125deg,#f0fcfff2,#bcf3efd9)}
+:is(.dashboard-view,.approvals-view,.employees-view) .metric-card:hover{box-shadow:0 12px 26px #187d9f25,inset 0 1px 0 #fffa}
+:is(.dashboard-view,.approvals-view,.employees-view) .metric-top{color:#254158}:is(.dashboard-view,.approvals-view,.employees-view) .metric-caption{color:#4b6b84}:is(.dashboard-view,.approvals-view,.employees-view) .metric-caption svg{color:#168a9d}
+:is(.dashboard-view,.approvals-view,.employees-view) .metric-card .metric-icon{background:linear-gradient(135deg,#27d4c7,#00a69b 65%,#007e82)!important;color:white!important;border:1px solid #ffffff58;box-shadow:0 6px 13px #009e9f35,inset 0 1px 1px #ffffff60}
+:is(.dashboard-view,.approvals-view,.employees-view) .metric-card:nth-child(2) .metric-icon{background:linear-gradient(135deg,#26c9fc,#008fe5 65%,#0066b9)!important;box-shadow:0 6px 13px #0086d930,inset 0 1px 1px #ffffff60}
+:is(.dashboard-view,.approvals-view,.employees-view) .metric-card:nth-child(3) .metric-icon{background:linear-gradient(135deg,#9a91ff,#635aff 60%,#4433d9)!important;box-shadow:0 6px 13px #6455d930,inset 0 1px 1px #ffffff60}
+:is(.dashboard-view,.approvals-view,.employees-view) .metric-card:nth-child(4) .metric-icon{background:linear-gradient(135deg,#29d4cb,#009c9b 65%,#007580)!important}
+:is(.dashboard-view,.approvals-view,.employees-view) .panel{background:linear-gradient(130deg,#f9fcfff0,#edf6ffdc);border:1px solid #ffffffe0;box-shadow:0 9px 27px #216f9912,inset 0 1px 0 #ffffffb3;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+:is(.dashboard-view,.approvals-view,.employees-view) .approval-panel,:is(.dashboard-view,.approvals-view,.employees-view) .quick-panel{background:linear-gradient(130deg,#f7fcfff0,#e6f8f9db)}
+:is(.dashboard-view,.approvals-view,.employees-view) .panel-heading h2,:is(.dashboard-view,.approvals-view,.employees-view) .calendar-toolbar h3{color:#19364e}
+:is(.dashboard-view,.approvals-view,.employees-view) .panel-heading p{color:#54708a}
+:is(.dashboard-view,.approvals-view,.employees-view) .text-link{color:#007e83}
+:is(.dashboard-view,.approvals-view,.employees-view) .calendar-grid{background:#f7fbff96;border-color:#c7deef}
+:is(.dashboard-view,.approvals-view,.employees-view) .calendar-day{border-color:#d4e5f080}
+:is(.dashboard-view,.approvals-view,.employees-view) .calendar-day.weekend{background:#edf6ff4d}
+:is(.dashboard-view,.approvals-view,.employees-view) .calendar-weekdays,:is(.dashboard-view,.approvals-view,.employees-view) .day-number{color:#44637f}
+:is(.dashboard-view,.approvals-view,.employees-view) .calendar-day.outside .day-number{color:#93acc4}
+:is(.dashboard-view,.approvals-view,.employees-view) .calendar-day.today .day-number{background:linear-gradient(135deg,#00b6ad,#007c86);color:white;box-shadow:0 2px 5px #008e9226}
+:is(.dashboard-view,.approvals-view,.employees-view) .calendar-event{background:#b6f0e9;color:#096f72}
+:is(.dashboard-view,.approvals-view,.employees-view) .calendar-event.holiday{background:#d7dfff;color:#425fa6}
+:is(.dashboard-view,.approvals-view,.employees-view) .calendar-controls button{background:#f7fbffdd!important;border-color:#d8e7f4!important;color:#345d79!important;box-shadow:0 2px 4px #385e7e08}
+:is(.dashboard-view,.approvals-view,.employees-view) .calendar-controls button:hover{background:#d8f6f2!important}
+:is(.dashboard-view,.approvals-view,.employees-view) .calendar-legend{color:#587991}:is(.dashboard-view,.approvals-view,.employees-view) .legend-note{color:#66869d}
+:is(.dashboard-view,.approvals-view,.employees-view) .donut{background:conic-gradient(from 0deg,#00bdb2 0deg,#009aa4 170deg,#00bdb2 301deg,#f3fbff 301deg 304deg,#099cf0 304deg 328deg,#f3fbff 328deg 331deg,#6550f3 331deg 336deg,#f3fbff 336deg 339deg,#d347c4 339deg 357deg,#f3fbff 357deg)}
+:is(.dashboard-view,.approvals-view,.employees-view) .donut>div{background:#eef9fc}
+:is(.dashboard-view,.approvals-view,.employees-view) .donut strong{color:#173951}:is(.dashboard-view,.approvals-view,.employees-view) .donut span{color:#486c85}
+:is(.dashboard-view,.approvals-view,.employees-view) .approval-legend a{color:#365a76}:is(.dashboard-view,.approvals-view,.employees-view) .approval-legend strong{color:#244761}
+:is(.dashboard-view,.approvals-view,.employees-view) .outline-button{color:#fff;background:linear-gradient(110deg,#08b6b1,#008b98);border:1px solid #08aaa580;box-shadow:0 5px 12px #00999f20,inset 0 1px 0 #ffffff35}
+:is(.dashboard-view,.approvals-view,.employees-view) .outline-button:hover{background:linear-gradient(110deg,#009f9e,#007d8b)}
+:is(.dashboard-view,.approvals-view,.employees-view) .quick-action{background:#ffffff70;border:1px solid #ffffff7a;border-radius:12px;padding:12px;margin-top:9px;color:#244660}
+:is(.dashboard-view,.approvals-view,.employees-view) .quick-action small{color:#57758c}:is(.dashboard-view,.approvals-view,.employees-view) .quick-action:hover{background:#ffffffbd}
+:is(.dashboard-view,.approvals-view,.employees-view) .quick-action .quick-icon{background:#bff4ed!important;color:#008b8e!important}
+:is(.dashboard-view,.approvals-view,.employees-view) .resource-card{background:linear-gradient(120deg,#eef5ffde,#e3e4ffd9);border-color:#ffffffbb;box-shadow:0 5px 18px #5174a510}
+:is(.dashboard-view,.approvals-view,.employees-view) .request-table th,:is(.dashboard-view,.approvals-view,.employees-view) .request-table td{border-color:#d8e7f0}:is(.dashboard-view,.approvals-view,.employees-view) .request-table td{color:#4d6e87}:is(.dashboard-view,.approvals-view,.employees-view) .request-table small{color:#718da5}
+:is(.dashboard-view,.approvals-view,.employees-view) .dashboard-footer{color:#466d86}
+@media(max-width:760px){body:is(.dashboard-view,.approvals-view,.employees-view){background-size:auto 1100px,auto 1100px,auto 1100px,100% 100%;background-attachment:scroll}:is(.dashboard-view,.approvals-view,.employees-view) .clean-topbar{background:#eaf8fff2}:is(.dashboard-view,.approvals-view,.employees-view) .clean-sidebar{background:#eff9fff7}:is(.dashboard-view,.approvals-view,.employees-view) .panel{backdrop-filter:none;-webkit-backdrop-filter:none;background:linear-gradient(130deg,#f7fcfff5,#edf8fff0)}}
+@media(prefers-reduced-transparency:reduce){:is(.dashboard-view,.approvals-view,.employees-view) .panel,:is(.dashboard-view,.approvals-view,.employees-view) .clean-topbar,:is(.dashboard-view,.approvals-view,.employees-view) .clean-sidebar{backdrop-filter:none;-webkit-backdrop-filter:none;background:#f1faff}}
+/* Dashboard text contrast: consistent with the approvals readability pass. */
+.dashboard-view{--dash-ink:#172b40;--dash-body:#293e52;--dash-muted:#4b6074;--dash-link:#00616b}
+.dashboard-view .dashboard-heading h1,.dashboard-view .metric-card>strong,.dashboard-view .panel-heading h2,.dashboard-view .calendar-toolbar h3,.dashboard-view .donut strong{color:var(--dash-ink)}
+.dashboard-view .eyebrow,.dashboard-view .heading-description,.dashboard-view .metric-caption,.dashboard-view .panel-heading p,.dashboard-view .donut span{color:var(--dash-muted)}
+.dashboard-view .metric-top,.dashboard-view .date-chip,.dashboard-view .calendar-weekdays,.dashboard-view .day-number,.dashboard-view .approval-legend a,.dashboard-view .quick-action{color:var(--dash-body)}
+.dashboard-view .calendar-weekdays{font-weight:500}
+.dashboard-view .day-number{font-weight:500}
+.dashboard-view .calendar-day.outside .day-number{color:#60748a;font-weight:400}
+.dashboard-view .calendar-day.today .day-number{color:#fff;background:#00747c}
+.dashboard-view .calendar-event{background:#b6f0e9;color:#065451}
+.dashboard-view .calendar-event.holiday{background:#d7dfff;color:#304780}
+.dashboard-view .calendar-legend,.dashboard-view .legend-note,.dashboard-view .quick-action small,.dashboard-view .request-table small,.dashboard-view .dashboard-footer{color:var(--dash-muted)}
+.dashboard-view .approval-legend strong{color:var(--dash-ink);font-weight:600}
+.dashboard-view .request-table th{color:#3c5369;font-weight:600}
+.dashboard-view .request-table td,.dashboard-view .request-table td:first-child{color:var(--dash-body)}
+.dashboard-view .text-link,.dashboard-view .review-link{color:var(--dash-link)}
+.dashboard-view .resource-card strong{color:#56378b}.dashboard-view .resource-card p{color:#5e5079}
+.dashboard-view .calendar-controls button{color:#293e52!important}
+.dashboard-view .outline-button{background:linear-gradient(110deg,#007e80,#006c78);color:#fff;border-color:#006c78}
+.dashboard-view .outline-button:hover{background:#00616b}

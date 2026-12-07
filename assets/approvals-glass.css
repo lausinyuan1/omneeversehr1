@@ -1,0 +1,73 @@
+/* Same glass surfaces as the dashboard, on every shared approval route. */
+.approvals-view .approvals-page{color:#18344f}
+.approvals-view .ap-heading h1{color:#102f4b}.approvals-view .ap-eyebrow{color:#087da0!important}.approvals-view .ap-heading p{color:#45637d}
+.approvals-view .ap-heading-links a{color:#32657e}.approvals-view .ap-heading-links a:hover{color:#007b84}
+.approvals-view .ap-overview{background:linear-gradient(115deg,#f3fcfff0,#dcfaf5d9);border:1px solid #ffffffd6;box-shadow:0 9px 26px #216f9912,inset 0 1px 0 #ffffffb3;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.approvals-view .ap-overview>div:not(:first-child){border-left-color:#c7e2e57d}.approvals-view .ap-overview strong{color:#183c55}.approvals-view .ap-overview strong span{color:#3e647a}.approvals-view .ap-overview small,.approvals-view .ap-overview p{color:#52758b}
+.approvals-view .ap-overview-icon{background:linear-gradient(135deg,#27d4c7,#00a69b 65%,#007e82);border-color:#ffffff70;color:#fff;box-shadow:0 5px 13px #009e9f30,inset 0 1px 1px #ffffff60}
+.approvals-view .ap-title-dot{background:#009fae}.approvals-view .ap-tabs{border-bottom-color:#e5f7ffa8}.approvals-view .ap-tab{color:#476d89}.approvals-view .ap-tab span{color:#597f98}.approvals-view .ap-tab[aria-selected=true]{color:#006f79}.approvals-view .ap-tab[aria-selected=true] span{background:#aeece6;color:#006b76}.approvals-view .ap-tab[aria-selected=true]::after{background:#009b9c}
+.approvals-view .ap-inbox,.approvals-view .ap-detail{background:linear-gradient(130deg,#f9fcfff0,#edf6ffdc);border:1px solid #ffffffe0;box-shadow:0 9px 27px #216f9912,inset 0 1px 0 #ffffffb3;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.approvals-view .ap-inbox-heading h2{color:#25475e}.approvals-view .ap-inbox-heading>span{color:#6b8aa1}
+.approvals-view .ap-search{background:#f4fbffc9;border-color:#d3e5ef}.approvals-view .ap-search input{color:#345a74}.approvals-view .ap-search input::placeholder{color:#708ba1}.approvals-view .ap-search svg{color:#688ca5}
+.approvals-view .ap-filter-row select{background:#f3fbffbd;border-color:#d0e2ec;color:#4b7089}.approvals-view .ap-filters,.approvals-view .ap-inbox-footer{border-color:#d5e7ef}
+.approvals-view .ap-list{background:#f3faff3d}.approvals-view .ap-request{background:transparent;color:#35566f}.approvals-view .ap-request:hover{background:#effbffb0}.approvals-view .ap-request[aria-pressed=true]{background:linear-gradient(125deg,#e4fcf8f0,#c8f2eddc);border-color:#9edfd7;box-shadow:0 3px 11px #128f9510}.approvals-view .ap-request[aria-pressed=true]::before{background:#00a5a4}
+.approvals-view .ap-avatar{background:linear-gradient(135deg,#ecebff,#d9e9ff);color:#5a66aa;border:1px solid #ffffff80}.approvals-view .ap-row-person{color:#345a72}.approvals-view .ap-row-date{color:#7392a8}.approvals-view .ap-row-title{color:#31536c}.approvals-view .ap-row-bottom strong{color:#3d6781}
+.approvals-view .ap-pill{background:#dceaf7;color:#497294}.approvals-view .ap-pill.waiting{background:#cbf0fb;color:#126b92}.approvals-view .ap-pill.approved{background:#bcf0df;color:#176b52}.approvals-view .ap-pill.rejected{background:#fbe5e9;color:#a3475d}
+.approvals-view .ap-detail-header{border-color:#d4e8ef}.approvals-view .ap-detail-kicker{color:#63859e}.approvals-view .ap-detail-header h2{color:#183b56}.approvals-view .ap-detail-person{color:#476c86}.approvals-view .ap-detail-person small{color:#698ba1}.approvals-view .ap-caption-link{color:#007f87}
+.approvals-view .ap-detail-summary{background:linear-gradient(110deg,#e5faf6e6,#daf2fbd6);border-color:#cee5ec}.approvals-view .ap-detail-summary>div+div{border-left-color:#b8dedf80}.approvals-view .ap-detail-summary small{color:#517e8b}.approvals-view .ap-detail-summary strong{color:#204d64}.approvals-view .ap-detail-summary strong em{color:#527b90}.approvals-view .ap-detail-summary span{color:#698ca0}
+.approvals-view .ap-section-heading h3{color:#31536a}.approvals-view .ap-section-heading span{color:#6f91a7}.approvals-view .ap-claim-table th{background:#e8f3fcad;color:#62869e;border-color:#cfe3ee}.approvals-view .ap-claim-table td{border-color:#d5e6f0;color:#4c718b}.approvals-view .ap-claim-table td:nth-child(2){color:#365c77}.approvals-view .ap-claim-table td:nth-child(2) small{color:#6c8ca4}.approvals-view .ap-item-open:hover{color:#00868c}.approvals-view .ap-claim-table input{accent-color:#008f95}
+.approvals-view .ap-workflow{background:#f0faff80;border-color:#d6e8ef;color:#6e91a7}.approvals-view .ap-workflow b{color:#007e85}.approvals-view .ap-workflow span:first-child{color:#418777}
+.approvals-view .ap-decision-bar{background:linear-gradient(110deg,#f3fbfff5,#e4f7f8f2);border-color:#cfe6ed;box-shadow:0 -4px 15px #3d83930a}.approvals-view .ap-decision-bar p{color:#416b83}.approvals-view .ap-decision-bar small{color:#708fa3}
+.approvals-view .ap-button{background:#f7fcffb8;border-color:#cce1eb;color:#406f85}.approvals-view .ap-button.primary{background:linear-gradient(110deg,#08b6b1,#008b98);border-color:#08aaa580;color:white;box-shadow:0 4px 10px #00999f20,inset 0 1px 0 #ffffff35}.approvals-view .ap-button.primary:hover{background:linear-gradient(110deg,#009f9e,#007d8b)}.approvals-view .ap-button.reject{background:#fff6f8cc;border-color:#e7cdd3;color:#a64f61}.approvals-view .ap-button:disabled{box-shadow:none;opacity:.46}
+.approvals-view .ap-inbox-footer,.approvals-view .ap-page-footer{color:#5e819b}.approvals-view .ap-empty{color:#63839a}.approvals-view .ap-empty strong{color:#3c617b}
+.approvals-view .ap-snapshot .snapshot-block,.approvals-view .ap-inline-receipt,.approvals-view .ap-source-note{background:#f1faffc9;border-color:#cde5ed;color:#527c92}.approvals-view .ap-snapshot th{background:#dfedf8}.approvals-view .ap-snapshot td,.approvals-view .ap-snapshot th{border-color:#cfe3ec}
+.approvals-view .ap-dialog{background:linear-gradient(140deg,#f8fdff,#e9f9f7);border-color:#ffffffd9;box-shadow:0 25px 85px #124d6b38}.approvals-view .ap-dialog::backdrop{background:#153d5559}.approvals-view .ap-dialog-icon{background:linear-gradient(135deg,#27d4c7,#008f92);color:#fff;box-shadow:0 4px 10px #00999f23}.approvals-view .ap-dialog-note{background:#dfeff5;color:#517286}.approvals-view .ap-dialog p{color:#5e7a91}.approvals-view .ap-dialog textarea{background:#f8fdff;border-color:#c8e1e8}
+@media(max-width:760px){.approvals-view .ap-inbox,.approvals-view .ap-detail{background:linear-gradient(130deg,#f7fcfff5,#edf8fff0);backdrop-filter:none;-webkit-backdrop-filter:none}.approvals-view .ap-overview{backdrop-filter:none;-webkit-backdrop-filter:none}}
+@media(prefers-reduced-transparency:reduce){.approvals-view .ap-inbox,.approvals-view .ap-detail,.approvals-view .ap-overview{background:#f1faff;backdrop-filter:none;-webkit-backdrop-filter:none}}
+/* Readability pass: neutral dark ink on quiet, opaque reading surfaces. */
+.approvals-view{--ap-ink:#172b40;--ap-body:#293e52;--ap-muted:#4b6074;--ap-link:#00616b}
+.approvals-view .ap-inbox,.approvals-view .ap-detail{background:#f7fbff}
+.approvals-view .ap-detail-content,.approvals-view .ap-list{background:#f7fbff}
+.approvals-view .ap-detail-header{background:linear-gradient(120deg,#f7fbff,#edf7fc)}
+.approvals-view .ap-detail-summary{background:#e9f7f7}
+.approvals-view .ap-heading h1,.approvals-view .ap-detail-header h2,.approvals-view .ap-overview strong,.approvals-view .ap-inbox-heading h2,.approvals-view .ap-section-heading h3{color:var(--ap-ink)}
+.approvals-view .ap-heading p,.approvals-view .ap-heading-links a,.approvals-view .ap-overview p,.approvals-view .ap-overview small,.approvals-view .ap-overview strong span{color:var(--ap-muted)}
+.approvals-view .ap-detail-person,.approvals-view .ap-row-person,.approvals-view .ap-row-title,.approvals-view .ap-row-bottom strong,.approvals-view .ap-detail-summary strong,.approvals-view .ap-detail-summary strong em{color:var(--ap-ink)}
+.approvals-view .ap-row-title{font-weight:500}
+.approvals-view .ap-row-date,.approvals-view .ap-inbox-heading>span,.approvals-view .ap-detail-person small,.approvals-view .ap-detail-kicker,.approvals-view .ap-detail-summary small,.approvals-view .ap-detail-summary span,.approvals-view .ap-section-heading span,.approvals-view .ap-inbox-footer,.approvals-view .ap-page-footer{color:var(--ap-muted)}
+.approvals-view .ap-row-date,.approvals-view .ap-detail-person small,.approvals-view .ap-detail-summary span,.approvals-view .ap-inbox-heading>span{font-size:11px}
+.approvals-view .ap-detail-summary small{font-size:12px}
+.approvals-view .ap-claim-table th{background:#eaf1f7;color:#3c5369;font-size:11px;font-weight:600;border-color:#ccdbe7}
+.approvals-view .ap-claim-table td,.approvals-view .ap-claim-table td:nth-child(2),.approvals-view .ap-item-open{color:var(--ap-body);font-size:13px}
+.approvals-view .ap-item-open{font-weight:500}
+.approvals-view .ap-claim-table td:nth-child(3){color:var(--ap-ink);font-weight:600}
+.approvals-view .ap-claim-table td:nth-child(2) small{color:var(--ap-muted);font-size:11px}
+.approvals-view .ap-search{background:#fff;border-color:#b9cedd}
+.approvals-view .ap-search input{color:var(--ap-ink);font-size:12px}
+.approvals-view .ap-search input::placeholder{color:#546b7d;opacity:1}
+.approvals-view .ap-search svg{color:#4b657c}
+.approvals-view .ap-filter-row select{background:#fff;color:#354d63;border-color:#b9cedd;font-size:11px}
+.approvals-view .ap-request[aria-pressed=true]{background:#dff5f0;border-color:#81c9bd}
+.approvals-view .ap-request:hover{background:#edf5fa}
+.approvals-view .ap-request[aria-pressed=true]:hover{background:#dff5f0}
+.approvals-view .ap-avatar{background:#e5eafa;color:#435799}
+.approvals-view .ap-pill{background:#e1eaf3;color:#344e67}
+.approvals-view .ap-pill.waiting{background:#d2eef9;color:#075571}
+.approvals-view .ap-pill.approved{background:#d0efdf;color:#14563e}
+.approvals-view .ap-pill.rejected{background:#f7dfe5;color:#873344}
+.approvals-view .ap-tab,.approvals-view .ap-tab span{color:#304f66}
+.approvals-view .ap-tab[aria-selected=true],.approvals-view .ap-caption-link,.approvals-view .ap-snapshot a,.approvals-view .ap-back{color:var(--ap-link)}
+.approvals-view .ap-workflow{background:#f0f7fa;color:#496177}
+.approvals-view .ap-workflow span:first-child{color:#216954}
+.approvals-view .ap-workflow b{color:#00616b}
+.approvals-view .ap-decision-bar{background:#f2fafb}
+.approvals-view .ap-decision-bar p{color:#263e54;font-weight:600}
+.approvals-view .ap-decision-bar small{color:var(--ap-muted);font-size:11px}
+.approvals-view .ap-button.primary{background:linear-gradient(110deg,#007e80,#006c78);color:#fff;border-color:#006c78}
+.approvals-view .ap-button.primary:hover{background:#00616b}
+.approvals-view .ap-button.reject{color:#943c50;background:#fff6f8;border-color:#dbb4bf}
+.approvals-view .ap-button:disabled{opacity:1;background:#e4edf1;color:#566b7b;border-color:#c7d5de;box-shadow:none;cursor:not-allowed}
+.approvals-view .ap-button:disabled:hover{background:#e4edf1}
+.approvals-view .ap-snapshot,.approvals-view .ap-snapshot dd{color:var(--ap-body)}
+.approvals-view .ap-snapshot dt,.approvals-view .ap-snapshot label,.approvals-view .ap-source-note,.approvals-view .ap-inline-receipt,.approvals-view .ap-snapshot .snapshot-block,.approvals-view .ap-dialog p,.approvals-view .ap-dialog-note,.approvals-view .ap-dialog label span{color:var(--ap-muted)}
+@media(max-width:760px){.approvals-view .ap-claim-table td:nth-child(2) small,.approvals-view .ap-claim-table td:nth-child(3){font-size:11px}.approvals-view .ap-detail-summary small{font-size:11px}}

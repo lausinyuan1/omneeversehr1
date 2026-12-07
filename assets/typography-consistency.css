@@ -1,0 +1,35 @@
+/* Shared readable type scale. Page titles retain their existing hierarchy. */
+:root{--ui-body-text:15px;--ui-table-text:15px;--ui-label-text:13px;--ui-secondary-text:12px}
+body{font-family:'Segoe UI',Arial,sans-serif}
+body .clean-nav-link{font-size:14px!important;line-height:1.4!important}
+body .workspace-label{font-size:11px!important}
+body .company-name{font-size:13px!important}
+body .company-name>span{font-size:12px!important}
+body .sidebar-profile strong{font-size:13px!important}
+body .sidebar-profile small{font-size:12px!important}
+body .clean-topbar,body .topbar-left,body .global-search input{font-size:13px!important}
+body main.ws-page{font-size:var(--ui-body-text)!important;line-height:1.55!important}
+body main.ws-page :is(p,li,dt,dd){line-height:1.5}
+body main.ws-page :is(table td,.mantine-Table-td){font-size:var(--ui-table-text)!important;line-height:1.5!important}
+body main.ws-page :is(table th,.mantine-Table-th){font-size:var(--ui-label-text)!important;line-height:1.45!important}
+body main.ws-page :is(table td small,.mantine-Table-td small){font-size:var(--ui-secondary-text)!important;line-height:1.5!important}
+body main.ws-page :is(.mantine-Text-root[data-size=xs],.mantine-Text-root[data-size=sm]){font-size:var(--ui-label-text)!important;line-height:1.5!important}
+body main.ws-page :is(.mantine-InputWrapper-label,.cr-comment-form label,.mc-search label,.leave-all-filters label,.lb-filters label){font-size:var(--ui-label-text)!important;line-height:1.4!important}
+body main.ws-page :is(.mantine-InputWrapper-description,.sub-context,.sub-context span){font-size:var(--ui-label-text)!important;line-height:1.5!important}
+body main.ws-page :is(input:not([type=checkbox]):not([type=radio]):not([type=hidden]),textarea,select){font-size:14px!important;line-height:1.5!important}
+body main.ws-page :is(.ap-button,.emp-button,.lb-detail-button,.mg-record-link,.mc-report-link,.cr-comment-form button,.mantine-Button-root,.mantine-Tabs-tab){font-size:14px!important;line-height:1.4!important}
+body main.ws-page :is(.mg-panel-heading p,.lb-panel-heading p,.cr-report-banner .cr-banner-copy p,.claims-reports-banner p,.leave-draft-banner p,.cr-attachment-list>p){font-size:14px!important;line-height:1.5!important}
+body main.ws-page :is(.mg-note,.sub-preview-note,.lb-footnote,.cr-comment-form small,.cr-muted){font-size:12px!important;line-height:1.5!important}
+body main.ws-page .cr-progress-step strong{font-size:14px!important;line-height:1.4!important}
+body main.ws-page .cr-progress-person{font-size:13px!important;line-height:1.4!important}
+body main.ws-page .cr-progress-step small{font-size:12px!important;line-height:1.4!important}
+body main.ws-page .cr-banner-label{font-size:13px!important}
+body main.ws-page .cr-report-sheet .cr-items td small{font-size:12px!important}
+body.dashboard-view .request-table th{font-size:13px!important}
+body.dashboard-view .request-table td{font-size:15px!important;line-height:1.5!important}
+body.dashboard-view .request-table small,body.dashboard-view :is(.calendar-event,.calendar-legend,.legend-note,.dashboard-footer){font-size:12px!important;line-height:1.4!important}
+body.dashboard-view :is(.resource-card p,.quick-action small,.metric-caption,.text-link,.review-link){font-size:14px!important;line-height:1.45!important}
+body dialog:not(.sub-captured-dialog){font-size:15px;line-height:1.5}
+body dialog.ap-dialog :is(p,textarea){font-size:15px!important}
+body dialog.ap-dialog :is(.ap-dialog-note,.ap-dialog-buttons .ap-button){font-size:13px!important}
+@media(max-width:760px){body main.ws-page{font-size:14px!important}body main.ws-page :is(table td,.mantine-Table-td){font-size:14px!important}}

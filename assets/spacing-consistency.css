@@ -1,0 +1,7 @@
+/* Keep the space between overview cards and adjacent panels compact. */
+body main.ws-page .ws-summary-grid{gap:10px!important;margin-bottom:12px!important}
+body main.ws-page .ap-workspace{gap:10px!important}
+body main.ws-page .mg-summary{gap:10px!important;margin-bottom:12px!important}
+body main.ws-page .ap-heading,body main.ws-page .mg-heading,body main.ws-page .lb-heading{margin-bottom:14px!important}
+@media(max-width:1250px){body main.ws-page .ws-summary-grid{gap:8px!important}}
+@media(max-width:760px){body main.ws-page .ws-summary-grid{gap:8px!important;margin-bottom:10px!important}body main.ws-page .ap-workspace{gap:8px!important}}

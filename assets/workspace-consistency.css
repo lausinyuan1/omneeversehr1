@@ -1,0 +1,38 @@
+/* Final shared shell rules: every route uses identical navigation typography and geometry. */
+html{scrollbar-gutter:stable}
+body .clean-sidebar,body .clean-topbar{font-family:'Segoe UI',Arial,sans-serif!important;font-size:14px!important;line-height:1.5!important;letter-spacing:normal;box-sizing:border-box}
+body .clean-sidebar{width:238px!important;padding:28px 18px 0!important;inset:0 auto 0 0;overflow-y:auto;overflow-x:hidden}
+body .clean-brand{font-family:'Segoe UI',Arial,sans-serif!important;font-size:35px!important;font-weight:700!important;line-height:42px!important;letter-spacing:-1.8px!important;padding:0 12px 27px!important;gap:10px!important;flex-shrink:0}
+body .workspace-label{font-size:10px!important;font-weight:600!important;line-height:15px!important;letter-spacing:1.2px!important;padding:0 14px!important}
+body .company-name{font-size:13px!important;font-weight:600!important;line-height:19.5px!important;padding:8px 14px 23px!important}
+body .company-name>span{display:block;font-size:12px!important;font-weight:400!important;line-height:18px!important;margin-top:2px!important}
+body .clean-sidebar nav{display:grid!important;gap:5px!important;flex-shrink:0}
+body .clean-nav-link{display:flex!important;align-items:center!important;font-family:'Segoe UI',Arial,sans-serif!important;font-size:14px!important;font-weight:500!important;line-height:21px!important;letter-spacing:normal!important;height:44px!important;min-height:44px!important;padding:10px 13px!important;gap:13px!important;white-space:nowrap!important;box-sizing:border-box!important;text-decoration:none}
+body .clean-nav-link.is-active{font-weight:600!important}
+body .clean-nav-link svg{width:20px!important;height:20px!important;flex:0 0 20px!important}
+body .nav-count{font-size:10px!important;line-height:19px!important;padding:0 6px!important;letter-spacing:normal!important}
+body .nav-bottom{margin-top:24px!important;padding-top:16px!important;border-top-width:1px;flex-shrink:0}
+body .sidebar-profile{font-size:11px!important;line-height:16.5px!important;padding:23px 7px 24px!important;gap:10px!important;flex-shrink:0}
+body .sidebar-profile strong{font-size:12px!important;line-height:18px!important;font-weight:600!important}
+body .sidebar-profile small{font-size:11px!important;line-height:16.5px!important;margin-top:3px!important}
+body .clean-topbar{margin-left:238px!important;height:83px!important;padding:0 36px!important}
+body .topbar-left{font-size:13px!important;line-height:19.5px!important;gap:14px!important}
+body .topbar-left b{font-weight:500!important}
+body .global-search input{font-family:'Segoe UI',Arial,sans-serif!important;font-size:13px!important;line-height:19.5px!important}
+body .global-search>svg{width:17px!important;height:20px!important}
+body :is(.employees-page,.mg-page,.approvals-page){padding:32px 36px!important;margin-left:238px!important}
+body :is(.emp-heading,.mg-heading,.ap-heading){margin:0 0 26px!important;gap:20px!important;min-height:0}
+body :is(.emp-eyebrow,.mg-eyebrow,.ap-eyebrow){font-size:10px!important;font-weight:600!important;line-height:15px!important;letter-spacing:1.5px!important;margin:0 0 9px!important}
+body :is(.emp-heading,.mg-heading,.ap-heading) h1{font-size:32px!important;font-weight:650!important;line-height:1.3!important;letter-spacing:-.8px!important;margin:0!important}
+body :is(.emp-heading,.mg-heading,.ap-heading)>div>p:last-child{font-size:14px!important;line-height:21px!important;margin:8px 0 0!important}
+@media(max-width:1200px) and (min-width:761px){body .clean-sidebar{width:210px!important;padding-left:12px!important;padding-right:12px!important}body .clean-topbar{margin-left:210px!important;padding:0 24px!important}body :is(.employees-page,.mg-page,.approvals-page){margin-left:210px!important;padding:28px 24px!important}body .clean-nav-link{gap:10px!important;padding-inline:10px!important;font-size:13px!important}}
+@media(max-width:760px){body .clean-sidebar{width:238px!important}body .clean-topbar{margin-left:0!important;height:66px!important;padding:0 16px!important}body .global-search input{font-size:12px!important}body :is(.employees-page,.mg-page,.approvals-page){margin-left:0!important;padding:24px 16px!important}body :is(.emp-heading,.mg-heading,.ap-heading) h1{font-size:29px!important}body :is(.emp-heading,.mg-heading,.ap-heading)>div>p:last-child{font-size:13px!important}}
+/* Neutralize captured scrollbar compensation so long pages do not shift the shell. */
+html{scrollbar-width:auto!important}html::-webkit-scrollbar{width:15px!important}body{margin:0!important;padding-right:0!important;--removed-body-scroll-bar-size:0px!important}body[data-scroll-locked]{margin-right:0!important;overflow:auto!important}
+html:root::-webkit-scrollbar,html:root body::-webkit-scrollbar{width:15px!important;height:15px!important}
+/* Heading baselines are shared by all workspace listing pages. */
+body :is(.emp-heading,.mg-heading,.ap-heading){font-family:'Segoe UI',Arial,sans-serif!important;align-items:center}
+body :is(.emp-heading,.mg-heading,.ap-heading) h1{color:#172b40!important}
+body :is(.emp-eyebrow,.mg-eyebrow,.ap-eyebrow){color:#086777!important}
+body :is(.emp-heading,.mg-heading,.ap-heading)>div>p:last-child{color:#40596f!important}
+@media(max-width:760px){body :is(.emp-heading,.mg-heading,.ap-heading){align-items:flex-start;flex-direction:column;gap:18px!important}}

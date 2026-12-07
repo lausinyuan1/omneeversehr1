@@ -1,0 +1,53 @@
+/* Shared surface and controls for modal dialogs throughout the workspace. */
+body dialog:not(.sub-captured-dialog){box-sizing:border-box;max-width:calc(100vw - 32px);border:1px solid #cde3e9;border-radius:18px;background:#f8fcff;color:#213c52;box-shadow:0 24px 70px #173b5140;font-family:'Segoe UI',Arial,sans-serif}
+body dialog:not(.sub-captured-dialog)::backdrop{background:#173b5173;backdrop-filter:blur(3px)}
+body dialog:not(.sub-captured-dialog) :is(button,a,input,textarea,select):focus-visible{outline:2px solid #00858d;outline-offset:2px}
+body dialog:not(.sub-captured-dialog) h2{color:#172f43;line-height:1.3}
+
+body dialog.ap-dialog{width:min(480px,calc(100vw - 32px));padding:26px 28px;border-color:#cde3e9;background:#f8fcff;color:#213c52}
+body dialog.ap-dialog .ap-dialog-icon{width:46px;height:46px;border-radius:13px;background:linear-gradient(140deg,#23cbc0,#009799);color:#fff;box-shadow:0 6px 14px #009b9926}
+body dialog.ap-dialog h2{margin:18px 0 7px;font-size:20px}
+body dialog.ap-dialog p{color:#526c80;font-size:13px;line-height:1.55}
+body dialog.ap-dialog label{color:#35546a;font-size:13px;font-weight:600}
+body dialog.ap-dialog textarea{box-sizing:border-box;min-height:84px;padding:11px 13px;border:1px solid #bed2df;border-radius:8px;background:#fff;color:#284459;font:13px/1.5 'Segoe UI',Arial,sans-serif}
+body dialog.ap-dialog .ap-dialog-note{background:#edf5f9;color:#526c80;font-size:11px;line-height:1.5}
+body dialog.ap-dialog .ap-dialog-buttons{gap:10px;margin-top:22px;padding-top:18px;border-top:1px solid #d7e5ee}
+body dialog.ap-dialog .ap-dialog-buttons .ap-button{min-width:98px;min-height:40px;padding:10px 16px;border:1px solid #bed2df;border-radius:8px;background:#fff;color:#36576c;font:600 13px 'Segoe UI',Arial,sans-serif}
+body dialog.ap-dialog .ap-dialog-buttons .ap-button.primary{border-color:#00858d;background:#00858d;color:#fff}
+body dialog.ap-dialog .ap-dialog-buttons .ap-button.primary:hover{background:#006f78}
+body dialog.ap-dialog .ap-dialog-buttons .ap-button:not(.primary):hover{background:#eef7fa}
+
+body dialog#employee-detail{width:min(560px,calc(100vw - 32px));max-height:calc(100dvh - 32px);padding:0;overflow:hidden;border-color:#cde3e9;background:#f8fcff}
+body dialog#employee-detail[open]{display:flex;flex-direction:column}
+body dialog#employee-detail .emp-dialog-heading{display:flex;align-items:center;gap:16px;flex:0 0 auto;padding:24px 28px;border-bottom:1px solid #d7e9ed;background:linear-gradient(115deg,#f2fcfd,#dff8f7 60%,#c5eff0);color:#172f43}
+body dialog#employee-detail .emp-dialog-icon{display:grid;place-items:center;flex:0 0 46px;width:46px;height:46px;border:1px solid #68dfd4;border-radius:13px;background:linear-gradient(140deg,#23cbc0,#009799);color:#fff;box-shadow:0 6px 14px #009b9926}
+body dialog#employee-detail .emp-dialog-icon svg{width:25px;height:25px}
+body dialog#employee-detail .emp-dialog-heading-copy{min-width:0;flex:1}
+body dialog#employee-detail .emp-dialog-heading-copy h2{margin:0;font-size:19px;line-height:1.3;letter-spacing:0;color:#172f43}
+body dialog#employee-detail .emp-dialog-heading-copy p{margin:4px 0 0;font-size:13px;line-height:1.45;letter-spacing:0;color:#526c80}
+body dialog#employee-detail #close-employee{display:grid;place-items:center;flex:0 0 32px;width:32px;height:32px;padding:0;border:0;border-radius:8px;background:transparent;color:#526c80;font-size:25px;line-height:1;cursor:pointer}
+body dialog#employee-detail #close-employee:hover{background:#e2f2f1}
+body dialog#employee-detail .emp-dialog-body{flex:1;min-height:0;overflow-y:auto;padding:22px 28px}
+body dialog#employee-detail .emp-dialog-person{margin:0 0 20px}
+body dialog#employee-detail .emp-detail-grid{margin:24px 0 0}
+body dialog#employee-detail .emp-dialog-actions{display:flex;justify-content:flex-end;flex:0 0 auto;padding:17px 28px 22px;border-top:1px solid #d7e5ee;background:#f6fbff}
+body dialog#employee-detail #done-employee{display:inline-flex;margin:0;min-width:104px;min-height:42px;padding:10px 18px;border:1px solid #00858d;border-radius:8px;background:#00858d;color:#fff;font:600 13px 'Segoe UI',Arial,sans-serif}
+@media(max-width:600px){body dialog#employee-detail .emp-dialog-heading{padding:20px;gap:12px}body dialog#employee-detail .emp-dialog-body{padding:20px}body dialog#employee-detail .emp-dialog-actions{padding:16px 20px}body dialog#employee-detail .emp-dialog-heading-copy p{font-size:12px}}
+
+body dialog:is(#month-dialog,#day-dialog,#discard-dialog){border:1px solid #cde3e9;background:#f8fcff}
+body dialog:is(#month-dialog,#day-dialog,#discard-dialog) .ts-dialog-heading{padding-bottom:14px;border-bottom:1px solid #d7e5ee}
+body dialog:is(#month-dialog,#day-dialog,#discard-dialog) .ts-actions{justify-content:flex-end;gap:10px}
+body dialog:is(#month-dialog,#day-dialog,#discard-dialog) .ts-actions button{min-height:40px;border-radius:8px}
+
+body dialog.leave-document-dialog{border-color:#cde3e9;background:#f8fcff}
+body dialog.leave-document-dialog header{background:linear-gradient(115deg,#f2fcfd,#dff8f7 60%,#c5eff0);border-bottom:1px solid #d7e5ee}
+body dialog.leave-document-dialog footer{background:#f6fbff;border-top:1px solid #d7e5ee}
+body dialog.leave-document-dialog footer .ap-button{min-height:40px;padding:10px 16px;border:1px solid #bed2df;border-radius:8px;background:#fff;color:#36576c;font:600 13px 'Segoe UI',Arial,sans-serif}
+body dialog.leave-document-dialog footer .ap-button:first-child{border-color:#00858d;background:#00858d;color:#fff}
+
+/* Captured Mantine modals use the same surface without changing their form layout. */
+body .mantine-Modal-root .mantine-Modal-overlay{background:#173b5173!important;backdrop-filter:blur(3px)}
+body .mantine-Modal-root [role=dialog].mantine-Modal-content{border:1px solid #cde3e9!important;border-radius:18px!important;background:#f8fcff!important;color:#213c52;box-shadow:0 24px 70px #173b5140!important}
+body .mantine-Modal-root .mantine-Modal-body{background:#f8fcff!important;color:#35546a!important}
+
+@media(max-width:520px){body dialog.ap-dialog{padding:22px 20px}}

@@ -1,0 +1,59 @@
+/* November record: each calendar day opens the project hours editor. */
+body main.ws-page .ws-content-width ._root_ave2s_1{min-height:110px}
+body main.ws-page .ws-content-width ._root_ave2s_1 ._identity_ave2s_5{justify-self:start;text-align:left}
+body main.ws-page .ws-content-width ._root_ave2s_1 ._actions_ave2s_16{white-space:nowrap}
+body main.ws-page ._workspace_1ys3r_1 .mantine-Paper-root{background:#f7fbff!important;border:1px solid #fff!important;border-radius:16px!important;box-shadow:0 8px 24px #216f9910}
+body main.ws-page ._workspace_1ys3r_1 ._scrollWrapper_1tfzk_1{overflow-x:auto}
+body main.ws-page ._workspace_1ys3r_1 table.mantine-Month-month{width:100%;min-width:700px;border-collapse:separate;border-spacing:6px;background:transparent}
+body main.ws-page ._workspace_1ys3r_1 table.mantine-Month-month :is(th,td){padding:0!important;border:0!important;background:transparent!important}
+body main.ws-page ._workspace_1ys3r_1 .mantine-Month-weekday{text-align:center;color:#526c80;font-size:13px!important;font-weight:600}
+body main.ws-page ._workspace_1ys3r_1 button.mantine-Month-day:not([data-hidden]){
+  box-sizing:border-box;display:block!important;width:100%;min-height:106px;padding:10px!important;
+  border:1px solid #cbdde8;border-radius:10px;background:#fff;color:#213c52;
+  text-align:left;cursor:pointer;transition:border-color .15s,box-shadow .15s,background .15s;
+}
+body main.ws-page ._workspace_1ys3r_1 button.mantine-Month-day:not([data-hidden]):hover,
+body main.ws-page ._workspace_1ys3r_1 button.mantine-Month-day:not([data-hidden]):focus-visible{border-color:#008b89;box-shadow:0 0 0 3px #c9efeb;background:#f6fffd;outline:none}
+body main.ws-page ._workspace_1ys3r_1 button.mantine-Month-day[data-off-schedule]:not([data-hidden]){background:#f2f7fa}
+body main.ws-page ._workspace_1ys3r_1 button.mantine-Month-day ._dayContent_1tfzk_68{display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-height:84px}
+body main.ws-page ._workspace_1ys3r_1 button.mantine-Month-day ._dayNumber_1tfzk_76{font-size:16px;font-weight:700}
+body main.ws-page ._workspace_1ys3r_1 button.mantine-Month-day ._dayTotal_1tfzk_81,
+body main.ws-page ._workspace_1ys3r_1 button.mantine-Month-day ._notEligible_1tfzk_87{font-size:12px;color:#526c80}
+body main.ws-page ._workspace_1ys3r_1 button.mantine-Month-day .ts-day-entry{display:block;max-width:100%;padding:3px 6px;border-radius:5px;background:#dff3ee;color:#12675e;font-size:11px;line-height:1.3;overflow-wrap:anywhere}
+body main.ws-page ._workspace_1ys3r_1 button.mantine-Month-day.ts-day-over{border-color:#d49c42;background:#fff8ea}
+body main.ws-page ._workspace_1ys3r_1 button.mantine-Month-day[data-ts-submitted]{cursor:default}
+body main.ws-page ._workspace_1ys3r_1 .ts-record-allocation{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid #d7e5ee;color:#35546a;font-size:14px}
+body main.ws-page ._workspace_1ys3r_1 .ts-record-allocation strong{color:#172f43}
+body .ts-day-dialog{box-sizing:border-box;padding:0;border:1px solid #cde3e9;border-radius:18px;background:#f8fcff;color:#172f43;box-shadow:0 24px 70px #173b5140}
+body .ts-day-dialog[open]{position:fixed!important;top:50%!important;left:50%!important;right:auto!important;bottom:auto!important;display:flex!important;flex-direction:column;width:min(520px,calc(100vw - 32px))!important;height:min(500px,calc(100dvh - 32px))!important;min-height:0!important;max-width:none!important;max-height:none!important;margin:0!important;overflow:hidden!important;transform:translate(-50%,-50%)}
+body .ts-day-dialog::backdrop{background:#173b5173;backdrop-filter:blur(3px)}
+body .ts-day-dialog .ts-dialog-header{flex:0 0 auto;padding:24px 28px 20px;border-bottom:1px solid #d7e9ed;background:linear-gradient(115deg,#f2fcfd,#dff8f7 60%,#c5eff0)}
+body .ts-day-dialog h2{margin:0 0 5px;font-size:20px;line-height:1.3}
+body .ts-day-dialog .ts-dialog-subtitle{margin:0;color:#526c80;font-size:13px;line-height:1.5}
+body .ts-day-dialog .ts-dialog-body{flex:1;min-height:0;overflow-y:auto;scrollbar-gutter:stable;padding:20px 28px}
+body .ts-day-dialog .ts-dialog-list{display:grid;gap:8px;margin:0 0 18px;color:#35546a;font-size:14px}
+body .ts-day-dialog .ts-dialog-entry{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 12px;border:1px solid #d7e5ee;border-radius:9px;background:#fff}
+body .ts-day-dialog .ts-dialog-entry strong{font-size:14px;color:#213c52}
+body .ts-day-dialog .ts-dialog-entry span{color:#526c80;font-size:13px}
+body .ts-day-dialog .ts-dialog-entry button{border:0;background:transparent;color:#a33939;font-size:13px;cursor:pointer}
+body .ts-day-dialog form{display:grid;grid-template-columns:minmax(0,1fr) 120px;align-items:start;gap:14px;padding-top:16px;border-top:1px solid #d7e5ee}
+body .ts-day-dialog form[hidden],body .ts-day-dialog [hidden]{display:none!important}
+body .ts-day-dialog label{display:grid;gap:7px;color:#35546a;font-size:13px;font-weight:600}
+body .ts-day-dialog .ts-project-field{display:grid;gap:7px;min-width:0}
+body .ts-day-dialog .ts-project-control{position:relative;min-width:0}
+body .ts-day-dialog :is(input,button){font:14px 'Segoe UI',Arial,sans-serif}
+body .ts-day-dialog input{box-sizing:border-box;width:100%;min-height:42px;padding:9px 11px;border:1px solid #bed2df;border-radius:8px;background:#fff;color:#213c52}
+body .ts-day-dialog .ts-project-control input{padding-right:44px}
+body .ts-day-dialog .ts-project-control input:focus{outline:2px solid #8cddd7;outline-offset:1px}
+body .ts-day-dialog .ts-project-toggle{position:absolute;top:1px;right:1px;display:grid;place-items:center;width:40px;height:40px;border:0;border-left:1px solid #d7e5ee;border-radius:0 7px 7px 0;background:#fff;color:#35546a;font-size:0!important;cursor:pointer}
+body .ts-day-dialog .ts-project-toggle::after{content:'';width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+body .ts-day-dialog .ts-project-toggle[aria-expanded=true]::after{transform:translateY(2px) rotate(225deg)}
+body .ts-day-dialog .ts-project-toggle:hover{background:#e9f7f8}
+body .ts-day-dialog .ts-project-options{position:static;max-height:132px;overflow:auto;margin-top:6px;padding:5px;border:1px solid #bed2df;border-radius:10px;background:#fff;box-shadow:0 3px 10px #254c6518}
+body .ts-day-dialog .ts-project-options button{display:block;width:100%;padding:10px 12px;border:0;border-radius:6px;background:#fff;color:#213c52;text-align:left;cursor:pointer}
+body .ts-day-dialog .ts-project-options button:hover,body .ts-day-dialog .ts-project-options button:focus-visible{background:#e4f6f3;color:#006f79;outline:none}
+body .ts-day-dialog .ts-dialog-error{grid-column:1/-1;margin:0;color:#a33939;font-size:13px}
+body .ts-day-dialog .ts-dialog-actions{display:flex;justify-content:flex-end;flex:0 0 auto;gap:10px;margin:0;padding:17px 28px 22px;border-top:1px solid #d7e5ee;background:#f6fbff}
+body .ts-day-dialog .ts-dialog-actions button{min-height:42px;padding:10px 16px;border:1px solid #bed2df;border-radius:8px;background:#fff;color:#35546a;cursor:pointer}
+body .ts-day-dialog .ts-dialog-actions button[type=submit]{border-color:#00858d;background:#00858d;color:#fff;font-weight:600}
+@media(max-width:760px){body .ts-day-dialog .ts-dialog-header{padding:22px 20px 18px}body .ts-day-dialog .ts-dialog-body{padding:18px 20px}body .ts-day-dialog form{grid-template-columns:1fr}body .ts-day-dialog .ts-dialog-actions{padding-inline:20px}}

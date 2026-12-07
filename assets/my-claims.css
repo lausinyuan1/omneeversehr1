@@ -1,0 +1,77 @@
+.mc-page a.lb-primary{text-decoration:none}.mc-balances{grid-template-columns:repeat(2,minmax(0,1fr))}.mc-search{padding:0 24px 24px}.mc-search label{display:block;font-size:12px;margin-bottom:7px}.mc-search input{width:100%;height:43px;border:1px solid #bed3df;border-radius:9px;background:#fff;padding:0 14px;font:13px "Segoe UI",sans-serif}.mc-report{border-top:1px solid #deebf1}.mc-report summary{padding:22px 24px;cursor:pointer;color:#284459}.mc-report summary strong{font-size:15px;font-weight:600;margin-left:8px}.mc-report summary>span{display:inline-block;float:right;font-size:12px;color:#637b8d}.mc-report[open] summary{background:#edf5f8}.mc-page table{min-width:1100px}.mc-page td{font-size:12px}.mc-page td:first-child{min-width:190px}#mc-empty{padding:24px;color:#637b8d;font-size:13px}.mc-page [hidden]{display:none!important}@media(max-width:760px){.mc-balances{grid-template-columns:1fr}.mc-report summary{padding:18px 16px}.mc-report summary>span{float:none;display:block;margin:8px 0 0 22px}.mc-search{padding:0 16px 20px}}.mc-view-more{padding:18px 24px;border-top:1px solid #deebf1;text-align:right}.mc-view-more a{display:inline-block;padding:10px 16px;background:#e6f4f5;border:1px solid #bfdee2;border-radius:8px;color:#006e78;text-decoration:none;font-size:13px;font-weight:600}#my-claim-reports[hidden],#my-claim-reports [hidden]{display:none!important}#my-claim-reports table{min-width:1000px}#my-claim-reports td{font-size:12px}
+/* Readable personal claim lists: keep essential facts together and totals in view. */
+body main .mc-report summary{display:flex;align-items:center;gap:10px;padding:18px 22px;list-style:none}
+body main .mc-report summary::-webkit-details-marker{display:none}
+body main .mc-report summary::before{content:'›';font-size:22px;color:#526c80;line-height:1;transition:transform .15s}
+body main .mc-report[open] summary::before{transform:rotate(90deg)}
+body main .mc-report summary strong{margin:0;font-size:16px;line-height:1.4;color:#213c52}
+body main .mc-report summary>span{float:none;margin-left:auto;font-size:13px;color:#426078;white-space:nowrap}
+body main .mc-report .lb-table-scroll{overflow:visible}
+body main .mc-report table.mc-readable-table{width:100%;min-width:0;table-layout:fixed}
+body main .mc-readable-table th:first-child{width:52%}
+body main .mc-readable-table th:nth-child(2){width:15%}
+body main .mc-readable-table th:nth-child(3){width:17%}
+body main .mc-readable-table th:last-child{width:16%;text-align:right}
+body main .mc-readable-table th{font-size:12px;color:#426078;padding:12px 20px;background:#e8f1f7}
+body main .mc-readable-table td{font-size:14px;padding:16px 20px;vertical-align:top;line-height:1.5;min-width:0;overflow-wrap:anywhere;background:#f8fcff}
+body main .mc-readable-table tbody tr:nth-child(even) td{background:#f0f6fa}
+.mc-claim-title{display:block;font-size:14px;font-weight:600;color:#213c52}
+.mc-claim-type{display:block;font-size:12px;color:#526c80;margin-top:4px}
+.mc-claim-meta{display:block;font-size:11px;color:#60788b;margin-top:5px;line-height:1.5}
+body main .mc-readable-table td.mc-amount{text-align:right;font-weight:600;color:#173b51;font-variant-numeric:tabular-nums}
+.mc-status-badge{display:inline-block;font-size:11px;padding:3px 8px;border-radius:6px;background:#e2f1f5;color:#246477}
+@media(max-width:700px){body main .mc-report summary{flex-wrap:wrap;padding:16px}body main .mc-report summary>span{width:100%;margin:0 0 0 23px}body main .mc-readable-table thead{display:none}body main .mc-readable-table tbody,body main .mc-readable-table tr{display:block}body main .mc-readable-table tr{padding:14px 16px;border-bottom:1px solid #d7e5ee}body main .mc-readable-table td{display:block;width:auto;padding:4px 0;border:0;background:transparent!important}body main .mc-readable-table td:first-child{padding-bottom:10px}body main .mc-readable-table td:not(:first-child)::before{content:attr(data-label) ': ';font-size:12px;font-weight:400;color:#60788b}body main .mc-readable-table td.mc-amount{text-align:left}body main .mc-readable-table td .mc-claim-meta{display:inline-block;margin-left:6px}}
+/* Report index: concise rows, with full claim details on dedicated pages. */
+body main .mc-report-row{display:grid;grid-template-columns:minmax(0,1fr) 160px auto;align-items:center;gap:24px;padding:20px 24px;border-top:1px solid #deebf1;background:#f8fcff}
+body main .mc-report-row:nth-child(even){background:#f0f6fa}
+.mc-report-info h3{font-size:16px;line-height:1.4;margin:0;color:#213c52;font-weight:600}
+.mc-report-info p{font-size:11px;line-height:1.4;margin:0 0 5px;color:#60788b}
+.mc-report-total{text-align:right}.mc-report-total small{display:block;font-size:11px;line-height:1.4;color:#60788b;margin-bottom:5px}.mc-report-total strong{font-size:16px;line-height:1.4;color:#213c52;font-weight:600;font-variant-numeric:tabular-nums}
+.mc-report-link{padding:10px 14px;border:1px solid #bfdee2;border-radius:8px;color:#006e78;background:#eaf6f6;text-decoration:none;font-size:13px;white-space:nowrap}
+.mc-report-link:hover{background:#dff0f1}.mc-report-link:focus-visible{outline:2px solid #8faabc;outline-offset:3px}
+body main .mc-report-detail{border-top:0;overflow:hidden}
+@media(max-width:700px){body main .mc-report-row{grid-template-columns:minmax(0,1fr) auto;gap:14px;padding:18px 16px}.mc-report-link{grid-column:1/-1;justify-self:start}.mc-report-total strong{font-size:14px}}
+/* Report details as a numbered item breakdown, not a data table. */
+.mc-item-list{list-style:none;margin:0;padding:0;counter-reset:none}
+.mc-item{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:12px 28px;padding:22px 24px;border-bottom:1px solid #d7e5ee}
+.mc-item:last-child{border-bottom:0}
+.mc-item-heading{display:flex;gap:14px;align-items:flex-start;min-width:0}
+.mc-item-number{display:grid;place-items:center;flex:0 0 30px;height:30px;background:#e1f1f3;color:#007983;border-radius:8px;font-size:13px;font-weight:600}
+body main .mc-item-heading h2{font-size:16px!important;font-weight:600;line-height:1.45;margin:0;color:#213c52;overflow-wrap:anywhere}
+.mc-item-heading p{font-size:12px;line-height:1.5;color:#60788b;margin:5px 0 0}
+.mc-item-facts{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:0}
+.mc-item-facts dt{font-size:12px;color:#60788b;margin-bottom:6px}
+.mc-item-facts dd{margin:0;font-size:14px;line-height:1.5;color:#284a60}
+.mc-item-facts>div:last-child dd{font-size:17px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mc-item-meta{grid-column:1/-1;margin-left:44px;display:flex;flex-wrap:wrap;gap:6px 20px;color:#60788b;font-size:12px;line-height:1.5}
+.mc-item-meta b{font-weight:500;color:#526c80}
+@media(max-width:700px){.mc-item{grid-template-columns:1fr;padding:18px 16px;gap:14px}.mc-item-facts{margin-left:44px;grid-template-columns:1fr 1fr}.mc-item-meta{flex-direction:column;gap:4px}}
+/* Clear report hierarchy and aligned item facts. */
+body main .mc-detail-heading{align-items:center;gap:24px}
+body main .mc-detail-heading>div:first-child{min-width:0}
+body main .mc-detail-heading .ws-page-title{font-size:30px!important;line-height:1.25!important;max-width:850px}
+.mc-header-total{display:flex;flex-direction:column;align-items:flex-end;gap:7px;flex-shrink:0}
+.mc-header-total span{font-size:12px;color:#526c80}
+.mc-header-total strong{font-size:26px;line-height:1.2;color:#173b51;font-weight:600;font-variant-numeric:tabular-nums}
+body main .mc-item{grid-template-columns:minmax(0,1fr) 310px;gap:18px 32px;padding:24px 28px;background:#f8fcff}
+body main .mc-item:nth-child(even){background:#f2f7fb}
+body main .mc-item-heading{gap:14px;align-items:center}
+body main .mc-item-number{background:#e6eff5;color:#45677d;width:32px;height:32px;flex-basis:32px;border-radius:50%}
+body main .mc-item-heading h2{font-size:17px!important;font-weight:600;line-height:1.4!important;letter-spacing:0!important}
+body main .mc-item-heading p{font-size:12px;margin:5px 0 0;line-height:1.4}
+body main .mc-item-facts{grid-template-columns:1fr 1fr;gap:24px;align-self:center}
+body main .mc-item-facts>div:last-child{text-align:right}
+body main .mc-item-facts dt{font-size:11px;font-weight:500;margin-bottom:5px;line-height:1.4}
+body main .mc-item-facts dd{font-size:13px;line-height:1.4}
+body main .mc-item-facts>div:last-child dd{font-size:20px;font-weight:600;line-height:1.3}
+.mc-item-secondary{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px 24px;margin:0 0 0 46px;padding-top:14px;border-top:1px solid #e1eaf0}
+.mc-item-secondary>div{min-width:0}
+.mc-item-secondary dt{font-size:11px;color:#60788b;line-height:1.4;margin-bottom:4px}
+.mc-item-secondary dd{font-size:12px;color:#35546a;line-height:1.5;margin:0;overflow-wrap:anywhere}
+@media(max-width:1050px){body main .mc-item{grid-template-columns:minmax(0,1fr) 240px;padding:20px}.mc-item-secondary{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){body main .mc-detail-heading{align-items:flex-start;flex-direction:column;gap:14px}.mc-header-total{align-items:flex-start}.mc-header-total strong{font-size:23px}body main .mc-item{grid-template-columns:1fr;padding:18px 16px;gap:16px}body main .mc-item-facts{margin-left:46px;grid-template-columns:1fr 1fr}.mc-item-secondary{grid-template-columns:repeat(2,minmax(0,1fr));margin-left:46px;gap:12px 16px}body main .mc-item-heading h2{font-size:15px!important}}
+body main .claims-reports-banner{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;gap:20px;padding:26px 28px;border:1px solid white;border-radius:20px;background:linear-gradient(115deg,#f2fcfd,#dff8f7 55%,#c5eff0);box-shadow:0 10px 25px #235f7510}
+body main .claims-reports-banner::after{content:'';position:absolute;z-index:-1;right:-10%;bottom:-140%;width:65%;height:180%;border-radius:50%;background:#85dedb55;transform:rotate(-14deg)}
+.claims-reports-icon{display:flex;align-items:center;justify-content:center;flex:0 0 54px;height:54px;border-radius:16px;color:white;background:linear-gradient(140deg,#23cbc0,#009799);border:1px solid #68dfd4;box-shadow:0 6px 14px #009b9926}.claims-reports-icon svg{width:28px;height:28px}
+body main .claims-reports-copy{flex:1;min-width:0}body main .claims-reports-banner h1{font-size:28px!important;line-height:1.25!important;margin:0;color:#172f43}body main .claims-reports-banner p{font-size:14px;line-height:1.5;margin:8px 0 0;color:#48687d}body main .claims-reports-banner .lb-primary{flex-shrink:0}
+@media(max-width:700px){body main .claims-reports-banner{padding:20px;gap:14px;flex-wrap:wrap}body main .claims-reports-banner h1{font-size:24px!important}body main .claims-reports-copy{flex-basis:calc(100% - 70px)}body main .claims-reports-banner .lb-primary{margin-left:68px}}

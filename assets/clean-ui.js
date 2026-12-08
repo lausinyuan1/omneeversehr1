@@ -1,5 +1,13 @@
 /* Small, local-only interactions for the static HTML preview. */
 (() => {
+ const brand = document.querySelector('.clean-brand');
+ if (brand) {
+   const logo = document.createElement('img');
+   logo.src = 'assets/omneeverse-logo.png';
+   logo.alt = 'Omneeverse';
+   logo.style.cssText = 'display:block;width:168px;max-width:100%;height:auto';
+   brand.replaceChildren(logo);
+ }
  const dialogStyles=document.createElement('link');dialogStyles.rel='stylesheet';dialogStyles.href='assets/dialog-system.css';document.head.append(dialogStyles);
  const menu = document.querySelector('.mobile-menu');
  const closeMenu = () => { document.body.classList.remove('navigation-open'); menu?.setAttribute('aria-expanded','false'); };

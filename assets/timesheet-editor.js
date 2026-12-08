@@ -1,6 +1,13 @@
 (()=>{
  const $=id=>document.getElementById(id),storageKey='omnee-timesheet-drafts-v1';let drafts={},active=null,day=null;
  try{drafts=JSON.parse(sessionStorage.getItem(storageKey)||'{}');}catch{}
+ const list = $('timesheet-list');
+ const draft = $('timesheet-draft');
+ function returnToList() {
+   draft.hidden = true;
+   list.hidden = false;
+   document.querySelector('[data-new-timesheet]').focus();
+ }
  const save=()=>{try{sessionStorage.setItem(storageKey,JSON.stringify(drafts));}catch{feedback('Browser storage is unavailable. This draft will only remain until you leave this page.');}};
  function feedback(text){$('ts-feedback').textContent=text;$('ts-feedback').hidden=false;}
  const monthName=key=>new Date(Number(key.slice(0,4)),Number(key.slice(5))-1,1).toLocaleDateString('en-GB',{month:'long',year:'numeric'});
@@ -18,12 +25,12 @@
  function openDay(d){day=d;$('day-title').textContent=d+' '+monthName(active.month);$('day-project').value=$('ts-project').value;loadDay();$('day-dialog').showModal();}
  function loadDay(){$('day-hours').value=active.entries[day]?.[$('day-project').value]?.hours||0;}
  $('day-project').onchange=loadDay;
- $('month-form').onsubmit=e=>{e.preventDefault();const key=$('ts-month').value;if(!key)return;if(!drafts[key])drafts[key]={month:key,status:'Draft',entries:{},history:[{text:'Created · Timesheet created',time:new Date().toISOString()}]};active=drafts[key];$('month-dialog').close();$('ts-feedback').hidden=true;save();render();};
+ $('month-form').onsubmit=e=>{e.preventDefault();const key=$('ts-month').value;if(!key)return;if(!drafts[key])drafts[key]={month:key,status:'Draft',entries:{},history:[{text:'Created · Timesheet created',time:new Date().toISOString()}]};active=drafts[key];$('month-dialog').close();if(list){list.hidden=true;draft.hidden=false;}$('ts-feedback').hidden=true;save();render();};
  $('quick-fill').onsubmit=e=>{e.preventDefault();if(active.status!=='Draft')return;const hours=Number($('ts-hours').value),project=$('ts-project').value;for(const {d,reason} of schedule(active.month)){if(reason)continue;active.entries[d]??={};active.entries[d][project]={hours,task:$('ts-task').value};}events('Quick fill · '+project+' allocated at '+hours+'h per eligible day');save();render();};
  $('clear-project').onclick=()=>{if(active.status!=='Draft')return;const project=$('ts-project').value;for(const entries of Object.values(active.entries))delete entries[project];events('Cleared project · '+project);save();render();};
  $('day-form').onsubmit=e=>{e.preventDefault();if(active.status!=='Draft')return;active.entries[day]??={};const hours=Number($('day-hours').value),project=$('day-project').value;if(hours===0)delete active.entries[day][project];else active.entries[day][project]={hours,task:$('day-task').value};events('Updated allocation · '+day+' '+monthName(active.month));save();$('day-dialog').close();render();};
  $('submit-timesheet').onclick=()=>{if($('submit-timesheet').disabled)return;active.status='Submitted';events('Submitted · Local preview only');save();render();feedback('Timesheet marked submitted in this browser session. No live submission was made.');};
- for(const button of document.querySelectorAll('[data-close]'))button.onclick=()=>$(button.dataset.close).close();
+ for(const button of document.querySelectorAll('.timesheet-editor [data-close]'))button.onclick=()=>$(button.dataset.close).close();
  const monthLabels=['January','February','March','April','May','June','July','August','September','October','November','December'];
  function drawMonthPicker(){
   const [year,month]=$('ts-month').value.split('-').map(Number);
@@ -36,6 +43,18 @@
  for(const [id,step] of [['previous-year',-1],['next-year',1]])$(id).onclick=()=>{const [year,month]=$('ts-month').value.split('-');const next=Number(year)+step;if(next<2000||next>2100)return;$('ts-month').value=next+'-'+month;drawMonthPicker();};
  function showMonthPicker(){if(active)$('ts-month').value=active.month;drawMonthPicker();$('month-dialog').showModal();$('month-options').querySelector('input:checked').focus();}
  $('open-month').onclick=$('change-month').onclick=showMonthPicker;
- $('discard-timesheet').onclick=()=>$('discard-dialog').showModal();$('confirm-discard').onclick=()=>{delete drafts[active.month];active=null;save();$('discard-dialog').close();$('ts-workspace').hidden=true;$('ts-start').hidden=false;$('ts-state').hidden=true;$('ts-title').textContent='New timesheet';feedback('Draft discarded from this browser session.');};
- $('ts-hours').oninput=$('ts-project').onchange=estimate;showMonthPicker();
+ $('discard-timesheet').onclick=()=>$('discard-dialog').showModal();$('confirm-discard').onclick=()=>{delete drafts[active.month];active=null;save();$('discard-dialog').close();$('ts-workspace').hidden=true;$('ts-start').hidden=false;$('ts-state').hidden=true;$('ts-title').textContent='New timesheet';feedback('Draft discarded from this browser session.');if(list)returnToList();};
+ $('ts-hours').oninput=$('ts-project').onchange=estimate;
+ if (list) {
+   list.addEventListener('click', event => {
+     const trigger = event.target.closest('[data-new-timesheet], a[href="organization--timesheets--new-timesheet.html"]');
+     if (!trigger) return;
+     event.preventDefault();
+     active = null;
+     showMonthPicker();
+   });
+   $('return-timesheets').onclick = event => { event.preventDefault(); returnToList(); };
+ } else {
+   showMonthPicker();
+ }
 })();

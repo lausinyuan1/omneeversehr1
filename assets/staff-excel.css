@@ -7,3 +7,6 @@ body .exportGroup button.staffExport:disabled{opacity:.55;cursor:default}
 .staffForm .staffFields{clear:both}
 
 .roster-footer:has(.exportGroup){display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+
+.claims-main-page .lb-panel-heading .exportGroup{background:transparent;padding:0;border:0;gap:12px}
+.claims-main-page .exportGroup>.lb-tag{border-radius:999px;padding:7px 12px;font:400 12px/1.5 "Segoe UI",Arial,sans-serif}

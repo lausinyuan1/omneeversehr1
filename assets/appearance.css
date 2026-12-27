@@ -5,6 +5,8 @@
    & .donut{background:conic-gradient(from 0deg,#00bdb2 0deg,#009aa4 170deg,#00bdb2 301deg,var(--deck) 301deg 304deg,#099cf0 304deg 328deg,var(--deck) 328deg 331deg,#6550f3 331deg 336deg,var(--deck) 336deg 339deg,#d347c4 339deg 357deg,var(--deck) 357deg)!important}
    & .ws-summary-icon{background:#145361!important}
    & :is(.yarl__button,.yarl__counter){filter:none!important}
+   & .employee-pay .pay-docs a {color:var(--ink)!important}
+   & .claims-main-page .exportGroup>.lb-tag {color:var(--ink)!important}
    scrollbar-color:#425e75 #101f30;
    & .mg-status i {background:currentColor!important;color:inherit!important}
    & :is(.mg-search,.emp-search,.listing-search,.ap-search,.global-search,.leave-team-search) svg {background:transparent!important}
@@ -57,7 +59,7 @@ html[data-appearance=dark]{
  & body{background:radial-gradient(ellipse at 96% 0%,#0a545e,transparent 54%),linear-gradient(125deg,#101f35,#112c45 45%,#0b192b 85%) fixed!important;color:var(--ink)!important}
  & body :where(button:not([class]),button[class=""],.mantine-Button-root,.mantine-ActionIcon-root){background:var(--raised)!important}
  & :is(.sidebar-profile,.quick-action,.calendar-grid,.ml-grid,.ap-workspace,.emp-directory,.positionCard,.mantine-Dropzone-root,.m_d46a4834,.mantine-Popover-dropdown,.mantine-Menu-dropdown,.ws-select-menu,.ws-select-options,.ws-dropdown,.ws-dialog,.ws-dialog-body,.ws-dialog-header,.ws-dialog-footer,.ap-filter-menu,.modal,.modal-content,.modal-header,.modal-footer,.dialog,.drawer,[class$="Modal"],[class$="Dialog"],[class$="Drawer"],[class$="-modal"],[class$="-dialog"],[class$="-drawer"]){background:var(--deck)!important}
- & :is(.emp-toolbar>span,.annual>div,.exportGroup>span,.payGrid span,.nav-count,.quick-icon,.record-index-icon,.record-index-count,.record-index-link,.calendar-controls button,.calendar-day,.ml-weekday,.ml-cell,.ml-arrows button,.ml-month button,.ap-search,.ap-filter-trigger,.ap-pill,.inbox-toggle,.ws-select-trigger,.refresh,.personal-timesheet-count,.listing-search,.personal-timesheet-icon,.mg-timesheet-hours,.personal-timesheet-status,.mg-record-link,.emp-button,.emp-avatar,.emp-tag,.emp-view,.positionCard em,.payHead,.payGrid button,.lb-panel-heading>span,.lb-panel-heading>div>span,main footer button,.mantine-Input-input){background:var(--raised)!important;color:#cfe6fa!important}
+ & :is(.emp-toolbar>span,.annual>div,.exportGroup>span,.payGrid span,.nav-count,.quick-icon,.record-index-icon,.record-index-count,.record-index-link,.calendar-controls button,.calendar-day,.ml-weekday,.ml-cell,.ml-arrows button,.ml-month button,.ap-search,.ap-filter-trigger,.ap-pill,.inbox-toggle,.ws-select-trigger,.refresh,.personal-timesheet-count,.listing-search,.personal-timesheet-icon,.mg-timesheet-hours,.personal-timesheet-status,.mg-record-link,.emp-button,.emp-avatar,.emp-tag,.emp-view,.positionCard em,.payHead,.payGrid button,.lb-panel-heading>span:not(.exportGroup),.lb-panel-heading>div>span,main footer button,.mantine-Input-input){background:var(--raised)!important;color:#cfe6fa!important}
  & :is(.calendar-day.outside,.ml-cell.outside){background:#102135!important;opacity:.78}
  & :is(.calendar-day.today,.ml-cell.today,.calendar-event,.ml-event,.emp-tag.status,.personal-timesheet-status.submitted,.nav-count){background:#125156!important;color:#affff1!important}
  & :is(.calendar-event.holiday,.ml-holiday,.personal-timesheet-status.draft){background:#3a3765!important;color:#e1ddff!important}

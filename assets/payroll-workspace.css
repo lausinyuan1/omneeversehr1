@@ -122,7 +122,9 @@ body.payroll-detail #payWorkspace{background:transparent!important}
 .employee-pay .personal-history .lb-panel-heading,.employee-pay .pay-docs{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
 .employee-pay .personal-history a{color:#006e74;font-weight:600;text-decoration:none}
 .employee-pay .personal-history a:hover{text-decoration:underline}
-.employee-pay .personal-history .pay-ea{background:#00777c;color:white;padding:11px 16px;border-radius:9px}
+.employee-pay .personal-history .pay-docs{margin-left:auto;justify-content:flex-end;gap:12px}
+.employee-pay .personal-history .pay-docs a{background:none;border:0;padding:6px 0;color:#00747b;font:600 13px/1.5 "Segoe UI",Arial,sans-serif;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.employee-pay .personal-history .pay-docs a:hover{text-decoration-thickness:2px}
 .employee-pay .pay-months{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
 .employee-pay .pay-months :is(th,td){padding:18px 24px;text-align:right;border-bottom:1px solid #d7e7ef}
 .employee-pay .pay-months th:first-child{text-align:left}

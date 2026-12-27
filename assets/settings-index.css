@@ -1,0 +1,26 @@
+#directory [hidden],#payConfig [hidden]{display:none!important}
+#directory td{overflow-wrap:anywhere}
+#directory .record-index-icon svg{max-width:22px;max-height:22px}
+#directory tr:nth-child(3n+1) .record-index-icon{background:#e0efff;color:#2271af}
+#directory tr:nth-child(3n) .record-index-icon{background:#eee9fc;color:#7057ae}
+#officeEdit{overflow-wrap:anywhere}
+#officeEdit form{text-align:right;margin-top:20px}
+#payConfig form{padding:24px;max-width:none}
+#payConfig fieldset{min-width:0;border:1px solid #cfe4ee;border-radius:12px;background:white;padding:18px}
+#payConfig legend{font:600 16px "Segoe UI";color:#173951}
+#payConfig button[type=submit]{background:#00787c;color:white}
+#ts-config .config-grid{display:block;border-radius:16px;overflow:hidden;background:#f5fbff}
+#ts-config .config-grid nav{display:flex;overflow:auto;position:static;border:0;border-radius:0;gap:26px;padding:0 28px;border-bottom:1px solid #d7e7ef}
+#ts-config .config-grid nav small{display:none}
+#ts-config .config-grid nav a{white-space:nowrap;border:0;border-bottom:3px solid transparent;padding:16px 8px;border-radius:0;background:none}
+#ts-config .config-grid nav a[aria-current]{border-color:#00b8ad;color:#00787c}
+#ts-config .config-grid .panes{border:0;border-radius:0}
+@media(max-width:850px){#directory tr td:nth-child(n){width:auto;grid-column:1/-1}#directory td:last-child{justify-self:start}#payConfig form{padding:12px}#ts-config .config-grid nav{padding:0 12px;gap:12px}}
+@media(max-width:600px){body .mc-page .claims-reports-banner{display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:center}body .mc-page .claims-reports-banner .lb-primary{grid-column:1/-1;width:100%;justify-content:center}body .mc-page .claims-reports-banner h1{font-size:23px;overflow-wrap:anywhere}}#payConfig .record-index-tabs{display:flex;gap:clamp(14px,2vw,26px);overflow-x:auto;padding:0 24px;border-bottom:1px solid #d7e7ef}#payConfig .record-index-tabs button{padding-inline:4px}#ts-config .config-grid nav{max-width:100%}
+
+
+
+
+
+
+

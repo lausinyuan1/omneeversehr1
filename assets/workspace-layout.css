@@ -25,3 +25,38 @@ body main.ws-page [class*="_root_ave2s_"] .ws-title-group{margin:0!important;pad
 @media(max-width:760px){:root{--workspace-sidebar:0px;--workspace-space-x:16px;--workspace-space-y:24px}body main.ws-page .ws-page-title{font-size:29px!important}body main.ws-page .sub-field-grid{grid-template-columns:minmax(0,1fr)!important;gap:18px!important}body main.ws-page .mantine-Accordion-content{padding:18px 16px!important}body main.ws-page .mantine-Accordion-control{padding:16px!important}body main.ws-page .ws-title-group>p{font-size:13px!important}}
 body main.ws-page ._container_rb23n_1[data-variant="page"]{width:100%!important;max-width:none!important;margin-inline:0!important;--attachment-preview-shell-max-width:100%!important}
 body main.ws-page ._layout_rb23n_12{gap:24px!important}
+
+/* Fill short workspaces while leaving long pages free to scroll. */
+body:has(main.ws-page),body:not(.employees-view):has(main.ws-page .settings-frame){
+ background-repeat:no-repeat!important;
+ background-size:cover!important;
+ background-attachment:fixed!important;
+}
+body main.ws-page{
+ --bar-height:83px;
+ --page-end:clamp(16px,1.5vw,24px);
+ min-height:calc(100dvh - var(--bar-height))!important;
+ padding-bottom:var(--page-end)!important;
+}
+@media(max-width:760px){body main.ws-page{--bar-height:66px}}
+body main.ws-page:has(> :is(.lb-panel,.mg-panel,.settings-frame,.ap-workspace,.emp-directory,.ws-content-width,.cr-report-sheet,.leave-report-sheet,.leave-detail-layout,.dashboard-columns,.ws-form,#ts-config)){
+ display:flex;
+ flex-direction:column;
+}
+body main.ws-page > .lb-back{align-self:flex-start}
+body main.ws-page > :is(.lb-panel,.mg-panel,.settings-frame,.ap-workspace,.emp-directory,.ws-content-width,.cr-report-sheet,.leave-report-sheet,.leave-detail-layout,.dashboard-columns,.ws-form,#ts-config):not(:has(~ :is(.lb-panel,.mg-panel,.ws-content-width):not([hidden]))){
+ flex:1 0 auto;
+ margin-bottom:0!important;
+}
+body main.ws-page > :is(.lb-footnote,.mg-note,.sub-preview-note,.ap-page-footer,.emp-note,.dashboard-footer){
+ margin-block:12px 0!important;
+}
+body main.ws-page > #ts-config,
+body main.ws-page > #directory.lb-panel{
+ display:flex;
+ flex-direction:column;
+}
+body main.ws-page > #ts-config .config-grid{flex:1 0 auto}
+body main.ws-page > #ts-config .preview{margin:12px 0 0}
+body main.ws-page > #directory .record-index-footer{margin-top:auto}
+body main.ws-page > .timesheet-links{display:flex;justify-content:space-between;gap:12px}

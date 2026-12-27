@@ -1,0 +1,82 @@
+#roleAccess{padding:clamp(14px,2vw,26px);font:14px/1.5 'Segoe UI',sans-serif;color:#163550}
+#roleAccess header,#roleAccess .accessActions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#roleAccess h2{font-size:20px;margin:0 auto 0 0}
+#accessCount,#accessGroups summary span{color:#006c71;font-size:13px;font-weight:500}
+#roleAccess .accessFilters{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:16px;margin-top:18px;font-weight:600}
+#roleAccess .accessFilters label{min-width:0}
+#accessSearch,#roleAccess .ws-select-trigger{margin-top:6px;width:100%;box-sizing:border-box;background:white;color:#173951;border:1px solid #bdd7e6;border-radius:9px;padding:10px 14px;font:400 14px 'Segoe UI';height:43px}
+#accessMessage,#accessMembers{font-size:13px;color:#47627a;overflow-wrap:anywhere}
+#accessMembers{margin:10px 0}
+#accessMessage{margin-right:auto;flex:1 1 240px}
+#roleAccess .accessActions{margin:14px 0}
+#roleAccess .accessActions button{margin:0;padding:10px 16px;font-size:13px}
+#roleAccess .accessActions button:disabled{opacity:.55;cursor:default}
+#accessGroups{border:1px solid #d2e5ef;border-radius:12px;background:white;overflow:hidden}
+#accessGroups details:not([hidden])~details:not([hidden]){border-top:1px solid #d2e5ef}
+#accessGroups summary{cursor:pointer;padding:15px 18px;font-size:15px;font-weight:600}
+#accessGroups summary::marker{color:#00787c}
+#accessGroups summary span{float:right}
+#accessGroups label:not([hidden]){display:flex;align-items:flex-start;gap:14px;padding:14px 20px;cursor:pointer;border-top:1px solid #dfecf4;color:#47627a;font-size:13px}
+#accessGroups label:has(:checked){background:#d2efed}
+#accessGroups input{flex:none;width:16px;height:16px;accent-color:#00777e;margin:3px 0}
+#accessGroups b{display:block;color:#153551;margin-bottom:3px;font-size:14px;font-weight:600}
+.position-access{color:#006c71;text-underline-offset:3px}
+@media(max-width:650px){#roleAccess .accessFilters{grid-template-columns:100%;gap:10px}#accessMessage{flex-basis:100%}#accessGroups label:not([hidden]){padding:12px}}
+
+#newPosition{padding:clamp(16px,2vw,28px);color:#163550;font:14px/1.5 "Segoe UI",sans-serif}
+#newPosition h2{font-size:20px;margin:0}
+#newPosition p{margin:6px 0 0;color:#47627a;overflow-wrap:anywhere}
+#newPosition h3{font-size:16px;margin:24px 0 12px}
+#createPosition,#positionList{margin:18px 0 0;padding:18px;background:white;border:1px solid #d2e5ef;border-radius:12px}
+#createPosition label{font-weight:600}
+#createPosition div,#positionList li{display:flex;align-items:center;gap:12px}
+#createPosition div{margin-top:6px}
+#positionTitle{flex:1;min-width:0;height:44px;box-sizing:border-box;border:1px solid #bdd7e6;border-radius:8px;padding:0 12px;font:inherit;color:inherit}
+#createPosition button{margin:0;height:44px;white-space:nowrap}
+#createPosition [role=status]:empty{display:none}
+#positionList{padding:0 18px;margin:0}
+#positionList li{padding:16px 0;justify-content:space-between;overflow-wrap:anywhere;font-weight:600}
+#positionList li+li{border-top:1px solid #d2e5ef}
+#positionList a{color:#006e73;font-size:13px;text-decoration:none;white-space:nowrap}
+#positionList a:hover{text-decoration:underline}
+@media(max-width:620px){#createPosition div,#positionList li{flex-direction:column;align-items:stretch;gap:8px}#positionTitle{flex:auto}}
+
+.staffForm{padding:26px;color:#153551;font:14px/1.5 'Segoe UI',sans-serif;box-sizing:border-box}
+dialog.staffForm{width:min(640px,94vw);margin:auto;background:#f5fbff;border:1px solid white;border-radius:16px}
+dialog.staffForm::backdrop{background:#16355166;backdrop-filter:blur(3px)}
+.staffForm h2{font-size:20px;margin:0}
+.staffForm p{color:#47627a;margin:8px 0 20px}
+.staffForm .staffFields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.staffForm label{font-weight:600;min-width:0}
+.staffForm :is(input,select,.ws-select-trigger){width:100%;min-width:0;box-sizing:border-box;display:block;margin-top:6px;padding:10px 12px;height:44px;border:1px solid #bad3e3;background:white;border-radius:8px;color:inherit;font:400 14px 'Segoe UI'}
+.staffForm select[hidden]{display:none}
+.staffForm footer{display:flex;justify-content:flex-end;gap:12px;align-items:center}
+.staffForm [role=alert]{color:#a12727}
+#directory .staffActions button{margin:3px}
+#directory[data-view=positions] .lb-panel-heading>div{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+@media(max-width:620px){.staffForm .staffFields{grid-template-columns:1fr}.staffForm{padding:18px}}
+
+dialog.staffForm.fullProfile{width:min(820px,95vw);max-height:90dvh;overflow:auto;padding-block:20px 0}
+.fullProfile .staffFields h3{grid-column:1/-1;font-size:16px;color:#006c71;padding:14px 0 8px;border-bottom:1px solid #cfdfeb;margin:0}
+.fullProfile .staffSummary{font-weight:600;overflow-wrap:anywhere}
+.fullProfile .staffSummary div{font-weight:400;color:#47627a;margin-top:4px}
+.fullProfile .staffReveal{cursor:pointer}
+.fullProfile form>p:first-of-type{margin-bottom:10px}
+.fullProfile footer{position:sticky;bottom:0;background:#f5fbff;padding:14px 0;border-top:1px solid #cfdfeb;z-index:2}
+.fullProfile .staffFields{scroll-margin-bottom:90px}
+.fullProfile input{scroll-margin-bottom:100px}
+.fullProfile [role=alert]:empty{margin-bottom:14px}
+@media(max-width:620px){dialog.staffForm.fullProfile{padding-inline:16px}}
+
+#directory .profileActions{display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:8px}
+#directory .profileActions button{white-space:nowrap;margin:0}
+@media(min-width:1100px){#directory[data-view=profiles] td:last-child{width:270px}
+#directory .profileActions{flex-wrap:nowrap;min-width:210px}}
+
+#addEmployee{cursor:pointer;white-space:nowrap;flex-shrink:0;margin-left:auto}
+#roleViews #addEmployee{align-self:center;margin-block:6px}
+@media(max-width:650px){
+ #roleViews:has(#addEmployee){flex-wrap:wrap;gap:4px}
+ #roleViews #addEmployee{order:-1;flex-basis:100%}
+ #roleViews:has(#addEmployee) a{padding-inline:4px;font-size:12px}
+}

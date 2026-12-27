@@ -23,7 +23,7 @@
     progress.before(comments);
     const key = 'leave-report-comments:' + location.pathname;
     let entries = [];
-    try { const data = JSON.parse(localStorage.getItem(key) || '[]'); if (Array.isArray(data)) entries = data; } catch {}
+    try { const data = JSON.parse(omneeWorkspace.local.getItem(key) || '[]'); if (Array.isArray(data)) entries = data; } catch {}
     const list = comments.querySelector('.leave-comment-list');
     function renderComments() {
       list.replaceChildren();
@@ -35,7 +35,7 @@
       const text = input.value.trim();
       if (!text) return;
       try {
-        localStorage.setItem(key, JSON.stringify([...entries, text]));
+        omneeWorkspace.local.setItem(key, JSON.stringify([...entries, text]));
         entries.push(text); input.value = ''; renderComments();
       } catch { comments.querySelector('small').textContent = 'Unable to save the comment. Please try again.'; }
     });
@@ -61,7 +61,7 @@
       : 'organization--leave-applications--schedule.html?view=list#personal-leave-schedule';
     link.textContent = 'Cancel';
     link.addEventListener('click', () => {
-      if (!fromAll) try { sessionStorage.setItem('leave-return-to-list', '1'); } catch {}
+      if (!fromAll) try { omneeWorkspace.session.setItem('leave-return-to-list', '1'); } catch {}
     });
     footer.append(link);
     layout.append(footer);

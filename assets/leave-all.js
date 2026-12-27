@@ -6,7 +6,7 @@
   const seenKey = `omnee-leave-seen:${scope}`;
   let seen = new Set();
   try {
-    const stored = JSON.parse(localStorage.getItem(seenKey) || '[]');
+    const stored = JSON.parse(omneeWorkspace.local.getItem(seenKey) || '[]');
     if (Array.isArray(stored)) seen = new Set(stored);
   } catch {}
   const noticeId = row => row.id !== undefined ? `saved:${row.id}` : !personal && row.slug ? `team:${row.slug}` : null;
@@ -15,7 +15,7 @@
     const id = noticeId(row);
     if (id === null) return;
     seen.add(id);
-    try { localStorage.setItem(seenKey, JSON.stringify([...seen])); } catch {}
+    try { omneeWorkspace.local.setItem(seenKey, JSON.stringify([...seen])); } catch {}
   };
   const section = personal ? 'personal-leave-schedule' : 'team-leave-schedule';
   const base = personal ? 'organization--leave-applications--schedule.html' : 'organization--leave-applications--team-schedule.html';
@@ -23,7 +23,7 @@
   back.href = `${base}?view=list#${section}`;
   back.textContent = personal ? '← Back to my leave schedule' : '← Back to team leave schedule';
   back.addEventListener('click', () => {
-    try { sessionStorage.setItem(personal ? 'leave-return-to-list' : 'leave-return-to-team-list', '1'); } catch {}
+    try { omneeWorkspace.session.setItem(personal ? 'leave-return-to-list' : 'leave-return-to-team-list', '1'); } catch {}
   });
   $('leave-all-title').textContent = personal ? `${user}'s leave applications` : 'Team leave applications';
   $('leave-all-description').textContent = personal

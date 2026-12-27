@@ -1,0 +1,164 @@
+body main.payroll-home .ws-summary-value{font-size:clamp(22px,1.8vw,32px);letter-spacing:-.5px}
+.payroll-home button{cursor:pointer}
+.payroll-home [hidden],.pay-stack tr[hidden]{display:none!important}
+.payroll-home .record-index-icon svg{width:22px;height:22px}
+.payroll-home .record-index-table{min-width:0}
+.payroll-home .record-index-table td{background:#f9fcff;font-size:14px}
+.payroll-home small{display:block;color:#55718a;font-size:12px;margin-top:4px}
+.payroll-home .pay-warning{color:#9e431f}
+.payLinks,#payPreview form{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.payLinks a,.payroll-home .mg-primary,#payPreview a{text-decoration:none}
+.payLinks a{color:#006971;border:1px solid #bde1dc;border-radius:9px;padding:10px 14px;background:white;font:600 13px "Segoe UI",sans-serif}
+.payLinks a:hover{background:#e8f9f7}
+.payroll-home .lb-panel-heading{flex-wrap:wrap;padding-bottom:20px}
+#payMonths{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:14px;padding:24px}
+.month{background:#fff;border:1px solid #cfe1ed;border-radius:12px;padding:18px;display:grid;grid-template-columns:1fr auto;gap:10px;color:#193952;text-decoration:none}
+.month span{font-size:12px;color:#577389}
+.month b,.month small{grid-column:1/-1}
+.started{border-color:#62cbc3;background:#e1f8f4}
+#payPreview{margin:auto;max-width:min(440px,94vw);padding:24px;border:1px solid white;border-radius:16px;background:#f6fbff;color:#18344f;font:14px/1.5 "Segoe UI",sans-serif}
+#payPreview::backdrop{background:#15354d66}
+#payPreview form{justify-content:flex-end}
+body.payroll-detail .ws-content-width,.pay-stack{min-width:0;max-width:100%!important}
+.pay-return{display:inline-block;margin-bottom:14px;color:#006971;font:500 13px/20px "Segoe UI",sans-serif;text-decoration:none}
+body.payroll-detail main .pay-stack{padding:0!important;gap:14px!important}
+.pay-header{padding:24px 28px!important;border:1px solid white;border-radius:18px;background:linear-gradient(115deg,#f2fcfd,#dff8f7 55%,#c5eff0);box-shadow:0 10px 25px #235f7510}
+.pay-header .mantine-Breadcrumbs-root{display:none}
+.pay-stack>.mantine-Paper-root,.pay-stack>.mantine-Accordion-root,.pay-stack>.pay-surface{background:#f6fbfffa!important;border:1px solid white!important;border-radius:16px!important;box-shadow:0 7px 22px #2447630a;min-width:0;padding:22px!important;overflow:auto}
+.pay-stack .mantine-Button-root{border-radius:9px!important}
+.pay-stack .mantine-Button-root[data-variant=filled],.pay-stack .pay-header .mantine-Button-root:not([data-variant]){background:#00777c!important;color:white!important}
+#payWorkspace .mantine-Table-table :is(td,th){padding:14px 8px!important;border-color:#d9e7ef!important}
+#payWorkspace .mantine-Table-table th{background:#e8f1f7!important;color:#395770!important;text-transform:none!important}
+#payWorkspace .mantine-Table-table td{background:#f9fcff!important;color:#18344f!important}
+.pay-stack .pay-surface{display:flex;flex-direction:column;gap:14px}
+.pay-filters{display:flex;gap:22px;overflow-x:auto;border-bottom:1px solid #cfe1ec;scrollbar-width:thin}
+.pay-filters a{white-space:nowrap;text-decoration:none;padding:6px 5px 14px;color:#47637a;font:600 14px "Segoe UI",sans-serif;border-bottom:3px solid transparent}
+.pay-filters a[aria-current]{color:#00787d;border-color:#00b8aa}
+.pay-find{display:block;width:100%;min-width:0;height:44px;border-radius:9px;border:1px solid #b9d4e4;padding:0 14px;font:14px "Segoe UI",sans-serif;color:#18344f;background:white}
+.pay-count{color:#526e84}
+@media(max-width:1100px){
+ .payroll-home table,.payroll-home tbody{display:block}
+ .payroll-home thead{display:none}
+ .payroll-home .record-index-table tr{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:18px;background:#f9fcff;border-top:1px solid #deebf1}
+ .payroll-home .record-index-table tr td{display:block;padding:0;border:none;text-align:left;white-space:normal}
+ .payroll-home td:not(:first-child):not(:last-child):before{content:attr(data-label);display:block;font-size:12px;color:#527086;margin-bottom:5px}
+ .payroll-home td:first-child,.payroll-home td:last-child{grid-column:1/-1}
+}
+@media(max-width:700px){
+ .pay-header,.pay-stack>.pay-surface,.pay-stack>.mantine-Paper-root{padding:16px!important}
+ .pay-header .mantine-Group-root,.pay-surface>.mantine-Group-root{flex-wrap:wrap!important}
+ .payroll-home .mg-heading{flex-wrap:wrap}
+ .payLinks{display:grid;grid-template-columns:1fr 1fr;width:100%}
+ .payLinks a{text-align:center;padding:9px 5px}
+ .payroll-home .record-index-tabs{gap:12px;padding:0 12px}
+ .payroll-home .record-index-panel .mc-search{padding:16px}
+ #payMonths{padding:16px}
+}
+body.payroll-detail #payWorkspace{background:transparent!important}
+#payWorkspace .pay-stack>.pay-header{padding:24px 28px!important}
+#payWorkspace .pay-stack>.pay-surface{overflow:visible}
+#payWorkspace .pay-stack .mantine-Table-table td{overflow-wrap:anywhere}
+#payWorkspace .pay-stack .mantine-Table-table th{font-size:12px!important}
+#payWorkspace .pay-count{display:block;margin:4px 0}
+#payWorkspace .pay-stack tr[hidden]{display:none!important}
+#payWorkspace .pay-stack .mantine-ScrollArea-viewport{overflow:auto!important;scrollbar-width:thin}
+@media(max-width:1100px){
+ #payWorkspace .pay-stack .mantine-Table-table,#payWorkspace .pay-stack tbody{display:block!important;min-width:0!important;width:100%!important}
+ #payWorkspace .pay-stack thead{display:none!important}
+ #payWorkspace .pay-stack tbody tr:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(130px,100%),1fr));gap:12px;padding:16px;background:#f9fcff;border-top:1px solid #d4e6ef}
+ #payWorkspace .pay-stack .mantine-Table-table tr td{display:block;width:auto!important;min-width:0!important;white-space:normal!important;padding:0!important;text-align:left!important;border:none!important}
+ #payWorkspace td[data-field]:not([data-field=""]):before{display:block;content:attr(data-field);font-size:12px;color:#516d83;margin-bottom:4px}
+ #payWorkspace tr td:first-child,#payWorkspace tr td:last-child{grid-column:1/-1}
+}
+@media(max-width:700px){
+ #payWorkspace .pay-stack>.pay-header{padding:15px!important}
+ #payWorkspace .pay-stack .mantine-Group-root{flex-wrap:wrap!important}
+ #payWorkspace .pay-stack .mantine-Button-root{max-width:100%}
+ .payroll-home .ws-summary-card .ws-summary-value{font-size:clamp(15px,4vw,20px);white-space:nowrap}
+}
+#payWorkspace .pay-stack>.pay-header{background:linear-gradient(115deg,#f2fcfd,#dff8f7 55%,#c5eff0)!important;border-radius:18px!important;border:1px solid white!important}
+#payWorkspace .pay-stack>.mantine-Alert-root{background:#fff9ec!important}
+#payWorkspace .pay-header .mantine-Breadcrumbs-root{display:none!important}
+#payMonths .month{min-width:0}
+@media(max-width:700px){body main.payroll-home .ws-summary-card{min-height:135px!important}}
+
+.employee-pay .personal-history {
+  display: flex;
+  flex-direction: column;
+  min-height: max(320px, calc(100dvh - 430px));
+}
+.employee-pay .lb-panel-heading {
+  flex-direction: row;
+  align-items: center;
+  border-bottom: 1px solid #d7e7ef;
+}
+.pay-empty {
+  flex: 1;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+.pay-empty svg {
+  box-sizing: content-box;
+  width: 32px;
+  height: 32px;
+  padding: 15px;
+  background: #d9f3ef;
+  color: #00777c;
+  border-radius: 18px;
+}
+.pay-empty h3 { margin: 16px 0 6px; font-size: 18px; }
+.pay-empty p { margin: 0; max-width: 42ch; color: #496981; line-height: 1.6; }
+@media(max-width: 1050px) {
+  body main.employee-pay .ws-summary-grid { grid-template-columns: 1fr; gap: 10px; }
+  body main.employee-pay .ws-summary-card { padding: 14px 18px; min-height: 0; }
+  .employee-pay .ws-summary-top { min-height: 0; }
+  .employee-pay .ws-summary-icon { position: absolute; right: 16px; top: 14px; }
+  body main.employee-pay .ws-summary-value { margin: 0; font-size: 24px; }
+}
+
+.employee-pay .personal-history .lb-panel-heading,.employee-pay .pay-docs{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.employee-pay .personal-history a{color:#006e74;font-weight:600;text-decoration:none}
+.employee-pay .personal-history a:hover{text-decoration:underline}
+.employee-pay .personal-history .pay-ea{background:#00777c;color:white;padding:11px 16px;border-radius:9px}
+.employee-pay .pay-months{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.employee-pay .pay-months :is(th,td){padding:18px 24px;text-align:right;border-bottom:1px solid #d7e7ef}
+.employee-pay .pay-months th:first-child{text-align:left}
+.employee-pay .pay-months thead{background:#e7f2f7;color:#36556a}
+.employee-pay .pay-months tbody tr:hover{background:#e7f8f6}
+@media(max-width:960px){
+.employee-pay .pay-months :is(thead,tr,tbody,th,td){display:block}
+.employee-pay .pay-months thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.employee-pay .pay-months tr{padding:12px 18px;border-bottom:1px solid #d7e7ef}
+.employee-pay .pay-months :is(th,td){padding:5px 0;border:0}
+.employee-pay .pay-months td:before{float:left;color:#456179}
+.employee-pay .pay-months td:nth-child(2):before{content:"Gross (RM)"}
+.employee-pay .pay-months td:nth-child(3):before{content:"Deductions (RM)"}
+.employee-pay .pay-months td:nth-child(4):before{content:"Net pay (RM)"}
+.employee-pay .pay-months td:last-child{text-align:left}
+}
+
+.employee-pay .mg-heading{flex-wrap:wrap;gap:12px}
+#payPrivacy{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:164px;padding:11px 0;background:linear-gradient(110deg,#00898b,#006d79);border:1px solid transparent;border-radius:9px;color:#fff;line-height:1.4;font-family:inherit;font-size:14px;font-weight:600;cursor:pointer}
+#payPrivacy:hover{filter:brightness(.94)}
+.pay-masked #payPrivacy .slash,.pay-masked .pay-number>span{visibility:hidden}
+.pay-number{position:relative;white-space:nowrap}
+.pay-masked .pay-number::after{content:"\2022\2022\2022\2022";position:absolute;inset:0;text-align:center;letter-spacing:.08em}
+
+.employee-pay .personal-history .lb-panel-heading{border-bottom:0;padding-bottom:10px}
+.employee-pay .pay-years{display:flex;align-items:stretch;gap:26px;padding:0 28px;border-bottom:1px solid #d7e7ef;overflow-x:auto}
+.employee-pay .pay-years button{position:relative;flex:0 0 auto;padding:8px 8px 14px;border:0;border-radius:0;background:transparent;color:#526c80;font:600 14px 'Segoe UI',Arial,sans-serif;white-space:nowrap}
+.employee-pay .pay-years button[aria-pressed=true]{color:#00858d}
+.employee-pay .pay-years button[aria-pressed=true]::after{content:'';position:absolute;left:0;right:0;bottom:0;height:3px;border-radius:3px 3px 0 0;background:#00b8ad}
+.employee-pay .pay-years button:hover{color:#00858d;background:transparent}
+.employee-pay .pay-years button{cursor:pointer}
+@media(max-width:760px){
+.employee-pay .pay-years{gap:12px;padding:0 16px}
+.employee-pay .pay-years button{font-size:12px;padding:8px 6px 14px}
+}
+.employee-pay .pay-years button:focus-visible{outline:2px solid #00777c;outline-offset:-3px}
+.employee-pay .personal-history .pay-docs[hidden]{display:flex;visibility:hidden}
+.employee-pay .pay-months[hidden],.employee-pay .pay-months tr[hidden]{display:none}
+.employee-pay .pay-year-empty{margin:0;padding:56px 18px;color:#496981;text-align:center}

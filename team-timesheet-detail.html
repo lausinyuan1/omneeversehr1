@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en"><head><link rel="stylesheet" href="assets/company-switch.css"><script src="assets/company-switch.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Timesheets · Omnee</title><link rel="stylesheet" href="assets/clean-theme.css"><link rel="stylesheet" href="assets/bright-palette.css"><link rel="stylesheet" href="assets/dashboard-glass.css"><link rel="stylesheet" href="assets/management.css"><link rel="stylesheet" href="assets/workspace-consistency.css"><link rel="stylesheet" href="assets/workspace-layout.css"><link rel="stylesheet" href="assets/summary-cards.css"><link rel="stylesheet" href="assets/approval-filters.css"><link rel="stylesheet" href="assets/listing-filters.css"><link rel="stylesheet" href="assets/shared-controls.css">
+<link rel="stylesheet" href="assets/team-leave-review.css"><link rel="stylesheet" href="assets/timesheet-editor.css"><link rel="stylesheet" href="assets/timesheet-index.css"><link rel="stylesheet" href="assets/timesheet-calendar-spacing.css"><link rel="stylesheet" href="assets/timesheet-draft-structure.css"><link rel="stylesheet" href="assets/my-claims.css"><style>#timesheet-list>.lb-back{display:inline-block;margin-bottom:24px;color:#006f7d}#timesheet-list>.claims-reports-banner{margin-bottom:14px}</style><link rel="stylesheet" href="assets/view-more-link.css"><style>.sheet{margin-top:22px}.sheet header{display:flex;align-items:center;gap:20px;padding:26px 28px;background:linear-gradient(115deg,#f2fcfd,#beeeee)}.sheet h1{font-size:28px;margin:7px 0}.sheet header strong{margin-left:auto;background:white;padding:8px 15px;border-radius:24px}.sheet article,.notice{padding:20px 28px}.notice{margin:0;background:#edf6fd}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,14%);gap:24px}.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1px;background:#d8e6ef;border:1px solid #d8e6ef;border-radius:12px;overflow:hidden}.cal b{text-align:center;background:#eaf2f8;padding:16px 0;font-size:12px}.cal span{min-height:120px;background:white;padding:10px;font-size:12px}.cal span:empty{background:#eff5f9}.sheet aside{padding:20px;border:1px solid #d8e6ef;border-radius:12px;background:#f8fcff}.sheet h2{font-size:18px}.sheet h3{font-size:14px}.sheet aside strong{font-size:24px}@media(max-width:760px){.layout{grid-template-columns:1fr}.cal span{min-height:52px;padding:4px}}</style><style>.review-footer{padding:20px 28px;border-top:1px solid #d8e6ef}.review-buttons{display:flex;justify-content:flex-end;align-items:center;gap:8px}.review-buttons a,.review-buttons button{padding:10px 16px;border:1px solid #bed2df;border-radius:8px;background:white;color:#006e78;font:600 13px 'Segoe UI',sans-serif}.review-buttons #accept{background:#00858d;color:white}.review-buttons #reject{color:#a32c40}.review-footer textarea{display:block;box-sizing:border-box;width:100%;margin-top:6px;padding:10px;border:1px solid #bed2df;border-radius:8px}.review-footer p:empty{display:none}</style><link rel="stylesheet" href="assets/timesheet-record-banner.css">
+<style>
+.sheet {border-radius:20px}
+body main.ws-page .sheet .ws-content-width {width:100%;max-width:none;margin:0;padding:0}
+body main.ws-page .sheet .ws-content-width header._root_ave2s_1 {border:0;border-bottom:1px solid #cce5e8;border-radius:0;box-shadow:none}
+.sheet .timesheet-banner-label {display:block;margin-bottom:6px;color:#32717c;font:600 12px/1.4 'Segoe UI',sans-serif}
+.sheet header h1 {margin:0}
+.sheet header #badge {white-space:nowrap;font-weight:600}
+.sheet .notice {color:#1660a7;font-weight:600;border-bottom:1px solid #d7e5ee}
+</style><style>
+.review-footer .review-comments { padding-bottom:24px; border-bottom:1px solid #d7e5ee }
+.review-footer h2 { margin:8px 0 18px; font-size:20px; font-weight:600 }
+.review-footer .review-row { margin-top:20px }
+.review-comments label { font-size:13px; font-weight:600 }
+.review-comments textarea { padding:12px; font:14px/1.5 'Segoe UI',sans-serif; resize:vertical }
+.review-row { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px }
+.review-row small { color:#526c80; font-size:12px }
+.review-buttons { margin-left:auto; flex-wrap:wrap }
+.review-buttons #reject { background:#fff7f7; border-color:#efb2bb }
+</style><script>/* Page-level return navigation. Local dialogs, wizards and list views keep their own controls. */
+(() => {
+ const nav=window.navigation;
+ const page=url=>url.split('#')[0];
+ const here=page(location.href);
+ const local=url=>{
+   if(!url)return false;
+   const u=new URL(url,location.href);
+   return u.protocol===location.protocol && u.origin===location.origin &&
+    (new URL('.',u).href===new URL('.',location.href).href || u.href.split('/').pop()==='Omnee-HR-Settings.html');
+ };
+ // Older browsers may not expose individual history entries.
+ const stateKey='omneeReturn', pending='omneeLastPage';
+ let fallback=history.state?.[stateKey];
+ if(!nav?.currentEntry){
+   try{
+     const last=omneeWorkspace.session.getItem(pending);
+     omneeWorkspace.session.removeItem(pending);
+     if(!fallback && performance.getEntriesByType('navigation')[0]?.type==='navigate' && history.length>1){
+       const url=last||document.referrer;
+       if(local(url)&&page(url)!==here)fallback={url,depth:1};
+     }
+     addEventListener('pagehide',()=>omneeWorkspace.session.setItem(pending,location.href));
+   }catch{}
+   function remember(){
+     if(fallback)history.replaceState({...history.state,[stateKey]:fallback},'');
+   }
+   remember();
+   addEventListener('hashchange',()=>{
+     fallback=history.state?.[stateKey]||(fallback&&{url:fallback.url,depth:fallback.depth+1});
+     remember();
+   });
+ }
+ function previous(){
+   if(!nav?.currentEntry)return fallback;
+   const entries=nav.entries();
+   for(let i=nav.currentEntry.index-1;i>=0;i--){
+     const url=entries[i].url;
+     if(!local(url))break;
+     if(page(url)!==here)return {url,depth:nav.currentEntry.index-i};
+   }
+ }
+ function isReturn(a){
+   if(!a||a.id==='return-timesheets'||a.hasAttribute('download')||a.closest('dialog,[role=dialog]'))return false;
+   const text=(a.getAttribute('aria-label')||a.textContent).trim();
+   return /^(?:←\s*)?Back to\s|^←\s*(?:More settings|Back)$|^Back$/i.test(text);
+ }
+ function update(){
+   const target=previous();
+   if(!target)return;
+   const file=new URL(target.url).pathname.split('/').pop();
+   const name=({'Omnee-HR-Settings.html':'settings','organization--settings.html':'settings','organization--settings--more.html':'more settings','organization--timesheets.html':'timesheets','organization--timesheet-settings.html':'timesheet settings','organization--claims.html':'claims','home.html':'dashboard'})[file];
+   for(const a of document.querySelectorAll('a[href]')){
+     if(!isReturn(a))continue;
+     if(page(a.href)!==page(target.url)||a.getAttribute('href')==='#'){
+       const label=name?'Back to '+name:'Back';
+       const node=a.querySelector('p,.mantine-Button-label')||a;
+       node.textContent=(a.textContent.trim().startsWith('←')?'← ':'')+label;
+       a.setAttribute('aria-label',label);
+     }
+     a.href=target.url;
+   }
+ }
+ addEventListener('pageshow',update);
+ addEventListener('click',event=>{
+   if(event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.altKey||event.shiftKey)return;
+   const a=event.target.closest?.('a[href]');
+   if(!isReturn(a)||a.target&&a.target!=='_self')return;
+   const target=previous();
+   if(!target)return;
+   event.preventDefault();
+   event.stopImmediatePropagation();
+   history.go(-target.depth);
+ },true);
+})();
+</script></head><body class="employees-view" data-management="timesheets"><aside class="clean-sidebar" id="clean-navigation" aria-label="Main navigation">
+ <a class="clean-brand" href="home.html"><span class="brand-mark">o<span></span></span><span>omnee<span class="brand-dot">.</span></span></a>
+ <div class="workspace-label">YOUR WORKSPACE</div><div class="company-name">Advisor Consulting<span>People &amp; workplace</span></div>
+ <nav><a class="clean-nav-link " href="home.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"></rect><rect x="14" y="3" width="7" height="7" rx="2"></rect><rect x="3" y="14" width="7" height="7" rx="2"></rect><rect x="14" y="14" width="7" height="7" rx="2"></rect></svg><span>Dashboard</span></a><a class="clean-nav-link " href="my-actions.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><path d="m8 12 3 3 5-6"></path></svg><span>My approvals</span><span class="nav-count">95</span></a><a class="clean-nav-link " href="organization--employees.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg><span>Employees</span></a><a class="clean-nav-link " href="organization--leave-applications--schedule.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"></rect><path d="M16 3v4M8 3v4M3 11h18m-13 5h2m4 0h2"></path></svg><span>Leave management</span></a><a class="clean-nav-link " href="organization--claims.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"></path><path d="M14 2v6h6M8 13h8m-8 4h5"></path></svg><span>Claims</span></a><a class="clean-nav-link is-active" href="organization--timesheets.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><span>Timesheets</span></a><a class="clean-nav-link " href="organization--pay-runs.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="3"></rect><path d="M3 8V5a2 2 0 0 1 2-2h12m4 7h-6v5h6m-4-2.5h.01"></path></svg><span>Payroll</span></a><a class="clean-nav-link " href="organization--projects.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h5l3 4h6a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"></path></svg><span>Projects</span></a></nav><div class="nav-bottom"><a class="clean-nav-link" href="organization--settings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="m9 3-1 3-3 1-2 5 2 5 3 1 1 3h6l1-3 3-1 2-5-2-5-3-1-1-3Z"></path></svg><span>Settings</span></a></div>
+ <a class="sidebar-profile" href="me.html"><span class="avatar">WL</span><span><strong>Wan Chyn Lee</strong><small>Administrator</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"></path></svg></a></aside>
+ <header class="clean-topbar"><div class="topbar-left"><button class="icon-button mobile-menu" aria-label="Toggle navigation" aria-controls="clean-navigation" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></button><span>Workspace <span class="breadcrumb-slash">/</span> <b>Timesheets</b></span></div><div class="topbar-right"><div class="global-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg><input id="page-search" type="search" placeholder="Search your workspace…" aria-label="Search pages" autocomplete="off"><div id="search-results" hidden></div></div><a class="top-avatar" href="me.html" aria-label="Open your profile">WL</a></div></header><main class="mg-page ws-page"><a href="organization--timesheets--team.html">&larr; Back to team timesheets</a><section class="sheet mg-panel"><div class="ws-content-width"><header class="_root_ave2s_1"><div class="mantine-Group-root"><div class="_identity_ave2s_5"><span class="timesheet-banner-label">Timesheet</span><h1 class="ws-page-title">November 2026 timesheet</h1><p id="employee"></p></div><div class="_actions_ave2s_16"><strong class="mantine-Badge-root" id="badge"></strong></div></div></header></div><p class="notice" id="notice"></p><article><h2>Monthly allocation</h2><p>Daily allocations are unavailable for this record.</p><div class="layout"><div class="cal"><b>Mon</b><b>Tue</b><b>Wed</b><b>Thu</b><b>Fri</b><b>Sat</b><b>Sun</b><span></span><span></span><span></span><span></span><span></span><span></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span></span><span></span><span></span><span></span><span></span><span></span></div><aside><h2>Month summary</h2><strong id="hours"></strong><h3>Projects</h3><p id="projects"></p><h3>Approval status</h3><p id="status"></p></aside></div></article><footer class="review-footer">
+  <section class="review-comments"><h2>Comments</h2><label for="reason">Add a comment</label><textarea id="reason" rows="3" placeholder="Write a comment about this timesheet..." aria-describedby="decision-message"></textarea></section>
+  
+  <p id="decision-message" role="status"></p>
+  <div class="review-row"><small>Saved preview · Decisions are not sent to the live system.</small><div class="review-buttons"><a id="cancel" href="organization--timesheets--team.html">Cancel</a><button id="reject" type="button">Reject</button><button id="accept" type="button">Approve</button></div></div>
+</footer></section></main><script>
+const employee = new URLSearchParams(location.search).get('employee');
+const records = new Map([['Jane (Employee)', ['Nomad · Cipher', '144', 'Pending review']], ['Kok Jun Sern', ['OMN 001', '168', 'Approved']]]);
+if (records.has(employee)) {
+  const [projects, hours, initialStatus] = records.get(employee);
+  let status = initialStatus;
+  try { status = JSON.parse(omneeWorkspace.session.getItem('omnee-team-timesheet-decisions-v1') || '{}')[employee + '|' + projects]?.status || initialStatus; } catch {}
+  const get = id => document.getElementById(id);
+  const storageKey = 'omnee-team-timesheet-decisions-v1';
+  const recordKey = employee + '|' + projects;
+  const destination = new URLSearchParams(location.search).get('from') === 'overview'
+    ? 'organization--timesheets.html#team-timesheets' : 'organization--timesheets--team.html';
+  get('cancel').href = destination;
+  document.querySelector('main > a').href = destination;
+  const read = () => JSON.parse(omneeWorkspace.session.getItem(storageKey) || '{}');
+  try {
+    const saved = read()[recordKey];
+    get('reason').value = saved?.comment || saved?.reason || '';
+  } catch {}
+  function decide(next, reason = '') {
+    try {
+      const decisions = read();
+      decisions[recordKey] = {status:next, reason, comment:get('reason').value.trim()};
+      omneeWorkspace.session.setItem(storageKey, JSON.stringify(decisions));
+      location.replace(destination);
+    } catch { get('decision-message').textContent = 'The decision could not be saved. Please try again.'; }
+  }
+  get('accept').onclick = () => decide('Approved');
+  get('reject').onclick = () => {
+    const reason = get('reason').value.trim();
+    if (!reason) {
+      get('decision-message').textContent = 'Enter a reason for rejection.';
+      get('reason').focus();
+      return;
+    }
+    decide('Rejected', reason);
+  };
+  const fields = {employee:employee+' · '+hours+' hours', hours:hours+' h', projects, status, badge:status, notice:status==='Pending review'?'Waiting for project approval':'Timesheet '+status.toLowerCase()};
+  for (const [id,value] of Object.entries(fields)) document.getElementById(id).textContent=value;
+} else document.querySelector('.sheet').textContent='Timesheet unavailable.';
+</script></body></html>

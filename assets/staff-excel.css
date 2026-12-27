@@ -1,0 +1,9 @@
+body .exportGroup{display:inline-flex;align-items:center;justify-content:flex-end;gap:12px;margin-left:auto;flex-wrap:wrap}
+body .exportGroup button.staffExport{display:inline-block;background:none;border:0;box-shadow:none;color:#00747b;padding:6px 0;font:600 13px/1.5 'Segoe UI',Arial,sans-serif;cursor:pointer;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+body .exportGroup button.staffExport:hover{color:#004f55;background:none}
+body .exportGroup button.staffExport:disabled{opacity:.55;cursor:default}
+:is(.mg-panel-heading,.lb-panel-heading,.ap-inbox-heading,#allowances h2):has(>.exportGroup){display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.staffForm .exportGroup{float:right}
+.staffForm .staffFields{clear:both}
+
+.roster-footer:has(.exportGroup){display:flex;align-items:center;gap:10px;flex-wrap:wrap}

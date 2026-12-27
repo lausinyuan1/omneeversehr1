@@ -1,8 +1,8 @@
 (()=>{
  const prefix='omnee-leave-review:';
- const read=key=>{try{return JSON.parse(sessionStorage.getItem(prefix+key)||'null')}catch{return null}};
- function undo(key){if(!read(key))return null;sessionStorage.removeItem(prefix+key);return {status:'Submitted',comment:''};}
- function accept(key){if(read(key))return null;const result={status:'Accepted',comment:''};sessionStorage.setItem(prefix+key,JSON.stringify(result));return result;}
+ const read=key=>{try{return JSON.parse(omneeWorkspace.session.getItem(prefix+key)||'null')}catch{return null}};
+ function undo(key){if(!read(key))return null;omneeWorkspace.session.removeItem(prefix+key);return {status:'Submitted',comment:''};}
+ function accept(key){if(read(key))return null;const result={status:'Accepted',comment:''};omneeWorkspace.session.setItem(prefix+key,JSON.stringify(result));return result;}
  function confirmUndo(key,onChange){
   const saved=read(key);if(!saved)return;
   const dialog=document.createElement('dialog');dialog.className='leave-review-dialog leave-undo-dialog';dialog.setAttribute('aria-labelledby','leave-undo-title');
@@ -35,12 +35,12 @@
      location.assign('organization--leave-applications--all.html?scope=team#leave-all-panel');
      return;
     }
-    try{sessionStorage.setItem('leave-return-to-team-list','1');}catch{}
+    try{omneeWorkspace.session.setItem('leave-return-to-team-list','1');}catch{}
     location.assign('organization--leave-applications--team-schedule.html?view=list#team-leave-schedule');
    };
    actions.append(cancel);
   }
-  for(const [text,value] of [['Reject','Rejected'],['Accept','Accepted']]){const b=document.createElement('button');b.type='button';b.textContent=text;b.className=value==='Accepted'?'leave-accept':'leave-reject';b.disabled=!!saved;b.onclick=()=>{if(value==='Rejected'&&!input.value.trim()){status.textContent='Please add a comment explaining the rejection.';input.focus();return;}const result={status:value,comment:input.value.trim()};try{sessionStorage.setItem(prefix+key,JSON.stringify(result));}catch{status.textContent='Unable to save this decision. Please try again.';return;}mount(host,key,onChange);onChange?.(result);};actions.append(b);}
+  for(const [text,value] of [['Reject','Rejected'],['Accept','Accepted']]){const b=document.createElement('button');b.type='button';b.textContent=text;b.className=value==='Accepted'?'leave-accept':'leave-reject';b.disabled=!!saved;b.onclick=()=>{if(value==='Rejected'&&!input.value.trim()){status.textContent='Please add a comment explaining the rejection.';input.focus();return;}const result={status:value,comment:input.value.trim()};try{omneeWorkspace.session.setItem(prefix+key,JSON.stringify(result));}catch{status.textContent='Unable to save this decision. Please try again.';return;}mount(host,key,onChange);onChange?.(result);};actions.append(b);}
   if(saved){const cancel=actions.querySelector('.leave-cancel');actions.replaceChildren();if(cancel)actions.append(cancel);const button=document.createElement('button');button.type='button';button.textContent='Undo decision';button.onclick=()=>confirmUndo(key,result=>{mount(host,key,onChange);onChange?.(result);});actions.append(button);}
   host.append(label,input,status,actions);
  }
@@ -64,10 +64,10 @@
   const link=event.target.closest('a[href]');if(!link||event.defaultPrevented||event.ctrlKey||event.metaKey||event.shiftKey||link.target==='_blank')return;
   const target=new URL(link.href,location.href);
   if(!/organization--leave-applications--type--[^/]+\.html$/.test(target.pathname))return;
-  try{sessionStorage.setItem('leave-review-return:'+target.pathname,JSON.stringify({url:location.href,historyLength:history.length}));}catch{}
+  try{omneeWorkspace.session.setItem('leave-review-return:'+target.pathname,JSON.stringify({url:location.href,historyLength:history.length}));}catch{}
  });
  function returnDestination(){
-  try{const saved=JSON.parse(sessionStorage.getItem('leave-review-return:'+location.pathname)||'null');if(saved){const url=new URL(saved.url);const here=new URL(location.href);if(url.protocol===here.protocol&&url.host===here.host&&url.pathname.substring(0,url.pathname.lastIndexOf('/'))===here.pathname.substring(0,here.pathname.lastIndexOf('/'))&&url.pathname!==here.pathname)return saved;}}catch{}
+  try{const saved=JSON.parse(omneeWorkspace.session.getItem('leave-review-return:'+location.pathname)||'null');if(saved){const url=new URL(saved.url);const here=new URL(location.href);if(url.protocol===here.protocol&&url.host===here.host&&url.pathname.substring(0,url.pathname.lastIndexOf('/'))===here.pathname.substring(0,here.pathname.lastIndexOf('/'))&&url.pathname!==here.pathname)return saved;}}catch{}
   if(document.referrer){try{const url=new URL(document.referrer),here=new URL(location.href);if(url.origin===here.origin&&url.pathname!==here.pathname&&/\.html$/.test(url.pathname))return {url:url.href,historyLength:history.length-1};}catch{}}
   return null;
  }
@@ -78,7 +78,7 @@
   ownBack.href=params.get('return')==='all'
    ? 'organization--leave-applications--all.html?scope=personal#leave-all-panel'
    : view==='list'||view==='calendar'?'organization--leave-applications--schedule.html?view='+view+'#personal-leave-schedule':source?.url||'organization--leave-applications--schedule.html?view=list#personal-leave-schedule';
-  ownBack.addEventListener('click',()=>{if(ownBack.href.includes('organization--leave-applications--schedule.html'))try{sessionStorage.setItem('leave-return-to-list','1');}catch{}});
+  ownBack.addEventListener('click',()=>{if(ownBack.href.includes('organization--leave-applications--schedule.html'))try{omneeWorkspace.session.setItem('leave-return-to-list','1');}catch{}});
  }
- const key=document.body.dataset.teamLeaveKey;if(key){const main=document.querySelector('main'),back=main.querySelector('.sub-context a');if(back){const source=returnDestination();back.href=source?.url||('organization--leave-applications--team-schedule.html?view='+(new URLSearchParams(location.search).get('view')==='list'?'list':'calendar')+'#team-leave-schedule');back.textContent=source?(source.url.includes('review-requests')?'← Back to review requests':source.url.includes('my-actions')?'← Back to my approvals':source.url.includes('team-schedule')?'← Back to my team leave':'← Back'):'← Back to my team leave';back.addEventListener('click',()=>{if(back.href.includes('organization--leave-applications--team-schedule.html'))try{sessionStorage.setItem('leave-return-to-team-list','1');}catch{}});if(source)back.addEventListener('click',event=>{if(event.ctrlKey||event.metaKey||event.shiftKey)return;if(history.length===source.historyLength+1){event.preventDefault();history.back();}});}const host=document.createElement('section');(main.querySelector('.leave-detail-layout')||main).append(host);mount(host,key,result=>{if(!result||!['Accepted','Rejected'].includes(result.status))return;if(new URLSearchParams(location.search).get('return')==='all'){location.assign('organization--leave-applications--all.html?scope=team#leave-all-panel');return;}try{sessionStorage.setItem('leave-return-to-team-list','1');}catch{}location.assign('organization--leave-applications--team-schedule.html?view=list#team-leave-schedule');});}
+ const key=document.body.dataset.teamLeaveKey;if(key){const main=document.querySelector('main'),back=main.querySelector('.sub-context a');if(back){const source=returnDestination();back.href=source?.url||('organization--leave-applications--team-schedule.html?view='+(new URLSearchParams(location.search).get('view')==='list'?'list':'calendar')+'#team-leave-schedule');back.textContent=source?(source.url.includes('review-requests')?'← Back to review requests':source.url.includes('my-actions')?'← Back to my approvals':source.url.includes('team-schedule')?'← Back to my team leave':'← Back'):'← Back to my team leave';back.addEventListener('click',()=>{if(back.href.includes('organization--leave-applications--team-schedule.html'))try{omneeWorkspace.session.setItem('leave-return-to-team-list','1');}catch{}});if(source)back.addEventListener('click',event=>{if(event.ctrlKey||event.metaKey||event.shiftKey)return;if(history.length===source.historyLength+1){event.preventDefault();history.back();}});}const host=document.createElement('section');(main.querySelector('.leave-detail-layout')||main).append(host);mount(host,key,result=>{if(!result||!['Accepted','Rejected'].includes(result.status))return;if(new URLSearchParams(location.search).get('return')==='all'){location.assign('organization--leave-applications--all.html?scope=team#leave-all-panel');return;}try{omneeWorkspace.session.setItem('leave-return-to-team-list','1');}catch{}location.assign('organization--leave-applications--team-schedule.html?view=list#team-leave-schedule');});}
 })();

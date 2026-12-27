@@ -42,6 +42,15 @@
     table.append(head, body);
     host.replaceChildren(table);
     const footer = create('div', 'record-index-footer');
+    const count = create('span', 'record-index-count-text');
+    footer.append(count);
+    const more = panel.querySelector('.mc-view-more a');
+    if (more) {
+      const wrapper = more.parentElement;
+      footer.append(more);
+      wrapper.remove();
+      footer.classList.add('record-index-footer-with-link');
+    }
     host.after(footer);
     panel.classList.add('record-index-panel');
     input.placeholder = 'Search report name or claim count…';
@@ -52,6 +61,7 @@
         (group === 'all' || report.groups.includes(group)) &&
         `${report.title} ${report.count} ${report.total}`.toLowerCase().includes(q)
       );
+      window.staffExcel?.update(panel.querySelector('.lb-panel-heading'),'Claim reports',['Report','Claims','Report total'],matching.map(r=>[r.title,r.count,r.total]));
       const visible = matching.slice(0, previewLimit);
       for (const button of tabs.children) {
         const value = button.dataset.group;
@@ -83,7 +93,7 @@
         body.append(row);
       }
       document.getElementById('mc-empty').hidden = matching.length > 0;
-      footer.textContent = visible.length ? `Showing 1–${visible.length} of ${matching.length} matching reports` : 'Showing 0 reports';
+      count.textContent = visible.length ? `Showing 1–${visible.length} of ${matching.length} matching reports` : 'Showing 0 reports';
     };
     input.addEventListener('input', render);
     for (const button of tabs.children) button.addEventListener('click', () => { group = button.dataset.group; render(); });

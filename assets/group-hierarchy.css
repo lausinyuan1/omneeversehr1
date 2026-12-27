@@ -1,0 +1,94 @@
+#groupsPanel [hidden]{display:none!important}
+#groupViews{display:flex;gap:22px;padding:0 24px;border-bottom:1px solid #d3e5ef}
+#groupViews button{font:600 14px "Segoe UI",sans-serif;background:none;border:0;border-bottom:3px solid transparent;color:#45627a;padding:16px 4px}
+#groupViews [aria-pressed=true]{color:#00777c;border-color:#00b8aa}
+#groupsPanel button,:is(#reporting,#departmentDialog) button{cursor:pointer}
+
+#positionCount{background:#e6f2f7;padding:6px 10px;border-radius:8px;font-size:12px;color:#47647b}
+#orgTree{padding:12px 24px 32px;overflow:auto;text-align:center;--line:#8fc6ce}
+#orgTree h3{display:inline-block;margin:0;padding:14px 24px;background:#00767d;border-radius:12px;color:white;font:600 16px "Segoe UI",sans-serif}
+#orgTree ul{display:flex;justify-content:center;width:max-content;min-width:100%;list-style:none;padding:22px 0 0;margin:0;position:relative}
+#orgTree li{position:relative;padding:22px 12px 0}
+#orgTree ul:before,#orgTree li:before,#orgTree li:after{content:"";position:absolute;top:0;height:22px;left:50%;border-left:1px solid var(--line)}
+#orgTree li:before,#orgTree li:after{width:50%;border-top:1px solid var(--line)}
+#orgTree li:after{left:0;border-left:none}
+#orgTree li:first-child:after{display:none}
+#orgTree li:last-child:before{border-top:none}
+#orgTree .positionCard{width:260px;padding:17px;border:1px solid #b9d8e7;background:white;border-radius:13px;color:#18344f;box-shadow:0 4px 12px #20547c09;overflow-wrap:anywhere}
+#orgTree .positionCard:hover,#orgTree .positionCard:focus-visible{border-color:#009891;background:#f2fffd}
+#orgTree .jobName,#orgTree span,#orgTree small{display:block}
+#orgTree .jobName{font-size:16px}
+#orgTree span{margin-top:10px;font-size:14px}
+#orgTree small{margin-top:4px;color:#516d84;font-size:13px}
+#orgTree em{display:inline-block;margin-top:14px;font:500 12px "Segoe UI",sans-serif;background:#e4f6f4;color:#00696d;border-radius:6px;padding:6px 9px}
+.chartNote{margin:0;padding:18px 24px;border-top:1px solid #d3e5ef;color:#516d84;font-size:12px}
+:is(#reporting,#departmentDialog){margin:auto;width:min(440px,93vw);padding:24px;border:1px solid white;border-radius:16px;background:#f6fbff;color:#18344f;font:14px "Segoe UI",sans-serif}
+:is(#reporting,#departmentDialog)::backdrop{background:#15354d66;backdrop-filter:blur(3px)}
+:is(#reporting,#departmentDialog) h2{margin:0;font-size:20px}
+:is(#reporting,#departmentDialog) label{display:grid;gap:7px;font-weight:600}
+:is(#reporting,#departmentDialog) footer{display:flex;justify-content:flex-end;gap:10px;margin-top:20px}
+#cancelLine,#cancelDepartment{background:white;border:1px solid #acd9dc;color:#006970;border-radius:8px;padding:9px 12px}
+#lineError,#departmentError{color:#9b2342}
+@media(max-width:760px){
+ #groupViews{gap:10px;padding:0 12px}
+ #groupViews button{font-size:13px}
+ #orgTree{padding:8px 16px 24px;text-align:left}
+ #orgTree ul{display:block;width:auto;min-width:0;padding:0 0 0 15px;margin-left:6px;border-left:1px solid var(--line)}
+ #orgTree li{padding:14px 0 0}
+ #orgTree ul:before,#orgTree li:after{display:none}
+ #orgTree li:before,#orgTree li:last-child:before{top:38px;left:-15px;width:15px;height:0;border-top:1px solid var(--line)}
+ #orgTree .positionCard{width:100%;text-align:left}
+}
+@media(min-width:761px){#orgTree{display:grid;grid-template-columns:minmax(max-content,1fr)}#orgTree h3{justify-self:center}}
+
+:is(#reporting,#departmentDialog) [hidden]{display:none!important}
+#groupViews{align-items:center;flex-wrap:wrap;row-gap:0}
+
+#orgTree .positionCard{margin:auto;box-sizing:border-box}
+#orgTree button{padding:0;border:none;color:inherit;background:none;text-align:inherit;font-family:inherit;max-width:100%;overflow-wrap:anywhere}
+#orgTree .jobName{font-weight:600;width:100%}
+#orgTree .departmentLink{color:#006f79;font-size:13px;margin-top:6px;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#95cace}
+#orgTree .positionCard em{display:table;margin:14px auto 0}
+:is(#reporting,#departmentDialog) label{margin:12px 0}
+#newJobTitle,#departmentDialog input{font:inherit;padding:10px;border-radius:8px;border:1px solid #bad2e3;background:white;width:100%;box-sizing:border-box}
+@media(max-width:760px){
+ 
+ #orgTree .positionCard em{margin-left:0}
+}
+
+#groupViews{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap}
+
+.positionScroll{overflow:auto}
+#positionRows td{overflow-wrap:anywhere}
+#positionRows td:first-child{font-weight:600}
+#positionRows button{white-space:nowrap}
+@media(max-width:760px){
+ #groupViews{gap:6px}
+ #groupViews button{white-space:normal;padding:12px 2px;align-self:stretch}
+ #employeePositions table,#positionRows{display:block;min-width:0}
+ #employeePositions thead{display:none}
+ #positionRows tr{display:grid;gap:10px;padding:16px;border-top:1px solid #d3e5ef}
+ #positionRows tr td{display:block;padding:0;text-align:left;border:none}
+ #positionRows td[data-label]:before{content:attr(data-label);display:block;color:#48677c;font-size:12px;font-weight:400}
+}
+#chartMenu{display:flex;gap:22px;padding:0 24px;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#b2d5de transparent;border-bottom:1px solid #d3e5ef}
+#chartMenu button{flex:none;padding:14px 4px 12px;border:0;border-bottom:3px solid transparent;background:none;color:#49667e;font:500 13px/18px "Segoe UI",sans-serif}
+#chartMenu button:hover,#chartMenu button[aria-pressed=true]{color:#006f78}
+#chartMenu button[aria-pressed=true]{border-bottom-color:#00b8aa}
+#chartMenu button:focus-visible{outline:2px solid #00777c;outline-offset:-3px}
+@media(max-width:760px){#chartMenu{gap:16px;padding-inline:12px}}
+
+#orgTree .hasDepartment{cursor:pointer;user-select:none}
+#orgTree .editLine{margin-top:12px;color:#006f79;font-size:13px;font-weight:600;cursor:pointer}
+#orgTree .editLine:hover{text-decoration:underline}
+
+@media(max-width:520px){#groupViews{display:grid;grid-template-columns:repeat(2,1fr);row-gap:0}}
+
+ .departmentActions{display:flex;align-items:center;gap:10px;margin-left:auto;flex-shrink:0}
+body .mc-page .claims-reports-banner .departmentActions .lb-primary{cursor:pointer;margin:0;white-space:nowrap;width:auto;grid-column:auto}
+@media(max-width:800px){
+ body .mc-page .claims-reports-banner:has(.departmentActions){flex-wrap:wrap}
+ .departmentActions{grid-column:1/-1;width:100%;justify-content:flex-end;gap:8px}
+ body .mc-page .claims-reports-banner .departmentActions .lb-primary{padding-inline:8px;font-size:12px;min-width:0}
+}
+@media(max-width:360px){.departmentActions{flex-wrap:wrap}}

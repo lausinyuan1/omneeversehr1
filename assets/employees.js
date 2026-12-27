@@ -1,5 +1,8 @@
 (() => {
- const records=[{name:'Lee Wan Chyn (HR)',email:'person01@example.com',id:'900101-14-0001',phone:'60 123456789',department:'Human Resource',position:'Business Analyst',gender:'Female',type:'Full Time',status:'Onboarded',joined:'01/09/2026',initials:'LC'},{name:'WCL (HR for FB)',email:'person02@example.com',id:'900101-14-0002',phone:'60 123456789',department:'Software Development',position:'Lead Software Engineer / Tech Lead',gender:'Female',type:'Full Time',status:'Onboarded',joined:'01/11/2019',initials:'WC'}];
+ let records=staffDirectory.read();
+ function refreshPositions(){records=staffDirectory.read();render()}
+ window.addEventListener("pageshow",refreshPositions);
+ window.addEventListener("storage",refreshPositions);
  const $=s=>document.querySelector(s);let ascending=true,lastTrigger;
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  function filtered(){const q=$('#employee-search').value.toLowerCase().trim(),dept=$('#employee-department').value,status=$('#employee-status').value;return records.filter(r=>(dept==='all'||r.department===dept)&&(status==='all'||r.status===status)&&[r.name,r.email,r.position,r.department].some(v=>v.toLowerCase().includes(q))).sort((a,b)=>(ascending?1:-1)*a.name.localeCompare(b.name));}

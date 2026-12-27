@@ -52,3 +52,18 @@ body .ws-calendar-footer button{padding:5px 8px;color:#356277}
 body .ws-calendar-months{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
 body .ws-calendar-months button{height:36px;border:1px solid #e1ebf0}
 body .ws-calendar input.ws-calendar-year{width:90px;height:32px;min-height:32px;margin:0 auto 12px;display:block;padding:4px 8px;border:1px solid #bed3df;border-radius:7px;background:#fff;color:#284459;font:600 14px/20px 'Segoe UI',sans-serif}
+
+/* Uniform list rows. Keep date pickers, headings and status badges independent. */
+:root{--list-surface:#f8fcff;--list-selection:#d2efed}
+body :is(table:not(.mantine-Month-month,[role="grid"]) > tbody > tr,.mc-report-row,.mc-item){
+ --row-surface:var(--list-surface);
+ background-color:var(--row-surface)!important;
+}
+body :is(table:not(.mantine-Month-month,[role="grid"]) > tbody > tr,.mc-report-row,.mc-item):is([aria-selected="true"],[data-selected]:not([data-selected="false"]),.selected,.is-selected,:has(input:is([type="checkbox"],[type="radio"]):checked,[role="checkbox"][aria-checked="true"])){
+ --row-surface:var(--list-selection);
+}
+body table:not(.mantine-Month-month,[role="grid"]) > tbody > tr > :is(td,th){
+ background-color:var(--row-surface)!important;
+}
+
+body #changeLog #logRows .logGrid{background-color:var(--list-surface)}

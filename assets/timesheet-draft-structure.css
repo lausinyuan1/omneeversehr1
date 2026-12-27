@@ -1,0 +1,112 @@
+/* Use the submitted timesheet's page structure for editable drafts. */
+body main.timesheet-editor .ts-heading{
+  box-sizing:border-box;
+  display:grid;
+  grid-template-columns:54px minmax(0,1fr) auto;
+  grid-template-rows:auto auto auto;
+  column-gap:20px;
+  align-items:center;
+  margin:0;
+  padding:26px 28px;
+  border:1px solid #fff;
+  border-bottom:1px solid #cce5e8;
+  border-radius:20px 20px 0 0;
+  background:linear-gradient(164deg,#f3fcfd 0%,#def7f5 58%,#b6eceb 100%);
+  box-shadow:0 10px 25px #235f7510;
+}
+body main.timesheet-editor .ts-hero-icon{
+  box-sizing:border-box;
+  grid-column:1;
+  grid-row:1/4;
+  display:grid;
+  place-items:center;
+  width:54px;
+  height:54px;
+  border-radius:19px;
+  background:linear-gradient(145deg,#20c9c2,#009996);
+  color:#fff;
+  box-shadow:0 12px 22px #00999522;
+}
+body main.timesheet-editor .ts-hero-icon svg{width:31px;height:31px}
+body main.timesheet-editor .ts-heading>.ts-eyebrow{grid-column:2;grid-row:1;margin:0 0 4px!important;color:#32717c!important;font-size:12px!important;letter-spacing:0!important;line-height:1.4!important}
+body main.timesheet-editor .ts-heading>#ts-title{grid-column:2;grid-row:2;margin:0;color:#112f4a;font-size:28px;line-height:1.25}
+body main.timesheet-editor .ts-heading>p:not(.ts-eyebrow){grid-column:2;grid-row:3;margin:7px 0 0;color:#436985;font-size:13px;line-height:1.5}
+body main.timesheet-editor .ts-heading>#ts-state{grid-column:3;grid-row:1/4;align-self:center;margin:0;border-radius:22px;padding:8px 16px;background:#fff;color:#006d78}
+body main.timesheet-editor .ts-heading>#ts-state[hidden]{display:none!important}
+body main.timesheet-editor:has(#ts-workspace[hidden]) .ts-heading{margin-bottom:24px;border-radius:20px}
+body main.timesheet-editor #ts-workspace{
+  box-sizing:border-box;
+  border:1px solid #fff;
+  border-top:0;
+  border-radius:0 0 20px 20px;
+  background:#f6fbff;
+  box-shadow:0 10px 25px #235f7510;
+  overflow:hidden;
+}
+body main.timesheet-editor #ts-workspace[hidden]{display:none!important}
+body main.timesheet-editor #ts-workspace>.ts-notice{
+  box-sizing:border-box;
+  margin:0;
+  padding:20px 28px;
+  border:0;
+  border-bottom:1px solid #d7e5ee;
+  border-radius:0;
+  background:#edf6fd;
+}
+body main.timesheet-editor #ts-workspace .ts-layout{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 310px;
+  column-gap:20px;
+  row-gap:0;
+  align-items:start;
+  padding:0 28px 28px;
+}
+body main.timesheet-editor #ts-workspace .ts-layout>div:first-child,
+body main.timesheet-editor #ts-workspace .ts-layout>div:first-child>section:first-child{display:contents}
+body main.timesheet-editor #ts-workspace .ts-calendar-heading{
+  grid-column:1/-1;
+  grid-row:1;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:16px;
+  margin:0;
+  padding:20px 0;
+}
+body main.timesheet-editor #ts-workspace .ts-calendar-heading h2{margin:0;font-size:18px}
+body main.timesheet-editor #ts-workspace .ts-calendar-scroll{grid-column:1;grid-row:2;min-width:0}
+body main.timesheet-editor #ts-workspace .ts-summary{
+  grid-column:2;
+  grid-row:2;
+  box-sizing:border-box;
+  position:static;
+  align-self:stretch;
+  margin:0;
+  padding:24px;
+  border:1px solid #d7e5ee;
+  border-radius:12px;
+  background:#f8fcff;
+  box-shadow:none;
+}
+body main.timesheet-editor #ts-workspace #ts-calendar-note{grid-column:1;grid-row:3;margin:12px 0 0}
+body main.timesheet-editor #ts-workspace>.ts-card,
+body main.timesheet-editor #ts-workspace>.ts-danger{margin:0;padding:24px 28px;border:0;border-top:1px solid #d7e5ee;border-radius:0;background:transparent;box-shadow:none}
+body main.timesheet-editor #ts-workspace>.ts-draft-actions{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin:0;padding:20px 28px;border-top:1px solid #d7e5ee;background:#f6fbff}
+body main.timesheet-editor #ts-workspace #ts-save-status{flex:1;color:#13766f;font-size:13px}
+body main.timesheet-editor #ts-workspace>.ts-draft-actions button{min-width:100px;padding:10px 20px;border-radius:8px;font:600 14px "Segoe UI",sans-serif}
+@media(max-width:1100px){
+  body main.timesheet-editor #ts-workspace .ts-layout{grid-template-columns:minmax(0,1fr)}
+  body main.timesheet-editor #ts-workspace .ts-summary{grid-column:1;grid-row:3;align-self:auto;margin-top:18px}
+  body main.timesheet-editor #ts-workspace #ts-calendar-note{grid-row:4}
+}
+@media(max-width:700px){
+  body main.timesheet-editor .ts-heading{grid-template-columns:52px minmax(0,1fr);column-gap:15px;padding:20px}
+  body main.timesheet-editor .ts-hero-icon{width:52px;height:52px;border-radius:15px}
+  body main.timesheet-editor .ts-hero-icon svg{width:25px;height:25px}
+  body main.timesheet-editor .ts-heading>#ts-title{font-size:24px}
+  body main.timesheet-editor .ts-heading>#ts-state{grid-column:2;grid-row:4;justify-self:start;margin-top:12px}
+  body main.timesheet-editor #ts-workspace>.ts-notice{padding:18px 20px}
+  body main.timesheet-editor #ts-workspace .ts-layout{padding:0 20px 20px}
+  body main.timesheet-editor #ts-workspace>.ts-card,body main.timesheet-editor #ts-workspace>.ts-danger{padding:20px}
+  body main.timesheet-editor #ts-workspace>.ts-draft-actions{flex-wrap:wrap;padding:20px}
+  body main.timesheet-editor #ts-workspace #ts-save-status{flex-basis:100%}
+}

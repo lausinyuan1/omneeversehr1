@@ -1,0 +1,115 @@
+.settings-shortcuts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.settings-shortcuts a{background:#fff;border:1px solid #bad9dc;border-radius:8px;color:#006671;padding:7px 12px;font-family:inherit;font-size:13px;font-weight:600;line-height:1.4;text-decoration:none}
+#ts-config{--ink:#16374c;--muted:#506979;--line:#d4e3ec;--pad:clamp(16px,2vw,28px);color:var(--ink);font-family:"DM Sans","Segoe UI",Arial,sans-serif;font-size:14px;line-height:1.5}
+#ts-config *{box-sizing:border-box}#ts-config [hidden]{display:none!important}
+#ts-config :focus-visible,.settings-shortcuts a:focus-visible{outline:3px solid #007c83;outline-offset:3px}
+#ts-config .back{display:inline-block;margin:8px 0 18px;color:#006775;text-decoration:none}
+#ts-config .config-hero{display:flex;align-items:center;gap:18px;padding:24px var(--pad);border:1px solid white;border-radius:16px;background:linear-gradient(158deg,transparent 68%,#bcecec 68%),linear-gradient(100deg,#f6fcfd,#d3f3ef);margin-bottom:16px}
+#ts-config .symbol{display:grid;place-items:center;width:48px;height:48px;background:#008686;color:white;border-radius:13px;font-size:30px}
+#ts-config h1,#ts-config h2,#ts-config h3,#ts-config p{margin:0}#ts-config h1{font-size:clamp(23px,2.2vw,32px);line-height:1.2;letter-spacing:-.025em;margin:3px 0 5px}#ts-config h2{font-size:21px}#ts-config h3{font-size:16px}#ts-config p,#ts-config small{color:var(--muted)}
+#ts-config .config-hero small,#ts-config nav>small{font-size:11px;letter-spacing:.1em;font-weight:700;color:#386673}
+#ts-config .config-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,245px);gap:16px;align-items:start}
+#ts-config nav,#ts-config .panes{border:1px solid var(--line);background:#f9fcfe;border-radius:14px}
+#ts-config nav{grid-column:2;grid-row:1;padding:16px;position:sticky;top:80px}#ts-config nav>small{display:block;margin:2px 8px 9px}#ts-config nav a{display:grid;padding:11px 12px;color:var(--ink);text-decoration:none;border-radius:8px;border-inline-start:3px solid transparent}#ts-config nav a:hover{background:#edf5f8}#ts-config nav a[aria-current]{border-color:#00868a;background:#e1f3f2;color:#005c63}
+#ts-config .panes{grid-column:1;grid-row:1;overflow:hidden;min-width:0}#ts-config .pane-head,#ts-config .tools,#ts-config .rule,#ts-config .bulk,#ts-config .roster-footer,#ts-config #rules footer{padding:20px var(--pad)}#ts-config .pane-head p,#ts-config .rule header p{margin-top:4px}
+#ts-config .rule{display:grid;grid-template-columns:minmax(160px,30%) minmax(0,1fr);gap:24px;border-top:1px solid var(--line);background:white}#ts-config .rule-fields{display:grid;gap:12px}#ts-config .field-row,#ts-config .tools,#ts-config .schedule{display:flex;flex-wrap:wrap;align-items:end;gap:12px}#ts-config .field-row label{flex:1 1 110px}
+#ts-config label{color:var(--ink);font-size:13px;font-weight:600}#ts-config :is(input:not([type=checkbox]),select){display:block;margin-top:5px;width:100%;min-width:0;height:38px;padding:6px 10px;border:1px solid #adc8d8;border-radius:7px;background:white;color:var(--ink);font-size:14px;line-height:1.35;font-family:inherit;font-weight:400}
+#ts-config input[type=checkbox]{width:16px;height:16px;accent-color:#00777e;vertical-align:middle;margin:0 5px 0 0}#ts-config output{font-size:13px;color:#345c69}#ts-config .check-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:8px;padding-top:12px}#ts-config summary{cursor:pointer;color:#006670;font-weight:600}
+#ts-config button{border:1px solid #a6cbd0;border-radius:7px;padding:7px 12px;min-height:35px;background:white;color:#006670;font:600 13px/1.4 "DM Sans","Segoe UI",sans-serif;cursor:pointer}#ts-config button[type=submit]{background:#00767c;color:white;border-color:#00767c}#ts-config button:hover{filter:brightness(.96)}
+#ts-config #rules footer,#ts-config .roster-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--line);background:#f0f7fa}
+#ts-config .tools{background:white;border-block:1px solid var(--line)}#ts-config .tools label:first-child{flex:1 1 210px}#ts-config .bulk{display:grid;gap:10px;background:#eaf6f5}#ts-config .bulk button{margin:3px 6px 3px 0}#ts-config .bulk fieldset{margin:10px 0;padding:8px;border:1px solid var(--line)}#ts-config .bulk fieldset label{display:inline-block;margin-right:12px}
+#ts-config .table-scroll{overflow:auto}#ts-config table{width:100%;border-collapse:collapse;min-width:500px}#ts-config th,#ts-config td{padding:12px 10px;text-align:left;border-bottom:1px solid var(--line)}#ts-config :is(th,td):first-child{width:1%;padding-inline-start:var(--pad)}#ts-config thead{background:#e8f1f6}#ts-config thead th{font-size:13px}#ts-config tbody th{font-weight:550}#ts-config tbody tr:nth-child(2n){background:#f0f6fa}#ts-config .empty,#ts-config .notice:not(:empty){padding:10px var(--pad)}#ts-config .preview{margin:16px 0;font-size:12px}
+@media(max-width:900px){#ts-config .config-grid{display:flex;flex-direction:column}#ts-config .config-grid>*{width:100%}#ts-config nav{display:flex;position:static;flex-wrap:wrap;gap:4px;padding:8px}#ts-config nav>small,#ts-config nav a small{display:none}#ts-config nav a{font-size:13px;padding:8px}#ts-config .rule{grid-template-columns:1fr;gap:14px}}
+@media(max-width:520px){#ts-config .config-hero{padding:16px;gap:12px}#ts-config .symbol{flex:none;width:38px;height:38px}#ts-config .tools label{width:100%}#ts-config .config-grid{gap:10px}}
+
+#ts-config #work-hours .roster{display:grid;grid-template-columns:minmax(0,1fr) clamp(380px,34%,500px);gap:20px;padding:14px var(--pad) 18px;align-items:start}
+#work-hours .employee-list,#work-hours .bulk{min-width:0;overflow:hidden}
+#ts-config #work-hours .tools{padding:14px 18px;border-top:none}
+#work-hours .table-scroll{max-height:405px;scrollbar-width:thin;scrollbar-color:#aac6d5 transparent}
+#ts-config #work-hours .roster-footer{padding:12px 18px;font-size:13px}
+#work-hours .roster-footer small{display:none}
+#ts-config #work-hours .bulk{grid-template-columns:1fr auto;align-items:center;gap:8px;padding:20px}
+#work-hours .bulk :is(h3,form,.notice){grid-column:1/-1}
+#work-hours .bulk .num{font-size:13px;color:#007176;font-weight:600}
+#ts-config #work-hours .bulk .clear-selection{background:none;border:0;padding:0;margin:0}
+#ts-config #work-hours .schedule{display:grid;grid-template-columns:2fr 3fr;border-top:1px solid #d9e8ef;padding-top:16px}
+#work-hours .schedule label{min-width:0}
+#ts-config #work-hours fieldset{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;padding:0;border:none;min-width:0;margin:18px 0}
+#work-hours legend{font-size:13px;font-weight:600;margin-bottom:8px;padding:0}
+#ts-config #work-hours fieldset label{position:relative;display:grid;place-items:center;height:38px;border:1px solid #c6dbe6;border-radius:8px;margin:0;font-size:12px;cursor:pointer}
+#work-hours fieldset input{position:absolute;opacity:0}
+#work-hours fieldset label:has(:checked){background:#00767c;border-color:#00767c!important;color:white}
+#work-hours fieldset label:focus-within{outline:2px solid #128eb0;outline-offset:2px}
+#work-hours .week-total{display:flex;align-items:center;justify-content:space-between;background:#e6f6f5;padding:12px 14px;border-radius:9px;margin-bottom:18px}
+#ts-config #work-hours output{font-size:19px;font-weight:650;color:#006d72}
+#ts-config #work-hours form button{width:100%;margin:3px 0;min-height:40px}
+#ts-config #work-hours button:disabled{opacity:.55;cursor:default}
+#ts-config #work-hours .notice:not(:empty){padding:4px 0;font-size:13px}
+@media(max-width:1150px){#ts-config #work-hours .roster{grid-template-columns:100%;padding:14px var(--pad) 16px;gap:16px}#work-hours .table-scroll{max-height:285px}#ts-config #work-hours .bulk{padding:14px}}
+@media(max-width:650px){#ts-config #work-hours fieldset{gap:3px}#ts-config #work-hours fieldset label{font-size:11px}#ts-config #work-hours .schedule{gap:6px}}
+
+@media(max-width:650px){#ts-config #work-hours .schedule{grid-template-columns:1fr 1.6fr}}
+
+#ts-config .scope-menu{display:flex;gap:26px;padding:0 var(--pad);border-bottom:1px solid var(--line);background:#f4faff}
+#ts-config .scope-menu button{background:none;color:#47627a;border:0;border-bottom:3px solid transparent;padding:14px 8px;border-radius:0}
+#ts-config .scope-menu button[aria-pressed=true]{border-color:#00b8ad;color:#006c75}
+#ts-config #work-hours .pane-head{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;padding-bottom:0}
+#manageTeams{grid-column:2;grid-row:1/3}
+#ts-config #teamEditor{margin:auto;border:1px solid white;background:#f4faff;color:#16374c;border-radius:16px;width:min(560px,94vw);padding:22px;max-height:90dvh}
+#teamEditor::backdrop{background:#11354e66}
+#teamEditor form>div{overflow:auto;max-height:54dvh;margin:16px 0;background:white;padding:0 12px;border:1px solid #d2e5ef;border-radius:10px}
+#teamEditor label{display:grid;align-items:center;grid-template-columns:1fr 1.4fr;gap:8px;padding:8px 0;border-bottom:1px solid #e2eef3}
+#teamEditor footer{display:flex;justify-content:flex-end;gap:10px}
+@media(max-width:650px){#ts-config #work-hours .pane-head{display:block}#manageTeams{margin-top:8px}#ts-config .scope-menu{gap:8px}#teamEditor label{grid-template-columns:1fr}}
+#ts-config #holidays :is(.pane-head,.calendarTools,footer){display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#ts-config #holidays .calendarTools{padding:14px var(--pad);background:white;border-block:1px solid var(--line);justify-content:flex-start}
+#ts-config #holidays .calendarTools select{width:auto;max-width:100%;margin:0}
+#holidays .holidayCount{margin-left:auto;color:#44617b}
+#ts-config #holidays #newHoliday{color:white;background:#00767c}
+#ts-config #holidays :is(th,td):first-child{width:20%}
+#ts-config #holidays :is(th,td):last-child{text-align:right;padding-right:var(--pad)}
+#holidays tbody small{display:block}
+#holidays tbody td{overflow-wrap:anywhere}
+#ts-config #holidays td button+button{margin-left:6px;color:#aa3039;border-color:transparent;background:transparent}
+#holidays .holidayEmpty,#holidays [role=status]:not(:empty){padding:16px var(--pad)}
+#ts-config #holidays dialog{width:min(460px,94vw);border:1px solid white;border-radius:16px;padding:24px;margin:auto;background:#f6fbff;color:#16374c}
+#holidays dialog::backdrop{background:#13365066}
+#holidays form{display:grid;gap:14px}
+#ts-config #holidays footer{justify-content:flex-end}
+#ts-config #holidays [role=alert]{color:#a42535}
+@media(max-width:700px){#ts-config #holidays .scope-menu{gap:4px;padding:0 8px}#ts-config #holidays .scope-menu button{padding:12px 5px;font-size:12px}#ts-config #holidays table{min-width:0}#holidays thead{display:none}#holidays tr{display:grid;padding:12px 16px;border-bottom:1px solid var(--line)}#ts-config #holidays td:nth-child(n){width:auto;text-align:left;padding:3px 0;border:none}#holidays tbody small{display:inline;margin-left:8px}#holidays td:nth-child(2){font-weight:600}}
+#ts-config #holidays .table-scroll{min-height:max(700px,calc(100dvh - 300px));display:flex;flex-direction:column}
+#ts-config #holidays table{table-layout:fixed}
+#ts-config #holidays th:nth-child(2){width:31%}
+#ts-config #holidays th:last-child{width:max(190px,18%)}
+#ts-config #holidays .holidayEmpty{flex:1;display:grid;place-items:center;text-align:center}
+@media(max-width:700px){
+ #ts-config #holidays .table-scroll{min-height:calc(100dvh - 220px)}
+ #ts-config #holidays table{table-layout:auto}
+}
+
+/* Work hours uses the same compact list treatment as Brand assets. */
+#ts-config #work-hours{background:#f5fbff}
+#ts-config #work-hours #title-work-hours{margin:0;font-size:16px;font-weight:600}
+#ts-config #work-hours .pane-head p{font-size:13px;margin:0}
+#ts-config #work-hours .employee-list{background:transparent;border:none;border-radius:0;padding:0;box-shadow:none}
+#ts-config #work-hours .bulk{background:white;border:1px solid var(--line);border-radius:10px}
+#ts-config #work-hours .employee-list .tools{background:transparent;padding:0 0 12px;border-bottom:0}
+#ts-config #work-hours .roster-footer{background:transparent;color:#47627a;padding:10px 0 0}
+#ts-config #work-hours table{table-layout:fixed;min-width:0!important;font-size:14px}
+#ts-config #work-hours table :is(th,td){white-space:normal;overflow-wrap:anywhere;min-width:0!important;padding:9px 8px}
+#ts-config #work-hours table :is(th,td):first-child{width:44px!important;padding-left:12px}
+#ts-config #work-hours thead th{position:sticky;top:0;background:#e8f1f6;z-index:1}
+#ts-config #work-hours thead th:last-child{width:max(120px,24%)}
+#ts-config #work-hours thead th:nth-child(2){width:36%}
+#ts-config #work-hours thead tr{height:44px}
+#ts-config #work-hours tbody tr{height:60px}
+#ts-config #work-hours .table-scroll{border-bottom:1px solid var(--line)}
+#ts-config #work-hours .roster-footer{border-top:0}
+#ts-config #work-hours tbody tr{cursor:pointer}
+#ts-config #work-hours tbody small{display:block;font-size:12px;font-weight:400;margin-top:3px;color:#47627a}
+@media(max-width:650px){
+ #ts-config #work-hours table :is(th,td){padding:9px 4px;font-size:12px}
+ #ts-config #work-hours table :is(th,td):first-child{width:30px!important;padding-left:6px}
+ #ts-config #work-hours thead th:last-child{width:75px}
+ #ts-config #work-hours thead th:nth-child(2){width:auto}
+}

@@ -1,0 +1,95 @@
+/* Match the connected calendar table used by the leave schedule. */
+body main.ws-page ._workspace_1ys3r_1 .sub-table-scroll{
+  border:1px solid #d7e5ee;
+  border-radius:12px;
+  background:#fff;
+}
+body main.ws-page ._workspace_1ys3r_1 table.mantine-Month-month{
+  width:100%;
+  min-width:700px;
+  table-layout:fixed;
+  border-collapse:collapse;
+  border-spacing:0;
+  background:#fff;
+}
+body main.ws-page ._workspace_1ys3r_1 table.mantine-Month-month :is(th,td){
+  padding:0!important;
+  border:1px solid #d7e5ee!important;
+  background:#fff!important;
+}
+body main.ws-page ._workspace_1ys3r_1 table.mantine-Month-month tbody tr:hover{
+  background:transparent!important;
+}
+body main.ws-page ._workspace_1ys3r_1 table.mantine-Month-month th{
+  height:52px;
+  color:#526c80!important;
+  font-size:12px!important;
+  font-weight:500;
+  text-align:center;
+}
+body main.ws-page ._workspace_1ys3r_1 table.mantine-Month-month thead th{
+  border-top:0!important;
+  background:#eaf2f8!important;
+}
+body main.ws-page ._workspace_1ys3r_1 table.mantine-Month-month td:has(>button[data-hidden]){
+  background:#eff5f9!important;
+}
+body main.ws-page ._workspace_1ys3r_1 table.mantine-Month-month button.mantine-Month-day:not([data-hidden]){
+  box-sizing:border-box;
+  display:flex!important;
+  flex-direction:column;
+  align-items:flex-start;
+  width:100%;
+  min-height:126px;
+  padding:12px!important;
+  border:0!important;
+  border-radius:0;
+  background:#fff;
+  text-align:left;
+}
+body main.ws-page ._workspace_1ys3r_1 table.mantine-Month-month button.mantine-Month-day[data-off-schedule]:not([data-hidden]){
+  background:#f9fbfd!important;
+  background-image:none!important;
+}
+body main.ws-page .ts-calendar{column-gap:0;row-gap:0;border:1px solid #d7e5ee;border-radius:12px;overflow:hidden;background:#fff}
+body main.ws-page .ts-weekday{
+  box-sizing:border-box;
+  min-height:52px;
+  padding:17px 4px;
+  border:0;
+  border-right:1px solid #d7e5ee;
+  border-bottom:1px solid #d7e5ee;
+  border-radius:0;
+  background:#eaf2f8;
+  color:#526c80;
+  font-size:12px;
+  font-weight:500;
+}
+body main.ws-page .ts-calendar>div:not(.ts-weekday){min-height:126px;border-right:1px solid #d7e5ee;border-bottom:1px solid #d7e5ee;background:#eff5f9}
+body main.ws-page .ts-day{min-height:126px;border-radius:0;border:0;border-right:1px solid #d7e5ee;border-bottom:1px solid #d7e5ee;background:#fff}
+body main.ws-page .ts-day:disabled{background:#f9fbfd!important;background-image:none!important}
+/* Give the monthly summary a defined column beside the calendar. */
+body main.ws-page ._workspace_1ys3r_1 ._rail_1ys3r_12{
+  box-sizing:border-box;
+  position:static;
+  align-self:stretch;
+  margin-top:40px;
+  padding:22px!important;
+  border:1px solid #d7e5ee!important;
+  border-radius:12px;
+  background:#f8fcff;
+}
+body main.ws-page ._workspace_1ys3r_1 ._rail_1ys3r_12>.mantine-Paper-root{
+  padding:0!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
+@media(max-width:1120px){
+  body main.ws-page ._workspace_1ys3r_1 ._rail_1ys3r_12{align-self:auto;margin-top:0}
+}
+@media(max-width:760px){
+  body main.ws-page .ts-day,body main.ws-page .ts-calendar>div:not(.ts-weekday){min-height:100px}
+  body main.ws-page ._workspace_1ys3r_1 table.mantine-Month-month button.mantine-Month-day:not([data-hidden]){min-height:100px}
+}

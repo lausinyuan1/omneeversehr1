@@ -9,7 +9,7 @@
   }
   for (const link of document.querySelectorAll('.leave-sheet-cancel-link, .sub-context a')) {
     link.addEventListener('click', () => {
-      if (!fromAll) try { sessionStorage.setItem('leave-return-to-list', '1'); } catch {}
+      if (!fromAll) try { omneeWorkspace.session.setItem('leave-return-to-list', '1'); } catch {}
     });
   }
   const id = Number(new URLSearchParams(location.search).get('id'));
@@ -73,7 +73,7 @@
     history.append(event);
     const commentKey = 'leave-report-comments:' + id;
     let comments = [];
-    try { const stored = JSON.parse(localStorage.getItem(commentKey) || '[]'); if (Array.isArray(stored)) comments = stored; } catch {}
+    try { const stored = JSON.parse(omneeWorkspace.local.getItem(commentKey) || '[]'); if (Array.isArray(stored)) comments = stored; } catch {}
     const commentList = $('saved-leave-comments');
     function showComments() {
       commentList.replaceChildren();
@@ -94,7 +94,7 @@
       if (!text) return;
       const entry = {name: document.querySelector('.sidebar-profile strong')?.textContent.trim() || 'You', text};
       try {
-        localStorage.setItem(commentKey, JSON.stringify([...comments, entry]));
+        omneeWorkspace.local.setItem(commentKey, JSON.stringify([...comments, entry]));
         comments.push(entry);
         input.value = '';
         showComments();

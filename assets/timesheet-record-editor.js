@@ -23,12 +23,12 @@
   const storageKey = 'omnee-timesheet-record:' + location.pathname;
   let state = {status: 'Draft', days: {}};
   try {
-    const stored = JSON.parse(localStorage.getItem(storageKey) || 'null');
+    const stored = JSON.parse(omneeWorkspace.local.getItem(storageKey) || 'null');
     if (stored && typeof stored === 'object' && stored.days && typeof stored.days === 'object') {
       state = {status: stored.status === 'Submitted' ? 'Submitted' : 'Draft', days: stored.days};
     }
   } catch {}
-  const save = () => { try { localStorage.setItem(storageKey, JSON.stringify(state)); return true; } catch { return false; } };
+  const save = () => { try { omneeWorkspace.local.setItem(storageKey, JSON.stringify(state)); return true; } catch { return false; } };
   const dateOf = button => {
     const match = button.getAttribute('aria-label')?.match(/^(\d{2})\/(\d{2})\/(\d{4})/);
     return match ? `${match[3]}-${match[2]}-${match[1]}` : null;

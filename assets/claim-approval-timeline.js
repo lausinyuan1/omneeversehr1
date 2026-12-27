@@ -62,7 +62,7 @@
     actions.append(message, buttons);
     host.after(actions);
     let saved = null;
-    try { saved = JSON.parse(localStorage.getItem(key) || 'null'); } catch {}
+    try { saved = JSON.parse(omneeWorkspace.local.getItem(key) || 'null'); } catch {}
     function update() {
       const currentStep = Math.max(1, Number(route.currentStep) || 1);
       const levelCount = Array.isArray(route.levels) ? route.levels.length : 0;
@@ -86,7 +86,7 @@
           let comment = input?.value.trim() || '';
           if (!comment) {
             try {
-              const comments = JSON.parse(localStorage.getItem('claim-report-comments:' + location.pathname) || '[]');
+              const comments = JSON.parse(omneeWorkspace.local.getItem('claim-report-comments:' + location.pathname) || '[]');
               comment = comments[comments.length - 1]?.text || '';
             } catch {}
           }
@@ -97,8 +97,8 @@
           }
           const next = label === 'Undo' ? null : {status: label === 'Accept' ? 'Accepted' : 'Rejected', comment};
           try {
-            if (next) localStorage.setItem(key, JSON.stringify(next));
-            else localStorage.removeItem(key);
+            if (next) omneeWorkspace.local.setItem(key, JSON.stringify(next));
+            else omneeWorkspace.local.removeItem(key);
             saved = next;
             update();
           } catch {

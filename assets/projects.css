@@ -1,0 +1,61 @@
+.portfolio .lb-panel{margin-bottom:16px;min-width:0}
+.portfolio button,.project-dialog button{cursor:pointer}
+.portfolio .ws-summary-card{text-decoration:none;color:inherit}
+body main.portfolio .ws-summary-value{font-size:clamp(21px,2vw,29px)}
+.portfolio .ws-summary-card:hover{box-shadow:0 8px 24px #15647522}
+.portfolio .record-index-icon svg{width:21px;height:21px}
+.portfolio .record-index-icon{background:#dff0ff;color:#226bb3}
+.portfolio .lb-panel-heading{padding-bottom:20px}
+.portfolio .lb-panel-heading p:empty{display:none}
+.portfolio .mc-search,.portfolio .record-index-footer,.portfolio .pages,.portfolio .pages label{display:flex;align-items:center;gap:10px}
+.portfolio .record-index-footer{justify-content:space-between;flex-wrap:wrap}
+.portfolio .mc-search input{min-width:0}
+.portfolio .refresh,.portfolio .pages button,.portfolio .pages b{display:grid;place-items:center;border:1px solid #cee1eb;background:white;color:#006971;border-radius:9px;width:34px;height:34px;font-size:18px}
+.portfolio .refresh{flex:0 0 44px;height:44px;font-size:23px}
+.portfolio .pages b{background:#007981;color:white;font-size:13px}
+.portfolio .pages button:disabled{opacity:.4;cursor:default}
+.portfolio .pages .ws-select-trigger{width:75px}
+.portfolio .live{background:#def5ee;color:#00674d}
+.project-scroll{overflow:auto}
+.portfolio .record-index-table tbody tr{background:#f9fcff}
+.portfolio .record-index-table td{font-size:14px;overflow-wrap:anywhere}
+.portfolio th button{background:none;border:0;color:inherit;font:inherit;padding:0}
+.portfolio .record-index-table td:last-child{white-space:nowrap}
+.portfolio .project-tabs{display:flex;gap:22px;overflow:auto;background:#f6fbfff7;border-radius:14px;margin-bottom:14px;padding:0 24px}
+.project-tabs a{flex:none;padding:16px 5px;color:#48647a;text-decoration:none;font-weight:600;border-bottom:3px solid transparent}
+.project-tabs a[aria-current]{color:#00777c;border-color:#00b8aa}
+.project-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:22px;margin:0;padding:22px 24px;border-top:1px solid #dbe9f1}
+.project-fields dt{font-size:13px;color:#526b80}
+.project-fields dd{margin:5px 0 0;font-weight:600;overflow-wrap:anywhere}
+.portfolio .copy,.portfolio .empty{margin:0 24px 24px}
+.project-dialog{margin:auto;padding:24px;border:1px solid white;border-radius:16px;background:#f6fbff;color:#18344f;font:14px/1.5 "Segoe UI",sans-serif;width:min(560px,94vw);max-height:88dvh;overflow:auto}
+.project-dialog::backdrop{background:#15354d66;backdrop-filter:blur(3px)}
+.project-dialog .project-fields{padding:12px 0}
+.project-dialog h2{margin:0 0 16px}
+.project-dialog label{display:block;margin:14px 0;font-weight:600}
+.project-dialog :is(input:not([type=checkbox]),select,textarea){display:block;width:100%;padding:10px;border:1px solid #b4cfdd;border-radius:8px;color:inherit;font:inherit;background:white}
+.project-dialog footer{display:flex;justify-content:flex-end;gap:10px}
+.project-dialog footer button[type=button]{border:0;background:transparent;color:#006971}
+@media(max-width:1250px) and (min-width:1020px){body main.portfolio .ws-summary-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1019px){
+ .portfolio .record-index-table,.portfolio .record-index-table tbody{display:block;min-width:0}
+ .portfolio .record-index-table thead{display:none}
+ .portfolio .record-index-table tr:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;border-top:1px solid #dbe9f1;padding:16px}
+ .portfolio .record-index-table tr td{display:block;border:0;padding:0;text-align:left;white-space:normal}
+ .portfolio td[data-label]:not(:has(.record-index-name)):not([data-label=Action]):before{content:attr(data-label);display:block;font-size:12px;color:#527086;margin-bottom:4px}
+ .portfolio td:first-child,.portfolio td[data-label=Action]{grid-column:1/-1}
+ .portfolio .record-index-footer,.portfolio .record-index-panel .mc-search{padding:16px}
+ .portfolio .pages{gap:6px}
+}
+@media(max-width:700px){body main.portfolio .ws-summary-grid{grid-template-columns:1fr;gap:10px}
+ body main.portfolio .ws-summary-card{min-height:0;padding:14px 16px}
+ .portfolio .ws-summary-top{min-height:0}
+ .portfolio .ws-summary-icon{position:absolute;right:15px;top:15px}
+ body main.portfolio .ws-summary-value{margin:5px 0}
+ .portfolio .record-index-tabs{padding:0 14px;gap:12px}
+ .portfolio .lb-panel-heading{gap:8px}
+}
+.portfolio .refresh{padding:0;place-content:center}
+.portfolio .project-tabs{scrollbar-width:thin;scrollbar-color:#b2d5de transparent}
+.portfolio [hidden]{display:none!important}
+@media(min-width:701px) and (max-width:1019px){body main.portfolio .ws-summary-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}

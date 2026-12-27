@@ -1,0 +1,23 @@
+/* Compact text action shared by Claims and Timesheets. */
+a.view-more-link, button.view-more-link {
+  display: inline-block;
+  box-sizing: border-box;
+  width: auto !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  margin-inline-start: auto;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #006e78 !important;
+  font: 400 12px/1.5 'Segoe UI', Arial, sans-serif !important;
+  text-decoration: none;
+  cursor: pointer;
+}
+.view-more-link:hover { text-decoration: underline; }
+.view-more-link:focus-visible { outline: 2px solid #00858d; outline-offset: 3px; }
+.view-more-link[hidden] { display: none !important; }
+
+.record-index-footer-with-link { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.record-index-footer-with-link a { flex-shrink: 0; }

@@ -1,0 +1,84 @@
+/* Shared settings surfaces and section headings */
+#timesheet-settings {
+  --ink: #213c52;
+  --secondary: #526c80;
+  --divider: #d7e5ee;
+  --inset: clamp(16px, 2vw, 28px);
+}
+#timesheet-settings .settings-shell { padding: 0; background: transparent; gap: 20px; }
+#timesheet-settings .settings-content { padding: 0; overflow: hidden; background: #f7fbff; }
+#timesheet-settings .settings-menu { padding: 18px 10px; background: #f7fbff; }
+.settings-menu h2 { margin: 4px 14px 12px; font-size: 16px; color: #213c52; }
+#timesheet-settings .settings-menu a { border-radius: 7px; }
+#timesheet-settings .settings-menu a:hover { background: #eaf5f5; }
+#timesheet-settings .settings-page-panel > h2,
+#timesheet-settings #work-hours h2 { font: 600 20px/1.4 'Segoe UI',Arial,sans-serif!important; color: var(--ink); margin: 0; }
+#timesheet-settings .settings-page-panel > h2 { padding: 22px var(--inset) 0; }
+.settings-description { margin: 5px 0 0; padding: 0 var(--inset) 20px; color: var(--secondary); }
+#timesheet-settings #rules .rule {
+  background: white; padding: 20px var(--inset); gap: 24px;
+  grid-template-columns: minmax(180px, 30%) minmax(0, 1fr);
+}
+#rules .rule-fields { align-content: start; }
+#rules .field-row { align-items: end; }
+#rules input[type=month], #rules select { width: 200px; }
+#rules output { border-left: 3px solid #78c8c2; padding-left: 10px; }
+#rules #claim-options { border-top: 1px solid var(--divider); padding-top: 10px; }
+#timesheet-settings #rules footer { padding: 16px var(--inset); background: #f0f7fa; }
+#timesheet-settings :is(#requirements,#work-hours) ._listing_x10fl_1 { gap: 0; }
+#timesheet-settings #requirements > p:not(.settings-description) { margin: 0; padding: 10px var(--inset); background: #eaf4f6; color: #35546a; }
+#timesheet-settings #work-hours > div > div:first-child { padding: 22px var(--inset) 18px; }
+#timesheet-settings #work-hours > div > div:first-child p { margin: 4px 0 0; color: var(--secondary)!important; }
+#timesheet-settings ._listing_x10fl_1 > div:first-child { padding: 16px var(--inset); border-top: 1px solid var(--divider); }
+#timesheet-settings ._card_x10fl_5 { border: 0; border-radius: 0; box-shadow: none; background: white; overflow-x:auto; }
+#timesheet-settings .settings-content table { width:100%; border-collapse:collapse; }
+#timesheet-settings .settings-content th { background:#e8f1f7; color:#35546a; }
+#timesheet-settings .settings-content :is(th,td) { padding:12px 16px; text-align:left; border-bottom:1px solid var(--divider); }
+#timesheet-settings .settings-content tbody tr:nth-child(even) { background:#f6fafd; }
+#timesheet-settings ._footer_x10fl_23 { padding:14px var(--inset); color:var(--secondary); }
+#timesheet-settings .settings-content .mantine-InputWrapper-label { text-transform:none!important; letter-spacing:normal!important; font-weight:600; }
+#timesheet-settings :is(button,a,input,select,summary):focus-visible { outline:2px solid #00858d; outline-offset:2px; }
+@media(max-width:800px) {
+  #timesheet-settings .settings-menu { padding:8px; }
+  .settings-menu h2 { display:none; }
+  #timesheet-settings #rules .rule { grid-template-columns:1fr; gap:12px; }
+  #timesheet-settings .settings-shell { gap:12px; }
+}
+
+/* A shared text inset for the two employee lists and their controls. */
+#timesheet-settings :is(#requirements, #work-hours) ._row_169s4_18 {
+  padding-inline: 0;
+  align-items: flex-end;
+}
+#timesheet-settings :is(#requirements, #work-hours) ._resultRow_x10fl_17 {
+  box-sizing: border-box;
+  padding-inline: var(--inset);
+}
+#timesheet-settings .settings-content :is(th, td):first-child {
+  padding-inline-start: var(--inset) !important;
+}
+#timesheet-settings .settings-content :is(th, td):last-child {
+  padding-inline-end: var(--inset) !important;
+}
+#timesheet-settings .settings-content :is(th, td) { vertical-align: middle; }
+#timesheet-settings #rules label:has(> input[type=checkbox]) {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-align: start;
+}
+#timesheet-settings #rules input[type=checkbox] { margin: 0; flex: none; }
+
+#timesheet-settings .requirement-filter {display:grid;gap:6px;color:var(--ink);font:600 13px 'Segoe UI',sans-serif}
+#timesheet-settings .requirement-filter select,
+#timesheet-settings ._search_169s4_38 input,
+#timesheet-settings #rules .field-row :is(input,select) {
+  height:42px;box-sizing:border-box;border:1px solid #bed3df;border-radius:8px;
+  background:white;padding:0 12px;font:14px 'Segoe UI',sans-serif;color:var(--ink)
+}
+#timesheet-settings #rules select[name=monthPart]{width:150px}
+#timesheet-settings ._card_x10fl_5 > .mantine-Stack-root > .mantine-Group-root,
+#timesheet-settings ._card_x10fl_5 > .mantine-Stack-root > div:has(>button) {
+  padding:14px var(--inset);gap:10px;align-items:flex-end;flex-wrap:wrap;box-sizing:border-box
+}
+#timesheet-settings .settings-content tr[hidden]{display:none!important}

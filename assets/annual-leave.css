@@ -1,0 +1,37 @@
+#leaveNav{display:flex;gap:clamp(12px,2vw,26px);padding:0 24px;border-bottom:1px solid #d2e5ef;overflow:auto}
+#leaveNav button{background:none;border:0;border-bottom:3px solid transparent;padding:16px 8px 13px;font:600 14px/1.5 'Segoe UI';color:#47627a;white-space:nowrap}
+#leaveNav button[aria-pressed=true]{color:#00767c;border-color:#00b8ad}
+.annual{padding:clamp(16px,2vw,28px);font:14px/1.5 'Segoe UI',sans-serif;color:#153551;min-width:0}
+.annual h2,.annual h3{font-size:20px;margin:0}
+.annual h3{font-size:16px}
+.annual p,.annual small,.annual footer span{color:#47627a;font-size:13px;margin:5px 0}
+.annual small{display:block;margin:2px 0 0}
+.annual button{background:white;border:1px solid #abd6d9;border-radius:8px;padding:10px 15px;color:#006971;font:600 13px 'Segoe UI';cursor:pointer}
+.annual .primary{background:#00777c;color:white;border-color:#00777c}
+.annual label{font-weight:600;font-size:13px;min-width:0}
+.annual input:not([type=checkbox]){display:block;width:100%;min-width:0;box-sizing:border-box;margin-top:6px;border:1px solid #bad2e4;border-radius:8px;padding:10px 12px;height:42px;background:white;color:inherit;font:400 14px 'Segoe UI'}
+.annual input[readonly]{background:#f1f7fa}
+.annual footer,.tierTitle{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap;margin:22px 0 12px}
+.annual footer{justify-content:flex-end}
+.annual footer span{margin-right:auto}
+#tierRows,#allowanceList{border:1px solid #d2e5ef;border-radius:12px;background:white;overflow:hidden}
+#tierRows>div,#allowanceList>div,.annual .lookup{display:grid;grid-template-columns:1fr 1fr 1.4fr auto;gap:20px;align-items:center;padding:16px 20px}
+#tierRows>div+div,#allowanceList>div+div{border-top:1px solid #d2e5ef}
+#tierRows span{font-weight:600;color:#006971;margin-top:24px}
+#tierRows button{color:#b52b3c;border:none;margin-top:24px}
+#tierRows button:disabled{visibility:hidden}
+.annual .lookup{padding:18px 0;grid-template-columns:1fr minmax(180px,25%)}
+#allowanceList>div{grid-template-columns:1.3fr 1fr 1fr auto;font-weight:600}
+#allowanceList small{font-weight:400}
+#annualEdit{margin:auto;width:min(450px,92vw);box-sizing:border-box;border:1px solid white;border-radius:16px;background:#f5fbff}
+#annualEdit::backdrop{background:#16355166}
+#annualEdit label:not([hidden]){display:block;margin:16px 0}
+#annualEdit input[type=checkbox]{accent-color:#00777c;vertical-align:middle}
+@media(max-width:850px){
+#leaveNav{padding:0 12px}
+#tierRows>div,#allowanceList>div{padding:14px;grid-template-columns:1fr 1fr;gap:10px}
+#tierRows span,#tierRows button{margin:0;font-size:12px}
+#tierRows button,#allowanceList button{justify-self:end;padding:8px}
+.annual .lookup{grid-template-columns:1fr;gap:10px}
+.annual footer span{width:100%}
+}

@@ -1,0 +1,81 @@
+/* Claim report structure around the saved timesheet calendar and month summary. */
+body main.timesheet-report-page .ws-content-width{box-sizing:border-box;width:100%;max-width:none!important;margin:0!important}
+body main.timesheet-report-page .ws-content-width>.mantine-Stack-root{gap:0!important;padding:0!important;border:1px solid #fff;border-radius:20px;background:#f6fbff;box-shadow:0 10px 25px #235f7510;overflow:hidden}
+body main.timesheet-report-page .ws-content-width ._hero_ave2s_21{margin:0!important}
+body main.timesheet-report-page .ws-content-width ._root_ave2s_1{border:0!important;border-bottom:1px solid #cce5e8!important;border-radius:0!important;box-shadow:none!important}
+body main.timesheet-report-page .timesheet-banner-label{display:block;margin-bottom:6px;color:#32717c;font:600 12px/1.4 'Segoe UI',Arial,sans-serif}
+body main.timesheet-report-page .ws-content-width>.mantine-Stack-root>.mantine-Stack-root{gap:0!important}
+body main.timesheet-report-page .ws-content-width .mantine-Alert-root{box-sizing:border-box;margin:0!important;padding:18px 28px!important;border:0!important;border-bottom:1px solid #d7e5ee!important;border-radius:0!important;background:#edf6fd!important}
+body main.timesheet-report-page .timesheet-report-section-heading{display:flex;align-items:center;padding:20px 28px;box-sizing:border-box}
+body main.timesheet-report-page .timesheet-report-section-heading h2{margin:0;color:#213c52;font:600 18px/1.4 'Segoe UI',Arial,sans-serif}
+body main.timesheet-report-page ._workspace_1ys3r_1{box-sizing:border-box;gap:24px;padding:0 28px 28px}
+body main.timesheet-report-page ._workspace_1ys3r_1 .mantine-Paper-root{padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+body main.timesheet-report-page ._main_1ys3r_8>.mantine-Paper-root>.mantine-Stack-root>.mantine-Group-root>p:first-child{display:none}
+body main.timesheet-report-page ._rail_1ys3r_12{box-sizing:border-box;padding-left:24px;border-left:1px solid #d7e5ee}
+body main.timesheet-report-page .ws-content-width>.mantine-Stack-root>form.ws-form,
+body main.timesheet-report-page .ws-content-width>.mantine-Stack-root>.mantine-Paper-root{margin:0!important;padding:24px 28px!important;border:0!important;border-top:1px solid #d7e5ee!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+body main.timesheet-report-page .timesheet-approval-status{padding:20px 28px;border-top:1px solid #d7e5ee}
+body main.timesheet-report-page .timesheet-comments{padding:20px 28px;border-top:1px solid #d7e5ee}
+body main.timesheet-report-page .timesheet-comments h2{margin:0 0 20px;color:#213c52;font:600 18px/1.4 'Segoe UI',Arial,sans-serif}
+body main.timesheet-report-page .timesheet-comment-list article{padding:12px 0;border-bottom:1px solid #d7e5ee}
+body main.timesheet-report-page .timesheet-comment-list article strong{color:#173b51;font-size:14px}
+body main.timesheet-report-page .timesheet-comment-list article p{margin:5px 0 0;color:#355771;white-space:pre-wrap}
+body main.timesheet-report-page .timesheet-comment-form{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+body main.timesheet-report-page .timesheet-comment-form label{color:#54738d;font-size:14px}
+body main.timesheet-report-page .timesheet-comment-form label::after{content:' *';color:#b42318}
+body main.timesheet-report-page .timesheet-comment-form textarea{box-sizing:border-box;width:100%;min-height:82px;padding:14px;border:1px solid #b9d1df;border-radius:10px;background:#fff;color:#173b51;font:inherit;resize:vertical}
+body main.timesheet-report-page .timesheet-comment-form textarea:focus{outline:2px solid #00a5a8;outline-offset:2px}
+body main.timesheet-report-page .timesheet-comment-form button{align-self:flex-end;padding:10px 18px;border:0;border-radius:8px;background:#008891;color:#fff;font:600 14px/1.3 'Segoe UI',Arial,sans-serif;cursor:pointer}
+body main.timesheet-report-page .timesheet-comment-form button:hover{background:#006f77}
+body main.timesheet-report-page .timesheet-comment-form small{color:#5a7b99;font-size:12px}
+body main.timesheet-report-page .timesheet-approval-status h2{margin:0 0 26px;color:#213c52;font:600 18px/1.4 'Segoe UI',Arial,sans-serif}
+body main.timesheet-report-page .timesheet-approval-track{display:flex;gap:0;list-style:none;margin:0;padding:0}
+body main.timesheet-report-page .timesheet-approval-track li{position:relative;flex:1;min-width:0;padding:0 18px 0 0}
+body main.timesheet-report-page .timesheet-approval-track li:last-child{flex:0 0 auto;min-width:150px;padding-right:0;text-align:right}
+body main.timesheet-report-page .timesheet-approval-track li:not(:last-child)::before{content:'';position:absolute;top:12px;left:26px;right:0;height:3px;background:#cfdee6}
+body main.timesheet-report-page .timesheet-approval-track li.is-complete::before{background:#009da2}
+body main.timesheet-report-page .timesheet-approval-marker{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:26px;height:26px;border:2px solid #b9d1df;border-radius:50%;background:#f6fbff;color:#fff;font-size:15px;font-weight:700}
+body main.timesheet-report-page .is-complete .timesheet-approval-marker{border-color:#008f98;background:#008f98}
+body main.timesheet-report-page .is-current .timesheet-approval-marker{border-color:#008f98;background:#008f98;box-shadow:0 0 0 5px #daf2f1}
+body main.timesheet-report-page .is-upcoming .timesheet-approval-marker{margin-left:auto}
+body main.timesheet-report-page .timesheet-approval-copy{display:flex;flex-direction:column;gap:7px;padding-top:12px}
+body main.timesheet-report-page .timesheet-approval-copy strong{color:#183b55;font-size:14px;font-weight:700;line-height:1.4}
+body main.timesheet-report-page .timesheet-approval-copy span,body main.timesheet-report-page .timesheet-approval-copy small{color:#5a7b99;font-size:13px;line-height:1.4}
+body main.timesheet-report-page .timesheet-approval-copy small{font-size:12px}
+body main.timesheet-report-page .is-current .timesheet-approval-copy strong,body main.timesheet-report-page .is-current .timesheet-approval-copy small{color:#00858d}
+@media(max-width:900px){body main.timesheet-report-page ._workspace_1ys3r_1{grid-template-columns:minmax(0,1fr)}body main.timesheet-report-page ._rail_1ys3r_12{position:static;padding:24px 0 0;border-left:0;border-top:1px solid #d7e5ee}}
+@media(max-width:700px){body main.timesheet-report-page .ws-content-width .mantine-Alert-root{padding:16px 20px!important}body main.timesheet-report-page .timesheet-report-section-heading{min-height:62px;padding:16px 20px}body main.timesheet-report-page ._workspace_1ys3r_1{padding:0 20px 20px}body main.timesheet-report-page .ws-content-width>.mantine-Stack-root>form.ws-form,body main.timesheet-report-page .ws-content-width>.mantine-Stack-root>.mantine-Paper-root{padding:20px!important}}
+@media(max-width:700px){body main.timesheet-report-page .timesheet-approval-status{padding:20px}body main.timesheet-report-page .timesheet-approval-track{display:block}body main.timesheet-report-page .timesheet-approval-track li,body main.timesheet-report-page .timesheet-approval-track li:last-child{display:flex;gap:14px;min-height:85px;padding:0;text-align:left}body main.timesheet-report-page .timesheet-approval-track li:not(:last-child)::before{top:26px;left:12px;right:auto;width:3px;height:calc(100% - 26px)}body main.timesheet-report-page .is-upcoming .timesheet-approval-marker{margin-left:0}body main.timesheet-report-page .timesheet-approval-marker{flex:none}body main.timesheet-report-page .timesheet-approval-copy{padding-top:1px}}
+@media(max-width:700px){body main.timesheet-report-page .timesheet-comments{padding:20px}}
+/* Connected approval timeline matching the claim report. */
+body main.timesheet-report-page .timesheet-approval-status{padding:28px 34px 32px}
+body main.timesheet-report-page .timesheet-approval-track li:not(:last-child)::before{top:13px;left:26px}
+body main.timesheet-report-page .timesheet-approval-track li:last-child::before{content:'';position:absolute;top:13px;left:0;right:13px;height:3px;background:#cfdee6}
+body main.timesheet-report-page .is-current .timesheet-approval-marker{background:#f6fbff;border-color:#008f98;box-shadow:0 0 0 4px #d5f2f0}
+body main.timesheet-report-page .is-current .timesheet-approval-marker::after{content:'';width:11px;height:11px;border-radius:50%;background:#008f98}
+body main.timesheet-report-page .is-upcoming .timesheet-approval-marker{color:transparent}
+body main.timesheet-report-page .timesheet-approval-copy small{font-weight:400}
+@media(max-width:700px){body main.timesheet-report-page .timesheet-approval-status{padding:20px}body main.timesheet-report-page .timesheet-approval-track li:not(:last-child)::before{top:26px;left:12px}body main.timesheet-report-page .timesheet-approval-track li:last-child::before{display:none}}
+body main.timesheet-report-page .timesheet-record-actions{display:flex;justify-content:flex-end;padding:18px 34px 26px;border-top:1px solid #d7e5ee}
+body main.timesheet-report-page .timesheet-record-cancel{display:inline-flex;align-items:center;justify-content:center;min-width:100px;min-height:0;box-sizing:border-box;padding:10px 20px;border:1px solid #b83243;border-radius:8px;background:#b83243;color:#fff;font-size:14px;font-weight:600;text-decoration:none;transition:background .15s,border-color .15s}
+body main.timesheet-report-page .timesheet-record-cancel:hover,body main.timesheet-report-page .timesheet-record-cancel:focus-visible{background:#9f2637;border-color:#9f2637;color:#fff}
+@media(max-width:760px){body main.timesheet-report-page .timesheet-record-actions{padding:16px 20px 22px}}
+body main.timesheet-withdrawn-record ._actions_ave2s_16 .mantine-Badge-root{--badge-bg:#e9eff4!important;--badge-color:#53667a!important;--badge-bd:1px solid #d5e1e9!important}
+body main.timesheet-withdrawn-record .timesheet-saved-data-note{margin:0;padding:0 28px 16px;color:#5a7b99;font-size:13px}
+body main.timesheet-withdrawn-record table.mantine-Month-month button.mantine-Month-day:disabled:not([data-hidden]){opacity:1!important;color:#173b51!important;cursor:default}
+body main.timesheet-withdrawn-record table.mantine-Month-month button.mantine-Month-day[data-off-schedule]{background:#f9fbfd!important}
+body main.timesheet-withdrawn-record .timesheet-withdrawn-summary h3{margin:0 0 22px;color:#183b55;font-size:20px}
+body main.timesheet-withdrawn-record .timesheet-withdrawn-total{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-bottom:18px;border-bottom:4px solid #e3e9ed}
+body main.timesheet-withdrawn-record .timesheet-withdrawn-total strong{color:#183b55;font-size:28px}
+body main.timesheet-withdrawn-record .timesheet-withdrawn-total strong span{font-size:16px;font-weight:400}
+body main.timesheet-withdrawn-record .timesheet-withdrawn-total>span,body main.timesheet-withdrawn-record .timesheet-withdrawn-summary p{color:#5a7b99;font-size:13px}
+body main.timesheet-withdrawn-record .timesheet-withdrawn-summary dl{margin:20px 0;display:grid;gap:10px}
+body main.timesheet-withdrawn-record .timesheet-withdrawn-summary dl div{display:flex;justify-content:space-between;gap:12px}
+body main.timesheet-withdrawn-record .timesheet-withdrawn-summary dt{color:#5a7b99;font-size:13px}
+body main.timesheet-withdrawn-record .timesheet-withdrawn-summary dd{margin:0;color:#183b55;font-size:14px;font-weight:600}
+body main.timesheet-withdrawn-record .timesheet-withdrawn-chip{display:inline-flex;align-items:center;margin-top:8px;padding:6px 11px;border-radius:999px;background:#e9eff4;color:#53667a;font-size:12px;font-weight:600}
+body main.timesheet-withdrawn-record .timesheet-withdrawn-track li:last-child .timesheet-approval-marker{margin-left:auto}
+body main.timesheet-withdrawn-record .timesheet-withdrawn-track li:last-child::before{background:#cfdee6}
+body main.timesheet-withdrawn-record .timesheet-withdrawn-track .is-inactive .timesheet-approval-copy small{color:#5a7b99}
+@media(max-width:700px){body main.timesheet-withdrawn-record .timesheet-withdrawn-track li:last-child .timesheet-approval-marker{margin-left:0}}
+@media(max-width:700px){body main.timesheet-withdrawn-record .timesheet-saved-data-note{padding:0 20px 16px}}

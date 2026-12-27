@@ -1,0 +1,15 @@
+body .clean-sidebar .company-name.companyPicker{padding:4px 4px 17px!important}
+.companyPicker .companyTrigger{display:flex;align-items:center;gap:8px;text-align:left;width:100%;border:1px solid transparent;border-radius:9px;padding:5px 9px;background:transparent;font:inherit;color:inherit;cursor:pointer}
+.companyTrigger span{flex:1;min-width:0;overflow-wrap:anywhere}
+.companyTrigger small{display:block;font:400 12px/18px "Segoe UI",sans-serif;color:#526d85;margin-top:2px}
+.companyTrigger svg{color:#00777c;flex:none}
+.companyTrigger[aria-expanded=true] svg{transform:rotate(180deg)}
+.companyTrigger:is(:hover,:focus-visible,[aria-expanded=true]){background:#e1f7f5;border-color:#b4e3df}
+#companyMenu{box-sizing:border-box;position:fixed;inset:auto;margin:0;width:min(286px,calc(100vw - 24px));padding:7px;border:1px solid #cbe2eb;border-radius:13px;background:#fbfdff;box-shadow:0 12px 36px #123b592b;overflow:auto;font:14px/1.45 "Segoe UI",sans-serif;color:#153551}
+#companyMenu h2{font:600 13px/1.5 "Segoe UI",sans-serif;margin:5px 10px 9px;color:#526d85}
+#companyMenu :is(button,a){box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;text-align:left;gap:8px;font:600 14px/1.4 "Segoe UI",sans-serif;padding:10px;width:100%;border:0;border-radius:8px;color:#163551;background:transparent;cursor:pointer;text-decoration:none;overflow-wrap:anywhere}
+#companyMenu :is(button,a):hover,#companyMenu [aria-current=true]{background:#e0f7f3;color:#006c70}
+#companyMenu small{display:block;color:#536e83;font:400 12px/1.5 "Segoe UI",sans-serif}
+
+#companyMenu>small{padding:10px;border-top:1px solid #d7e7ef;margin-top:5px}
+#companyMenu button span{color:#00777c}

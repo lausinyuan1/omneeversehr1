@@ -1,4 +1,8 @@
 (()=>{
+ function signedOut(){
+  try{return sessionStorage.getItem('omnee.signedOut')==='1'}catch{return false}
+ }
+ if(signedOut()){location.replace('signed-out.html');return}
  const companies=[
   {id:'omneeverse',name:'Omneeverse'},
   {id:'advisor',name:'Advisor Consulting'},
@@ -21,7 +25,8 @@
  }
  window.omneeWorkspace={...current,prefix,local:scoped('localStorage'),session:scoped('sessionStorage')};
  window.addEventListener('pageshow',e=>{
-  if(e.persisted&&selected()!==current)location.reload();
+  if(signedOut())location.replace('signed-out.html');
+  else if(e.persisted&&selected()!==current)location.reload();
  });
  document.addEventListener('DOMContentLoaded',()=>{
   const host=document.querySelector('.clean-sidebar .company-name');

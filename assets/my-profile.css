@@ -1,0 +1,40 @@
+.personal{color:#153551;font-size:14px;padding:0 0 32px}
+.personal :is(h1,h2,h3,p,dl,dd){margin:0}
+.personal p,.personal dt,.personal small{color:#496780}
+.personal small{display:block;font-size:13px;margin-bottom:4px}
+.pf-head,.pf-identity,.personal nav,#exit-demo{display:flex;align-items:center;gap:18px}
+.pf-head{justify-content:space-between;margin:0 0 18px}
+.pf-head small{text-transform:uppercase;letter-spacing:1.6px;color:#006b79;font-weight:600;font-size:11px}
+.personal h1{letter-spacing:-1px;margin:5px 0}
+.personal button{cursor:pointer;font:inherit;color:inherit;border:none;background:none;font-weight:600;white-space:nowrap}
+#exit-demo,.session-link{background:linear-gradient(110deg,#008689,#006c78);color:white;padding:13px 20px;border-radius:10px;gap:8px;box-shadow:0 5px 15px #00677922;text-decoration:none}
+#exit-demo:hover,.session-link:hover{filter:brightness(.92)}
+.pf-identity,.pf-body{background:#f6fbfff5;border:1px solid white;box-shadow:0 10px 30px #1349790d;border-radius:17px}
+.pf-identity{flex-wrap:wrap;padding:25px;background:linear-gradient(115deg,#faffff,#def8f7 70%,#c0f0ee);margin-bottom:16px}
+.pf-avatar{width:64px;height:64px;display:grid;place-items:center;background:linear-gradient(135deg,#13bcb2,#006775);color:white;border-radius:50%;font-weight:700;font-size:22px}
+.personal h2{font-size:22px;letter-spacing:-.5px}
+.pf-identity span{background:#cef2e9;color:#00685d;font-size:12px;border-radius:20px;padding:5px 12px;font-weight:600}
+.pf-contact{padding-left:22px;border-left:1px solid #b0dedf;font-weight:600;overflow-wrap:anywhere}
+.pf-identity span+.pf-contact{margin-left:auto}
+.personal nav{padding:0 24px;border-bottom:1px solid #d2e5ef;overflow:auto;gap:26px}
+.personal nav button{padding:17px 5px;border-bottom:3px solid transparent;color:#45617c}
+.personal nav button[aria-pressed=true],.personal nav button:hover{border-color:#00b6ac;color:#006f77}
+.pf-body section{padding:24px 28px}
+.pf-body section+section{border-top:1px solid #d2e5ef}
+.personal h3{font-size:18px;margin-bottom:19px}
+.personal dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:23px}
+.personal dt{font-size:13px;margin-bottom:4px}
+.personal dd{font-weight:600;overflow-wrap:anywhere}
+#pf2 dl{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+#pf2 dl div{padding:16px;background:#e2f5f6;border-radius:12px}
+@media(max-width:740px){.personal{font-size:13px}.pf-head{align-items:flex-start;gap:4px}.pf-head p{max-width:200px}#exit-demo{padding:11px 12px}.pf-identity,.pf-body section{padding:17px}.pf-avatar{width:46px;height:46px;font-size:17px}.pf-identity{gap:12px}.pf-contact{border:0;padding:0}.personal nav{padding:0 12px;gap:14px}.personal dl{gap:15px}.personal h2{font-size:18px}}
+
+@media(max-width:540px){
+  .personal nav{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+  .personal nav button{padding:11px 0}
+  .pf-identity span+.pf-contact{margin:0}
+  .pf-contact{width:100%}
+  .pf-identity span{margin-left:58px}
+  .pf-contact:first-of-type{padding-top:5px}
+  #pf0 dl{grid-template-columns:1fr 1fr;gap:17px 10px}
+}

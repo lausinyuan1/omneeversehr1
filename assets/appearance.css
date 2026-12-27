@@ -2,11 +2,11 @@
 @layer darkControls {
  @media screen {
   html[data-appearance=dark] {
-   & .donut{background:conic-gradient(from 0deg,#00bdb2 0deg,#009aa4 170deg,#00bdb2 301deg,var(--deck) 301deg 304deg,#099cf0 304deg 328deg,var(--deck) 328deg 331deg,#6550f3 331deg 336deg,var(--deck) 336deg 339deg,#d347c4 339deg 357deg,var(--deck) 357deg)!important}
+   & .donut{background:conic-gradient(from 0deg,#00bdb2 0deg,#009aa4 170deg,#00bdb2 301deg,var(--omnee-dark-deck) 301deg 304deg,#099cf0 304deg 328deg,var(--omnee-dark-deck) 328deg 331deg,#6550f3 331deg 336deg,var(--omnee-dark-deck) 336deg 339deg,#d347c4 339deg 357deg,var(--omnee-dark-deck) 357deg)!important}
    & .ws-summary-icon{background:#145361!important}
    & :is(.yarl__button,.yarl__counter){filter:none!important}
-   & .employee-pay .pay-docs a {color:var(--ink)!important}
-   & .claims-main-page .exportGroup>.lb-tag {color:var(--ink)!important}
+   & .employee-pay .pay-docs a {color:var(--omnee-dark-ink)!important}
+   & .claims-main-page .exportGroup>.lb-tag {color:var(--omnee-dark-ink)!important}
    scrollbar-color:#425e75 #101f30;
    & .mg-status i {background:currentColor!important;color:inherit!important}
    & :is(.mg-search,.emp-search,.listing-search,.ap-search,.global-search,.leave-team-search) svg {background:transparent!important}
@@ -16,17 +16,17 @@
    }
    & body {background:#101f30!important}
    & :is(.ws-summary-card,.claims-reports-banner,.pf-identity,.module-cards>a,.module-cards>button)::after {background:none!important}
-   & :is(.mg-calendar,.mg-calendar-tools,.mg-day,.ml-cell,.calendar-day,.af-card,.af-actions,.af-leave-card,.mg-personal-tabs,.mg-team-tabs,.mg-view-tabs,.inbox-tabs) {background:var(--deck)!important}
-   & :is(.mg-weekday,.ml-weekday,.mg-calendar-symbol,.mg-month-arrows,.ml-arrows,.mg-month-arrows button,.ml-arrows button,.af-upload,.af-upload button,.mg-leave-duration,.mg-leave-icon,.mg-leave-avatar,.mg-status,.leave-team-duration,.leave-team-type-icon,.leave-team-status) {background:var(--raised)!important;color:var(--ink)!important}
+   & :is(.mg-calendar,.mg-calendar-tools,.mg-day,.ml-cell,.calendar-day,.af-card,.af-actions,.af-leave-card,.mg-personal-tabs,.mg-team-tabs,.mg-view-tabs,.inbox-tabs) {background:var(--omnee-dark-deck)!important}
+   & :is(.mg-weekday,.ml-weekday,.mg-calendar-symbol,.mg-month-arrows,.ml-arrows,.mg-month-arrows button,.ml-arrows button,.af-upload,.af-upload button,.mg-leave-duration,.mg-leave-icon,.mg-leave-avatar,.mg-status,.leave-team-duration,.leave-team-type-icon,.leave-team-status) {background:var(--omnee-dark-raised)!important;color:var(--omnee-dark-ink)!important}
    & :is(.mg-day,.ml-cell,.calendar-day).outside {background:#112133!important;opacity:1!important}
    & :is(.mg-day,.ml-cell,.calendar-day).outside :is(b,span,.ml-day-number) {color:#94acc2!important}
    & :is(.mg-event,.ml-event,.calendar-event,.mg-status.approved) {background:#134548!important;color:#a2f5e8!important}
    & :is(.mg-event.holiday,.ml-holiday,.calendar-event.holiday,.mg-leave-marriage-leave) {background:#373559!important;color:#e0daff!important}
    & :is(.mg-status.pending,.mg-status.submitted,.leave-team-status.is-submitted) {background:#493925!important;color:#ffdd99!important}
-   & :is(legend,.af-upload strong,.af-upload span,.mg-calendar-symbol svg) {color:var(--ink)!important}
+   & :is(legend,.af-upload strong,.af-upload span,.mg-calendar-symbol svg) {color:var(--omnee-dark-ink)!important}
    & :is(.global-search,.listing-search,.mg-search,.emp-search,.sub-search,.ap-search,.leave-team-search,.mc-search,.af-card fieldset) {background:#102235!important}
    & :is(.global-search,.listing-search,.mg-search,.emp-search,.sub-search,.ap-search,.leave-team-search,.mc-search) input {background:transparent!important}
-   & :is(.mg-reset,.lb-reset,#inbox-reset,#clear-employees,.emp-clear,.mg-filters button[id*="reset"]) {background:transparent!important;color:var(--teal)!important}
+   & :is(.mg-reset,.lb-reset,#inbox-reset,#clear-employees,.emp-clear,.mg-filters button[id*="reset"]) {background:transparent!important;color:var(--omnee-dark-teal)!important}
    & :is(.personal nav,.mg-view-tabs,.mg-personal-tabs,.mg-team-tabs,.inbox-tabs,.leave-request-tabs,.lb-tabs,.pay-years,.record-index-tabs,.sub-tabs,.project-tabs,.mantine-Tabs-list,[role=tablist],[class$="-tabs"]) {
     & :is(button,a,[role=tab]) {
      background:transparent!important;
@@ -34,26 +34,44 @@
      text-decoration:none!important;
     }
     & :is(button,a,[role=tab]):is([aria-pressed=true],[aria-selected=true],[aria-current=page],[data-active=true],.active,.is-active) {
-     color:var(--teal)!important;
+     color:var(--omnee-dark-teal)!important;
      border-bottom-color:#31c9bc!important;
     }
    }
-   & #roleViews > a[data-view] {
-    color:var(--muted)!important;
-    border-bottom-color:transparent!important;
+   /* Settings navigation uses links, toggle buttons and template radios. */
+   & #org-config :is(.staff-table,.rgControls,aside,.logList,.logGrid,.paper-table b,.mobile-preview,.staff-remove,.staff-state,i),
+   & #ts-config :is(.pane,.scope-menu,.bulk,.week-total,.calendarTools),
+   & :is(.payFields,.staffFields,.payForm,.payFields fieldset) {
+    background:var(--omnee-dark-deck)!important;color:var(--omnee-dark-ink)!important;
    }
-   & #roleViews > a[data-view]:hover {color:var(--ink)!important}
-   & #roleViews > a[data-view][aria-current=page] {
-    color:var(--teal)!important;
-    border-bottom-color:#31c9bc!important;
+   & #org-config :is(.paper-table b,.mobile-preview,.staff-state,.logLabels,.staff-remove),
+   & #ts-config :is(.week-total,.scope-menu button) {background:var(--omnee-dark-raised)!important}
+   & #ts-config output {color:var(--omnee-dark-teal)!important}
+   & body:has(.settings-frame) button.mantine-active:not([data-active],[data-selected]) {
+    background:var(--omnee-dark-raised)!important;color:var(--omnee-dark-ink)!important;
    }
-   & .clean-sidebar :is(.companyTrigger,.sidebar-profile,.sidebar-profile .avatar) {
-    background:transparent!important;
-    border-color:transparent!important;
-    box-shadow:none!important;
+   & :is(#chartMenu,#groupViews,#payNav,#ruleScopes,#leaveNav,#brand-template,.org-menu) {scrollbar-color:#406078 #142639;scrollbar-width:thin}
+   & .staffExport:disabled {opacity:1!important;color:var(--omnee-dark-muted)!important}
+   & :is(#roleViews,#groupViews,#chartMenu,#payNav,#ruleScopes,#leaveNav,#staff-nav,#payViews,.org-menu,#ts-config nav,.settings-rail nav,.record-index-tabs) {
+    & :is(a,button):not(.lb-primary,[aria-haspopup]) {
+     background:transparent!important;
+     border-color:transparent!important;
+     color:var(--omnee-dark-muted)!important;
+     text-decoration:none!important;
+    }
+    & :is(a,button):hover:not(.lb-primary) {color:var(--omnee-dark-ink)!important}
+    & :is(a,button):is([aria-current]:not([aria-current=false]),[aria-pressed=true],[aria-selected=true],.active,.is-active) {
+     color:var(--omnee-dark-teal)!important;
+     border-bottom-color:#31c9bc!important;
+    }
+    & a strong {color:inherit!important}
    }
-   & .clean-sidebar :is(.companyTrigger,.sidebar-profile):hover :is(strong,span,svg) {color:var(--teal)!important}
-   & :focus-visible {outline:2px solid var(--teal)!important;outline-offset:2px}
+   & #brand-template label span {color:var(--omnee-dark-muted)!important}
+   & #brand-template input:checked + span {color:var(--omnee-dark-teal)!important}
+   & #org-config :is(.sample-report,.sample-report div,.sample-report strong,.sample-report small,.sample-report th,.sample-report td,.sample-report span) {color:var(--omnee-dark-ink)!important}
+   & #org-config .sample-report :is(th,thead,tr:first-child,.paper-slot) {background:var(--omnee-dark-raised)!important}
+   & #org-config button:disabled {background:var(--omnee-dark-raised)!important;color:var(--omnee-dark-muted)!important;opacity:1!important}
+   & :focus-visible {outline:2px solid var(--omnee-dark-teal)!important;outline-offset:2px}
   }
  }
 }
@@ -68,39 +86,39 @@
 @media print{.appearance-choice{visibility:hidden}}
 @media screen{
 html[data-appearance=dark]{
- color-scheme:dark;--ink:#e3eef9;--muted:#adc4d9;--teal:#68e3d6;--edge:#30495f;--deck:#142639;--raised:#1c3349;
- --mantine-color-body:#112335!important;--mantine-color-text:var(--ink)!important;--mantine-color-dimmed:var(--muted)!important;
+ color-scheme:dark;--omnee-dark-ink:#e3eef9;--omnee-dark-muted:#adc4d9;--omnee-dark-teal:#68e3d6;--omnee-dark-edge:#30495f;--omnee-dark-deck:#142639;--omnee-dark-raised:#1c3349;
+ --mantine-color-body:#112335!important;--mantine-color-text:var(--omnee-dark-ink)!important;--mantine-color-dimmed:var(--omnee-dark-muted)!important;
  background:#0b1828!important;
- & body{background:radial-gradient(ellipse at 96% 0%,#0a545e,transparent 54%),linear-gradient(125deg,#101f35,#112c45 45%,#0b192b 85%) fixed!important;color:var(--ink)!important}
- & body :where(button:not([class]),button[class=""],.mantine-Button-root,.mantine-ActionIcon-root){background:var(--raised)!important}
- & :is(.sidebar-profile,.quick-action,.calendar-grid,.ml-grid,.ap-workspace,.emp-directory,.positionCard,.mantine-Dropzone-root,.m_d46a4834,.mantine-Popover-dropdown,.mantine-Menu-dropdown,.ws-select-menu,.ws-select-options,.ws-dropdown,.ws-dialog,.ws-dialog-body,.ws-dialog-header,.ws-dialog-footer,.ap-filter-menu,.modal,.modal-content,.modal-header,.modal-footer,.dialog,.drawer,[class$="Modal"],[class$="Dialog"],[class$="Drawer"],[class$="-modal"],[class$="-dialog"],[class$="-drawer"]){background:var(--deck)!important}
- & :is(.emp-toolbar>span,.annual>div,.exportGroup>span,.payGrid span,.nav-count,.quick-icon,.record-index-icon,.record-index-count,.record-index-link,.calendar-controls button,.calendar-day,.ml-weekday,.ml-cell,.ml-arrows button,.ml-month button,.ap-search,.ap-filter-trigger,.ap-pill,.inbox-toggle,.ws-select-trigger,.refresh,.personal-timesheet-count,.listing-search,.personal-timesheet-icon,.mg-timesheet-hours,.personal-timesheet-status,.mg-record-link,.emp-button,.emp-avatar,.emp-tag,.emp-view,.positionCard em,.payHead,.payGrid button,.lb-panel-heading>span:not(.exportGroup),.lb-panel-heading>div>span,main footer button,.mantine-Input-input){background:var(--raised)!important;color:#cfe6fa!important}
+ & body{background:radial-gradient(ellipse at 96% 0%,#0a545e,transparent 54%),linear-gradient(125deg,#101f35,#112c45 45%,#0b192b 85%) fixed!important;color:var(--omnee-dark-ink)!important}
+ & body :where(button:not([class]),button[class=""],.mantine-Button-root,.mantine-ActionIcon-root){background:var(--omnee-dark-raised)!important}
+ & :is(.sidebar-profile,.quick-action,.calendar-grid,.ml-grid,.ap-workspace,.emp-directory,.positionCard,.mantine-Dropzone-root,.m_d46a4834,.mantine-Popover-dropdown,.mantine-Menu-dropdown,.ws-select-menu,.ws-select-options,.ws-dropdown,.ws-dialog,.ws-dialog-body,.ws-dialog-header,.ws-dialog-footer,.ap-filter-menu,.modal,.modal-content,.modal-header,.modal-footer,.dialog,.drawer,[class$="Modal"],[class$="Dialog"],[class$="Drawer"],[class$="-modal"],[class$="-dialog"],[class$="-drawer"]){background:var(--omnee-dark-deck)!important}
+ & :is(.emp-toolbar>span,.annual>div,.exportGroup>span,.payGrid span,.nav-count,.quick-icon,.record-index-icon,.record-index-count,.record-index-link,.calendar-controls button,.calendar-day,.ml-weekday,.ml-cell,.ml-arrows button,.ml-month button,.ap-search,.ap-filter-trigger,.ap-pill,.inbox-toggle,.ws-select-trigger,.refresh,.personal-timesheet-count,.listing-search,.personal-timesheet-icon,.mg-timesheet-hours,.personal-timesheet-status,.mg-record-link,.emp-button,.emp-avatar,.emp-tag,.emp-view,.positionCard em,.payHead,.payGrid button,.lb-panel-heading>span:not(.exportGroup),.lb-panel-heading>div>span,main footer button,.mantine-Input-input){background:var(--omnee-dark-raised)!important;color:#cfe6fa!important}
  & :is(.calendar-day.outside,.ml-cell.outside){background:#102135!important;opacity:.78}
  & :is(.calendar-day.today,.ml-cell.today,.calendar-event,.ml-event,.emp-tag.status,.personal-timesheet-status.submitted,.nav-count){background:#125156!important;color:#affff1!important}
  & :is(.calendar-event.holiday,.ml-holiday,.personal-timesheet-status.draft){background:#3a3765!important;color:#e1ddff!important}
- & :is(.donut>div,.donut::before){background:var(--deck)!important}
+ & :is(.donut>div,.donut::before){background:var(--omnee-dark-deck)!important}
  & .claims-reports-banner{background:linear-gradient(110deg,#173249,#11484e)!important}
  & :is(.record-index-link,.quick-action,.inbox-toggle,.emp-view,.ws-select-trigger,.mg-record-link):hover{background:#16515d!important}
  & #companyMenu button:not(:hover):not([aria-current]){background:transparent!important}
 
  /* Window frames, nested content and action bars share one dark palette. */
  & :is(dialog,[role=dialog],.sub-captured-dialog,.mantine-Modal-body,.mantine-Drawer-content,.mantine-Drawer-body,.mantine-Drawer-header,.mantine-Popover-dropdown,.mantine-Menu-dropdown,.ws-select-popover){
-   background:var(--deck)!important;color:var(--ink)!important;
+   background:var(--omnee-dark-deck)!important;color:var(--omnee-dark-ink)!important;
  }
  & dialog::backdrop{background:#020912aa!important}
  & :is(dialog,[role=dialog],.sub-captured-dialog,[class$="-modal"],[class$="Dialog"],[class$="Drawer"]) :where(header,footer,section,fieldset,article,form,nav,[class*="heading"],[class*="Heading"],[class*="Header"],[class*="Footer"],[class*="Actions"],[class*="actions"],[class*="toolbar"],[class*="panel"],[class*="card"],[class*="body"]){
-   background:var(--deck)!important;
+   background:var(--omnee-dark-deck)!important;
  }
  & :is(dialog,[role=dialog]) :is(header,.emp-dialog-heading,.mantine-Modal-header){
    background:linear-gradient(110deg,#1b354c,#133d45)!important;
  }
  & .emp-table-wrap{overflow-x:auto!important;max-width:100%!important}
  & #employee-detail .emp-dialog-heading-copy{background:transparent!important}
- & :is(.ws-content-width>.mantine-Stack-root,.mantine-Paper-root>.mantine-Group-root,.mantine-UnstyledButton-root>.mantine-Group-root,.leave-team-search){background:var(--deck)!important}
- & :is(.mantine-Month-monthCell button,.mantine-Tabs-list button,.leave-team-type-icon,.leave-team-duration,.leave-team-status,.leave-team-link,.timesheet-editor label>span,.org-layout svg){background:var(--raised)!important}
+ & :is(.ws-content-width>.mantine-Stack-root,.mantine-Paper-root>.mantine-Group-root,.mantine-UnstyledButton-root>.mantine-Group-root,.leave-team-search){background:var(--omnee-dark-deck)!important}
+ & :is(.mantine-Month-monthCell button,.mantine-Tabs-list button,.leave-team-type-icon,.leave-team-duration,.leave-team-status,.leave-team-link,.timesheet-editor label>span,.org-layout svg){background:var(--omnee-dark-raised)!important}
  & :is(.mantine-Tabs-list button[data-active],.mantine-Month-monthCell button[data-selected]){background:#135158!important}
  & :is(dialog,[role=dialog]) :is(footer,.emp-dialog-actions,.ap-dialog-buttons){background:#102134!important}
- & :is(dialog,[role=dialog]) :is(button,.ap-button){background:var(--raised)!important;color:var(--ink)!important}
+ & :is(dialog,[role=dialog]) :is(button,.ap-button){background:var(--omnee-dark-raised)!important;color:var(--omnee-dark-ink)!important}
  & :is(dialog,[role=dialog]) :is(button[type=submit],button.primary,#done-employee,.lb-primary){background:#00777b!important;color:white!important}
  & :is(dialog,[role=dialog]) button:hover{filter:brightness(1.22)}
  & :is(.emp-dialog-heading,.emp-dialog-actions,.mantine-Modal-header,.mantine-Modal-body)::before,
@@ -114,7 +132,7 @@ html[data-appearance=dark]{
  .pay-surface,.ts-card,.ts-year-navigation,form>footer,.mantine-Accordion-root,.mantine-Tabs-list,
  .mantine-SegmentedControl-root,[class^="_root_"],[class^="_card_"],[class^="_list"],
  [class^="_body_"],[class^="_balanceTable"],[class^="_context"],[class^="_media_"],
- [class^="_rail_"],[class^="_topScrollbar"],[class*=" _list_"]){background:var(--deck)!important}
+ [class^="_rail_"],[class^="_topScrollbar"],[class*=" _list_"]){background:var(--omnee-dark-deck)!important}
  & :is(.ap-review-header,.claim-review-hero,.cr-report-banner,.leave-draft-banner,.leave-application-hero,.ts-heading){background:linear-gradient(120deg,#183448,#14464b)!important}
  & :is(.af-cancel,.af-secondary,.ap-button,.ap-request,.ap-source-note,.claim-review-open,.cr-secondary,
  .leave-cancel,.leave-reject,.leave-sheet-cancel-link,.mg-timesheet-approve,.mg-timesheet-reject,.ts-secondary,
@@ -124,29 +142,29 @@ html[data-appearance=dark]{
  .mantine-Alert-root,.mantine-Avatar-placeholder,.mantine-Badge-root,.mantine-Pill-root,.mantine-ThemeIcon-root,
  .mantine-Pagination-control,.mantine-Stepper-stepIcon,.mantine-ScheduleEvent-eventInner,.mantine-SegmentedControl-indicator,
  .mantine-Tabs-list a,[class*="View-headerControl"],[class*="View-viewSelect"],[class^="_tab_"],
- [class^="_sectionIcon"],[class^="_photoButton"],[class^="_chip_"],[class^="_count_"],[class^="_pill_"]){background:var(--raised)!important}
+ [class^="_sectionIcon"],[class^="_photoButton"],[class^="_chip_"],[class^="_count_"],[class^="_pill_"]){background:var(--omnee-dark-raised)!important}
  & :is(.mg-status.approved,.lb-ok,.mg-timesheet-approve,.leave-type-status-ok){color:#83e7c9!important;background:#10443f!important}
  & :is(.lb-low,.leave-reject,.mg-timesheet-reject,.ap-button.reject){color:#ffb4bc!important;background:#492738!important}
  & :is(.settings-rail a,.org-menu button,.mantine-Menu-item,.mantine-Combobox-option,.ws-select-option):hover{background:#184355!important}
- & body *{border-color:var(--edge)!important}
- & body :is(div,section,article,aside,header,footer,nav,main,p,span,small,strong,b,h1,h2,h3,h4,h5,label,dt,dd,li,td,th,summary,button,a,input,textarea,select,em,time){color:var(--ink)!important}
+ & body *{border-color:var(--omnee-dark-edge)!important}
+ & body :is(div,section,article,aside,header,footer,nav,main,p,span,small,strong,b,h1,h2,h3,h4,h5,label,dt,dd,li,td,th,summary,button,a,input,textarea,select,em,time){color:var(--omnee-dark-ink)!important}
  & :is(.clean-sidebar,.clean-topbar){background:#0e1e30f7!important}
  & .clean-brand img,& main.pf-body>img{background:transparent;filter:invert(1) hue-rotate(180deg);box-sizing:border-box}
- & :is(.appearance-choice,.global-search,.top-avatar,.companyTrigger,.date-chip,.pf-identity span,.lb-tag,.avatar,.icon-button,.outline-button,.review-link,.small-icon,.pf-body #pf2 dl div){background:var(--raised)!important;color:var(--teal)!important}
+ & :is(.appearance-choice,.global-search,.top-avatar,.companyTrigger,.date-chip,.pf-identity span,.lb-tag,.avatar,.icon-button,.outline-button,.review-link,.small-icon,.pf-body #pf2 dl div){background:var(--omnee-dark-raised)!important;color:var(--omnee-dark-teal)!important}
  & :is(.clean-nav-link.is-active,.clean-nav-link:hover,.companyTrigger:hover,#companyMenu button:hover,#companyMenu button[aria-current],.appearance-choice button:hover,.appearance-choice button[aria-pressed=true]){background:#135158!important;color:#c4fff8!important}
- & :is(.clean-nav-link svg,.eyebrow,.mg-eyebrow,.ap-eyebrow,.lb-eyebrow,.text-link,.pay-ea,.record-index-link,.pf-head small,a:not([class]),button[aria-selected=true],.personal nav button[aria-pressed=true]){color:var(--teal)!important}
- & :is(p,dt,small,.heading-description,.ws-summary-caption,.companyTrigger small,.breadcrumb-slash){color:var(--muted)!important}
+ & :is(.clean-nav-link svg,.eyebrow,.mg-eyebrow,.ap-eyebrow,.lb-eyebrow,.text-link,.pay-ea,.record-index-link,.pf-head small,a:not([class]),button[aria-selected=true],.personal nav button[aria-pressed=true]){color:var(--omnee-dark-teal)!important}
+ & :is(p,dt,small,.heading-description,.ws-summary-caption,.companyTrigger small,.breadcrumb-slash){color:var(--omnee-dark-muted)!important}
  & :is(.mantine-AppShell-root,main.mantine-AppShell-main,.ws-content-width,.clean-dashboard,.ws-page:not(.pf-body)){background:transparent!important}
- & :is(.panel,.pf-body,.lb-panel,.mg-panel,.ap-inbox,.ap-detail,.ap-dialog,.ap-inbox-heading,.ap-filters,.ap-inbox-footer,.ap-list,.lb-panel-heading,.record-index-tabs,.record-index-footer,.calendar-toolbar,.panel-heading,.pay-docs,.pay-years,.mc-search,.ml-toolbar,.ml-filters,.ml-footer,.lb-tabs,.mantine-Paper-root,.mantine-Card-root,.mantine-Accordion-item,.mantine-Accordion-panel,.mantine-Modal-header,fieldset,dialog,[popover],#search-results,[role=listbox],[role=menu],[role=dialog],table,tbody,tr,td){background:var(--deck)!important;box-shadow:none!important}
+ & :is(.panel,.pf-body,.lb-panel,.mg-panel,.ap-inbox,.ap-detail,.ap-dialog,.ap-inbox-heading,.ap-filters,.ap-inbox-footer,.ap-list,.lb-panel-heading,.record-index-tabs,.record-index-footer,.calendar-toolbar,.panel-heading,.pay-docs,.pay-years,.mc-search,.ml-toolbar,.ml-filters,.ml-footer,.lb-tabs,.mantine-Paper-root,.mantine-Card-root,.mantine-Accordion-item,.mantine-Accordion-panel,.mantine-Modal-header,fieldset,dialog,[popover],#search-results,[role=listbox],[role=menu],[role=dialog],table,tbody,tr,td){background:var(--omnee-dark-deck)!important;box-shadow:none!important}
  & :is(.pf-identity,.ws-summary-card,.module-cards>a,.module-cards>button,.lb-balance-card){background:linear-gradient(120deg,#183448,#14464b)!important;box-shadow:none!important}
  & :is(.ws-summary-card,.module-cards>a,.module-cards>button):nth-child(2n){background:linear-gradient(125deg,#193148,#194464)!important}
  & :is(.ws-summary-card,.module-cards>a,.module-cards>button):nth-child(3n){background:linear-gradient(125deg,#242e4d,#383866)!important}
  & :is(.ws-summary-card,.module-cards>a,.module-cards>button)::after{opacity:.35}
- & :is(th,thead,.calendar-weekdays,.mantine-Accordion-control,tbody tr:hover td,[role=option]:hover){background:var(--raised)!important}
- & :is(input:not([type=checkbox],[type=radio],[type=color]),select,textarea){background:#0d2032!important;color:var(--ink)!important}
+ & :is(th,thead,.calendar-weekdays,.mantine-Accordion-control,tbody tr:hover td,[role=option]:hover){background:var(--omnee-dark-raised)!important}
+ & :is(input:not([type=checkbox],[type=radio],[type=color]),select,textarea){background:#0d2032!important;color:var(--omnee-dark-ink)!important}
  & input::placeholder,& textarea::placeholder{color:#9fb8ce!important}
  & :is(.personal nav,.lb-tabs,.record-index-tabs,.inbox-tabs,.pay-years) button{background:transparent!important}
- & :is(.personal nav,.lb-tabs,.record-index-tabs,.inbox-tabs,.pay-years) :is([aria-pressed=true],[aria-selected=true],.active,.is-active){color:var(--teal)!important;border-bottom-color:var(--teal)!important}
+ & :is(.personal nav,.lb-tabs,.record-index-tabs,.inbox-tabs,.pay-years) :is([aria-pressed=true],[aria-selected=true],.active,.is-active){color:var(--omnee-dark-teal)!important;border-bottom-color:var(--omnee-dark-teal)!important}
  & :is(.lb-primary,#exit-demo,.session-link,.mg-primary,.ap-button.primary){background:linear-gradient(115deg,#00857d,#006d79)!important;color:white!important}
 }
 }
